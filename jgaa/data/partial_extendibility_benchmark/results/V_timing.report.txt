@@ -1,0 +1,14 @@
+Repeat 1/5: 196 trials
+Repeat 2/5: 392 trials
+Repeat 3/5: 588 trials
+Repeat 4/5: 784 trials
+Repeat 5/5: 980 trials
+{"variant": "cadical195", "expected": "SAT", "cases": 1, "trials": 5, "verified_cases": 1, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": "NA", "assignments_sum": "NA", "median_case_wall_s": 0.012445421, "sum_case_medians_s": 0.012445421, "sum_case_median_process_s": 0.059205299}
+{"variant": "cadical195", "expected": "UNSAT", "cases": 48, "trials": 240, "verified_cases": 48, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": "NA", "assignments_sum": "NA", "median_case_wall_s": 0.013557841, "sum_case_medians_s": 0.657599286, "sum_case_median_process_s": 2.8896820389999998}
+{"variant": "composed", "expected": "SAT", "cases": 1, "trials": 5, "verified_cases": 1, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": 15, "assignments_sum": 102, "median_case_wall_s": 0.000321479, "sum_case_medians_s": 0.000321479, "sum_case_median_process_s": 0.002610851}
+{"variant": "composed", "expected": "UNSAT", "cases": 48, "trials": 240, "verified_cases": 48, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": 1264, "assignments_sum": 3500, "median_case_wall_s": 0.00021884649999999998, "sum_case_medians_s": 0.013923882, "sum_case_median_process_s": 0.11670697099999999}
+{"variant": "final", "expected": "SAT", "cases": 1, "trials": 5, "verified_cases": 1, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": 15, "assignments_sum": 102, "median_case_wall_s": 0.000661316, "sum_case_medians_s": 0.000661316, "sum_case_median_process_s": 0.002666709}
+{"variant": "final", "expected": "UNSAT", "cases": 48, "trials": 240, "verified_cases": 48, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": 1132, "assignments_sum": 3027, "median_case_wall_s": 0.0001449165, "sum_case_medians_s": 0.008915726, "sum_case_median_process_s": 0.112806797}
+{"variant": "short_cycle", "expected": "SAT", "cases": 1, "trials": 5, "verified_cases": 1, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": 23, "assignments_sum": 138, "median_case_wall_s": 0.000432786, "sum_case_medians_s": 0.000432786, "sum_case_median_process_s": 0.002730472}
+{"variant": "short_cycle", "expected": "UNSAT", "cases": 48, "trials": 240, "verified_cases": 48, "unknown_trials": 0, "pin_reject_cases": 0, "root_resolved_cases": 0, "nodes_sum": 1837, "assignments_sum": 5759, "median_case_wall_s": 0.000314113, "sum_case_medians_s": 0.020185001, "sum_case_median_process_s": 0.124830946}
+PASS: expected labels, every SAT witness including pins, and deterministic work verified.

@@ -1,0 +1,73 @@
+PASS reference 8
+OK: n=50, degree=7, girth=5
+PASS reference 7
+PASS reference 9
+OK: n=50, degree=7, girth=5
+PASS backjump 7
+PASS backjump 8
+PASS backjump 9
+OK: n=50, degree=7, girth=5
+PASS nogood 7
+PASS nogood 8
+OK: n=50, degree=7, girth=5
+PASS unit 7
+PASS unit 8
+PASS nogood 9
+OK: n=50, degree=7, girth=5
+PASS pressure 7
+PASS pressure 8
+PASS unit 9
+OK: n=50, degree=7, girth=5
+PASS discriminate 7
+PASS discriminate 8
+PASS pressure 9
+OK: n=50, degree=7, girth=5
+PASS weight 7
+PASS weight 8
+PASS discriminate 9
+OK: n=50, degree=7, girth=5
+PASS unrooted 7
+PASS weight 9
+PASS unrooted 8
+OK: n=50, degree=7, girth=5
+PASS pack 7
+PASS pack 8
+PASS unrooted 9
+OK: n=50, degree=7, girth=5
+PASS layout 7
+PASS pack 9
+PASS layout 8
+PASS layout 9
+OK: n=50, degree=7, girth=5
+PASS simd 7
+PASS simd 8
+OK: n=50, degree=7, girth=5
+PASS default 7
+PASS default 8
+PASS simd 9
+PASS default 9
+PASS K10 reference 17 ('14682', '68490', 'b72f3dbbc3a0ba0f')
+PASS K10 reference 89 ('71291', '331614', '1ef66645786d4e14')
+PASS K10 reference 233 ('39053', '144039', 'db4059e54a2792f2')
+PASS K10 backjump 17 ('14682', '68490', 'b72f3dbbc3a0ba0f')
+PASS K10 backjump 89 ('71274', '331587', '4ef5d85504941785')
+PASS K10 backjump 233 ('39053', '144039', 'db4059e54a2792f2')
+PASS K10 nogood 17 ('14678', '68480', '134372ebf1d9567b')
+PASS K10 nogood 89 ('71260', '331519', '99f7d4fabdc6b483')
+PASS K10 nogood 233 ('39053', '144039', 'db4059e54a2792f2')
+PASS K10 unit 17 ('14129', '67313', '2071b0da7865a066')
+PASS K10 unit 89 ('68531', '325847', '8f1160e14bbf77f0')
+PASS K10 unit 233 ('38353', '142987', '4069731c8900ab44')
+PASS K10 pack 17 ('14682', '68490', 'b72f3dbbc3a0ba0f')
+PASS K10 pack 89 ('71291', '331614', '1ef66645786d4e14')
+PASS K10 pack 233 ('39053', '144039', 'db4059e54a2792f2')
+PASS K10 layout 17 ('14682', '68490', 'b72f3dbbc3a0ba0f')
+PASS K10 layout 89 ('71291', '331614', '1ef66645786d4e14')
+PASS K10 layout 233 ('39053', '144039', 'db4059e54a2792f2')
+PASS K10 simd 17 ('14682', '68490', 'b72f3dbbc3a0ba0f')
+PASS K10 simd 89 ('71291', '331614', '1ef66645786d4e14')
+PASS K10 simd 233 ('39053', '144039', 'db4059e54a2792f2')
+PASS K10 default 17 ('14682', '68490', 'b72f3dbbc3a0ba0f')
+PASS K10 default 89 ('71291', '331614', '1ef66645786d4e14')
+PASS K10 default 233 ('39053', '144039', 'db4059e54a2792f2')
+All next-round regressions passed.

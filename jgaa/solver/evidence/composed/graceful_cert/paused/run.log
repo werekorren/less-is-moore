@@ -1,0 +1,126 @@
+
+=== invocation 2026-12-21 13:56:00 +0100 threads=4 target=128 checkpoint_seconds=0.0 shuffle=0 ===
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Balanced search: 4 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.021s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=1 certificate=1
+Sum-to-J: dirty=2 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/117 previously completed jobs, nodes=0
+Paused job 20: nodes=1024 assignments=4374 frames=12 (durable)
+Paused job 17: nodes=1024 assignments=4453 frames=8 (durable)
+Paused job 18: nodes=3072 assignments=12840 frames=11 (durable)
+Paused job 19: nodes=3072 assignments=12829 frames=8 (durable)
+[2026-12-21 13:56:00 +0100] status elapsed=00:00:00 jobs(done/run/queued)=17/0/100 task_done=14.530% nodes=19925 (live=0) assign=81934 rate=103149 now/103149 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,125]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA_scenario50~00:00:00 ETA_scenario90~00:00:01 evidence=MED regime=stable completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[3698,5954] max=T1
+Per-thread search work:
+  T00 jobs=     5 nodes=        4502 assignments=       18282 busy=    0.143s
+  T01 jobs=     4 nodes=        5954 assignments=       24700 busy=    0.154s
+  T02 jobs=     3 nodes=        3698 assignments=       15370 busy=    0.147s
+  T03 jobs=     5 nodes=        5771 assignments=       23582 busy=    0.157s
+Intra-job checkpoint summary: writes=4 bytes=153400 worker_write_seconds=0.013783 restores=0 restored_nodes=0 graceful_saves=4
+PAUSED frontier: 17/117 jobs exhausted; 4 active jobs saved at safe DFS boundaries
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=19925 assignments=81934
+Search paused safely; frontier not exhausted.
+Wall time: 0.227562 seconds
+=== solver exited 130 ===
+
+=== invocation 2026-12-21 13:56:00 +0100 threads=2 target=128 checkpoint_seconds=0.0 shuffle=57 ===
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Job order: deterministic shuffle seed=57 (frontier IDs unchanged)
+Balanced search: 2 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.022s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=1 certificate=1
+Sum-to-J: dirty=2 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 4
+Checkpoint: verified 17/117 previously completed jobs, nodes=11733
+Resumed job 20: nodes=1024 frames=12 saved_worker_seconds=0.027
+Resumed job 18: nodes=3072 frames=11 saved_worker_seconds=0.081
+Resumed job 19: nodes=3072 frames=8 saved_worker_seconds=0.081
+Resumed job 17: nodes=1024 frames=8 saved_worker_seconds=0.071
+Paused job 92: nodes=1024 assignments=3350 frames=4 (durable)
+Paused job 107: nodes=2048 assignments=7374 frames=12 (durable)
+[2026-12-21 13:56:00 +0100] status elapsed=00:00:00 jobs(done/run/queued)=23/0/94 task_done=19.658% nodes=34346 (live=0) assign=136515 rate=78208 now/78208 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,125]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA_scenario50~00:00:01 ETA_scenario90~00:00:04 evidence=MED regime=stable completed_job[p50,p90]=[00:00:00,00:00:00] restored_nodes=8192 core_nodes[min,max]=[14185,20161] max=T0
+Per-thread search work:
+  T00 jobs=     2 nodes=        8428 assignments=       33381 busy=    0.172s
+  T01 jobs=     4 nodes=       14185 assignments=       55696 busy=    0.171s
+Intra-job checkpoint summary: writes=2 bytes=76168 worker_write_seconds=0.005241 restores=4 restored_nodes=8192 graceful_saves=2
+PAUSED frontier: 23/117 jobs exhausted; 2 active jobs saved at safe DFS boundaries
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=34346 assignments=136515
+Search paused safely; frontier not exhausted.
+Wall time: 0.216758 seconds
+=== solver exited 130 ===
+
+=== invocation 2026-12-21 13:56:01 +0100 threads=1 target=128 checkpoint_seconds=0.005 shuffle=114 ===
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: enabled every 0.005 seconds
+Job order: deterministic shuffle seed=114 (frontier IDs unchanged)
+Balanced search: 1 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.049s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=1 certificate=1
+Sum-to-J: dirty=2 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 2
+Checkpoint: verified 23/117 previously completed jobs, nodes=31274
+Resumed job 107: nodes=2048 frames=12 saved_worker_seconds=0.050
+Resumed job 92: nodes=1024 frames=4 saved_worker_seconds=0.026
+[2026-12-21 13:56:01 +0100] status elapsed=00:00:00 jobs(done/run/queued)=26/0/91 task_done=22.222% nodes=39497 (live=0) assign=155401 rate=31432 now/31432 avg n/s rss=1.5MiB peak=1.5MiB trail[p50,p90,maxseen]=[0,0,119]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA_scenario50~00:00:03 ETA_scenario90~00:00:09 evidence=MED regime=stable completed_job[p50,p90]=[00:00:00,00:00:00] restored_nodes=3072 ckpt_writes=4 active_saved=0/0 ckpt_nodes=0 max_since_ckpt=0.0s core_nodes[min,max]=[39497,39497] max=T0
+Per-thread search work:
+  T00 jobs=     3 nodes=        8223 assignments=       29610 busy=    0.140s
+Intra-job checkpoint summary: writes=4 bytes=152332 worker_write_seconds=0.013918 restores=2 restored_nodes=3072 graceful_saves=0
+PAUSED frontier: 26/117 jobs exhausted; 0 active jobs saved at safe DFS boundaries
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=39497 assignments=155401
+Search paused safely; frontier not exhausted.
+Wall time: 0.224712 seconds
+=== solver exited 130 ===
+
+=== invocation 2026-12-21 13:56:01 +0100 threads=4 target=128 checkpoint_seconds=0.0 shuffle=97 ===
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Job order: deterministic shuffle seed=97 (frontier IDs unchanged)
+Balanced search: 4 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.023s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=1 certificate=1
+Sum-to-J: dirty=2 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 26/117 previously completed jobs, nodes=39497
+[2026-12-21 13:56:02 +0100] status elapsed=00:00:01 jobs(done/run/queued)=117/0/0 task_done=100.000% nodes=170707 (live=0) assign=631580 rate=125434 now/125434 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,126]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[31909,72275] max=T0
+Per-thread search work:
+  T00 jobs=    19 nodes=       32778 assignments=      122130 busy=    0.913s
+  T01 jobs=    22 nodes=       33350 assignments=      118900 busy=    0.895s
+  T02 jobs=    24 nodes=       33173 assignments=      121678 busy=    0.863s
+  T03 jobs=    26 nodes=       31909 assignments=      113471 busy=    0.844s
+Intra-job checkpoint summary: writes=0 bytes=0 worker_write_seconds=0.000000 restores=0 restored_nodes=0 graceful_saves=0
+EXHAUSTED frontier: 117/117 jobs
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=170707 assignments=631580
+No graph found.
+Wall time: 1.080739 seconds
+=== solver exited 0 ===

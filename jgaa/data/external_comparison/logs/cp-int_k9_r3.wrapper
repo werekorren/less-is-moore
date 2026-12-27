@@ -1,0 +1,4 @@
+cp-int k=9 run=r3 rc=0
+{"event": "model", "backend": "cp-int", "version": "9.15.6755", "k": 9, "vars": 1792, "constraints": 1667, "setup": 0.009274241000184702}
+{"result": "UNSAT", "setup": 0.009274241000184702, "solve": 66.60872843699985, "wall": 66.61800267800004, "branches": 2244145, "conflicts": 534767, "solver_wall": 66.606993391}
+process elapsed 67.127256

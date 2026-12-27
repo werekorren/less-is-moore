@@ -1,0 +1,2 @@
+{"event": "model", "backend": "kissat", "version": "1.9.dev27", "k": 7, "vars": 2250, "clauses": 21875, "setup": 0.008076958999993167}
+{"result": "SAT", "setup": 0.008076958999993167, "solve": 0.03127021699998522, "wall": 0.03934717599997839, "verified": true}

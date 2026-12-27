@@ -1,0 +1,5 @@
+timestamp,threads,requested_jobs,actual_jobs,wall_seconds,exhausted_before,exhausted_after,saved_jobs,new_durable_nodes,new_durable_assignments,result
+2026-12-21 13:56:00 +0100,4,128,117,0.230242,0,17,4,19925,81934,paused
+2026-12-21 13:56:00 +0100,2,128,117,0.218606,17,23,2,14421,54581,paused
+2026-12-21 13:56:01 +0100,1,128,117,0.226465,23,26,0,5151,18886,paused
+2026-12-21 13:56:02 +0100,4,128,117,1.082909,26,117,0,131210,476179,complete

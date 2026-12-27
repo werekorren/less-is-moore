@@ -1,0 +1,21 @@
+Independently verified 30 degree-7 graphs.
+K=9 level-2 functional regression: passed (117 jobs; identical node and assignment counts).
+specialized   k=7 n=5 isolated        SAT            core=0.013120 [0.011612,0.013819] process=0.014238 [0.012926,0.015528]
+specialized   k=8 n=5 isolated        UNSAT          core=0.029678 [0.027965,0.029912] process=0.030769 [0.029082,0.031031]
+specialized   k=9 n=5 isolated        UNSAT          core=3.120951 [3.094367,3.274293] process=3.122572 [3.096198,3.276043]
+specialized   k=9 n=5 parallel-screen UNSAT          core=3.493913 [3.264751,3.619479] process=3.495665 [3.266395,3.621213]
+cp-int        k=7 n=5 isolated        SAT            core=0.241606 [0.234542,0.298359] process=0.568498 [0.564938,0.717740]
+cp-int        k=8 n=5 isolated        UNSAT          core=0.875218 [0.847375,0.994150] process=1.219908 [1.169281,1.369178]
+cp-int        k=9 n=5 parallel-screen UNSAT          core=66.618003 [65.907707,68.881491] process=67.057411 [66.455051,69.281186]
+cp-bool       k=7 n=5 isolated        SAT            core=0.444922 [0.403519,0.460011] process=0.815613 [0.715067,0.840671]
+cp-bool       k=8 n=5 isolated        UNSAT          core=0.543889 [0.514168,0.561178] process=0.916010 [0.865531,0.919158]
+cp-bool       k=9 n=5 parallel-screen UNSAT          core=90.043624 [88.372349,92.316908] process=90.491863 [88.802781,92.866944]
+cadical195    k=7 n=5 isolated        SAT            core=0.010436 [0.009893,0.011471] process=0.065576 [0.063802,0.066480]
+cadical195    k=8 n=5 isolated        UNSAT          core=0.165802 [0.159889,0.179699] process=0.217890 [0.214151,0.264881]
+cadical195    k=9 n=5 parallel-screen UNSAT          core=120.606346 [101.558995,125.982144] process=120.696269 [101.616525,126.086375]
+kissat        k=7 n=5 isolated        SAT            core=0.039688 [0.035133,0.040964] process=0.116384 [0.113963,0.118162]
+kissat        k=8 n=5 isolated        UNSAT          core=0.251069 [0.241310,0.271528] process=0.314669 [0.314528,0.317326]
+kissat        k=9 n=5 parallel-screen UNSAT          core=244.120647 [242.811990,256.279817] process=244.231598 [242.933786,256.386922]
+genreg        k=7 n=5 isolated        SAT+enumerated core=0.317540 [0.314328,0.318759] process=0.317540 [0.314328,0.318759]
+genreg        k=8 n=2 isolated        TIMEOUT        core=censored elapsed=60.001454 (cap 60 s), 600.001922 (cap 600 s)
+genreg        k=9 n=1 parallel-screen TIMEOUT        core=censored elapsed=600.001942 (cap 600 s)

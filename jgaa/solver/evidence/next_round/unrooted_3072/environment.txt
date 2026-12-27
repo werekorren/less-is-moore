@@ -1,0 +1,7 @@
+Degree-9 unrooted symmetry extension, 26 December 2026.
+Five paired full-search runs at 3072 requested jobs, four workers, CHECK=1.
+Archived ref_k9 and new_k9 binaries reused; OMP_DYNAMIC=false OMP_PLACES=cores OMP_PROC_BIND=close.
+The order alternates ref/new, new/ref. No degree theorem; all frontier jobs must be exhausted.
+Available logical CPUs: 0,1,2,3,4,5,6,7,8
+model name	: AMD EPYC 9V45 96-Core Processor
+gcc (Debian 14.2.0-19) 14.2.0

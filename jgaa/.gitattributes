@@ -1,0 +1,2 @@
+# Preserve exact archived bytes for the SHA-256 manifest, including CRLF source files.
+* -text

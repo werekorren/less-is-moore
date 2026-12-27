@@ -1,0 +1,22 @@
+Beginning pair 1/5, ref
+{'repeat': 0, 'side': 'ref', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2304, 'removed': 0, 'nodes': 112006, 'assignments': 408840, 'frontier_build_s': 0.403, 'wall_s': 0.99497}
+Beginning pair 1/5, new
+{'repeat': 0, 'side': 'new', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2254, 'removed': 50, 'nodes': 105234, 'assignments': 385634, 'frontier_build_s': 14.117, 'wall_s': 14.714105}
+Beginning pair 2/5, new
+{'repeat': 1, 'side': 'new', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2254, 'removed': 50, 'nodes': 105234, 'assignments': 385634, 'frontier_build_s': 13.989, 'wall_s': 14.62238}
+Beginning pair 2/5, ref
+{'repeat': 1, 'side': 'ref', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2304, 'removed': 0, 'nodes': 112006, 'assignments': 408840, 'frontier_build_s': 0.422, 'wall_s': 1.059434}
+Beginning pair 3/5, ref
+{'repeat': 2, 'side': 'ref', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2304, 'removed': 0, 'nodes': 112006, 'assignments': 408840, 'frontier_build_s': 0.408, 'wall_s': 1.01263}
+Beginning pair 3/5, new
+{'repeat': 2, 'side': 'new', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2254, 'removed': 50, 'nodes': 105234, 'assignments': 385634, 'frontier_build_s': 13.826, 'wall_s': 14.397818}
+Beginning pair 4/5, new
+{'repeat': 3, 'side': 'new', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2254, 'removed': 50, 'nodes': 105234, 'assignments': 385634, 'frontier_build_s': 14.517, 'wall_s': 15.05723}
+Beginning pair 4/5, ref
+{'repeat': 3, 'side': 'ref', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2304, 'removed': 0, 'nodes': 112006, 'assignments': 408840, 'frontier_build_s': 0.389, 'wall_s': 0.973346}
+Beginning pair 5/5, ref
+{'repeat': 4, 'side': 'ref', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2304, 'removed': 0, 'nodes': 112006, 'assignments': 408840, 'frontier_build_s': 0.39, 'wall_s': 1.00014}
+Beginning pair 5/5, new
+{'repeat': 4, 'side': 'new', 'k': 9, 'threads': 4, 'requested_jobs': 3072, 'actual_jobs': 2254, 'removed': 50, 'nodes': 105234, 'assignments': 385634, 'frontier_build_s': 14.409, 'wall_s': 14.956359}
+ref median wall 1.00014
+new median wall 14.714105

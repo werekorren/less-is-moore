@@ -1,0 +1,86 @@
+[
+  {
+    "test": "prefix",
+    "k": 7,
+    "case": "all row permutations",
+    "rows": 120
+  },
+  {
+    "test": "prefix",
+    "k": 8,
+    "case": "all row permutations",
+    "rows": 720
+  },
+  {
+    "test": "prefix",
+    "k": 9,
+    "case": "all row permutations",
+    "rows": 5040
+  },
+  {
+    "test": "prefix",
+    "k": 10,
+    "case": "all row permutations",
+    "rows": 40320
+  },
+  {
+    "test": "frontier",
+    "k": 7,
+    "case": "default",
+    "orbit_discards": 1,
+    "dedup_discards": 0,
+    "orbit_caps": 0,
+    "canon_caps": 0,
+    "replayed_states": 1,
+    "permutations": 120,
+    "result": "independently verified graph"
+  },
+  {
+    "test": "frontier",
+    "k": 7,
+    "case": "cap1",
+    "orbit_discards": 0,
+    "dedup_discards": 0,
+    "orbit_caps": 35,
+    "canon_caps": 1,
+    "replayed_states": 1,
+    "permutations": 120,
+    "result": "independently verified graph"
+  },
+  {
+    "test": "frontier",
+    "k": 8,
+    "case": "default",
+    "orbit_discards": 6,
+    "dedup_discards": 61,
+    "orbit_caps": 0,
+    "canon_caps": 0,
+    "replayed_states": 255,
+    "permutations": 720,
+    "result": "exhausted"
+  },
+  {
+    "test": "frontier",
+    "k": 8,
+    "case": "cap1",
+    "orbit_discards": 0,
+    "dedup_discards": 0,
+    "orbit_caps": 615,
+    "canon_caps": 281,
+    "replayed_states": 281,
+    "permutations": 720,
+    "result": "exhausted"
+  },
+  {
+    "test": "frontier",
+    "k": 9,
+    "case": "default",
+    "orbit_discards": 23,
+    "dedup_discards": 213,
+    "orbit_caps": 0,
+    "canon_caps": 0,
+    "replayed_states": 753,
+    "permutations": 5040,
+    "result": "exhausted"
+  }
+]

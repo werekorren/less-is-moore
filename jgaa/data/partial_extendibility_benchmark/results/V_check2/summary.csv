@@ -1,0 +1,9 @@
+variant,expected,cases,trials,verified_cases,unknown_trials,pin_reject_cases,root_resolved_cases,nodes_sum,assignments_sum,median_case_wall_s,sum_case_medians_s,sum_case_median_process_s
+cadical195,SAT,1,1,1,0,0,0,NA,NA,0.016289243,0.016289243,0.069171632
+cadical195,UNSAT,48,48,48,0,0,0,NA,NA,0.0125683205,0.636132809,2.866350055
+composed,SAT,1,1,1,0,0,0,15,102,0.000390522,0.000390522,0.003077818
+composed,UNSAT,48,48,48,0,0,0,1264,3500,0.0003165065,0.021283087,0.126404649
+final,SAT,1,1,1,0,0,0,15,102,0.000486255,0.000486255,0.002988083
+final,UNSAT,48,48,48,0,0,0,1132,3027,0.000248566,0.014521718,0.120364924
+short_cycle,SAT,1,1,1,0,0,0,23,138,0.00046966,0.00046966,0.003285077
+short_cycle,UNSAT,48,48,48,0,0,0,1837,5759,0.0003702325,0.02525676,0.125221949

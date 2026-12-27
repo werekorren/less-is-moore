@@ -1,0 +1,9 @@
+Building <benchmark-workspace>/moore_incremental/tests/benchmark_smoke/epoch/ref (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_incremental/tests/benchmark_smoke/epoch/new (K=9, CHECK=1, STATUS=30sec)
+epoch K9 medians 0.936934 0.974295
+epoch 17 ref 0.481508
+epoch 17 new 0.477029
+epoch 89 ref 2.355901
+epoch 89 new 2.516169
+epoch 233 ref 0.966283
+epoch 233 new 1.030893

@@ -1,0 +1,12 @@
+Verified 360 raw runs, 180 alternating pairs; 120 independently verified adjacency matrices; 240 complete negative searches.
+All work counters including actual jobs and symmetry prunes match within pairs, and are constant within configurations.
+K=7 t=1: 0.021298 / 0.020521 s, paired -3.67% [-7.15, +6.98], wins 11/20; frontier 0.0060/0.0055 s; post-frontier -0.76%
+K=7 t=6: 0.020934 / 0.021559 s, paired +3.54% [-2.38, +6.36], wins 7/20; frontier 0.0050/0.0050 s; post-frontier +0.82%
+K=7 t=12: 0.028081 / 0.029085 s, paired +3.08% [-5.37, +10.62], wins 8/20; frontier 0.0050/0.0050 s; post-frontier +2.43%
+K=8 t=1: 0.065338 / 0.061922 s, paired -3.23% [-8.26, -0.16], wins 15/20; frontier 0.0270/0.0250 s; post-frontier -3.70%
+K=8 t=6: 0.246178 / 0.250933 s, paired +1.55% [-4.27, +7.85], wins 8/20; frontier 0.2135/0.2180 s; post-frontier +0.83%
+K=8 t=12: 0.631919 / 0.638130 s, paired +2.08% [-1.91, +4.61], wins 7/20; frontier 0.5840/0.5930 s; post-frontier -3.04%
+K=9 t=1: 6.341455 / 6.287299 s, paired -0.96% [-1.86, +0.48], wins 14/20; frontier 0.0440/0.0445 s; post-frontier -0.92%
+K=9 t=6: 1.171721 / 1.182964 s, paired +1.36% [-0.47, +1.73], wins 6/20; frontier 0.2945/0.3050 s; post-frontier -0.29%
+K=9 t=12: 1.178809 / 1.196462 s, paired +1.10% [-0.05, +3.04], wins 6/20; frontier 0.5755/0.5995 s; post-frontier -0.75%
+Intervals are descriptive nominal 95.86% sign-based intervals conditional on independent pairs; no multiple-comparison adjustment. Frontier timing is rounded to milliseconds; post-frontier time is subtraction, not a pure worker-only benchmark.

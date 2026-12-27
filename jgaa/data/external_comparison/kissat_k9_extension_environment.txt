@@ -1,0 +1,14 @@
+Additional degree-9 Kissat screening trials (26 December 2026).
+Virtual CPU model: AMD EPYC 9V45 96-Core Processor.
+Python 3.12.16; PySAT 1.9.dev27 (Kissat 4.0.4).
+Original benchmark.py, run_trial_k9.py and existing PySAT binary reused.
+Commands (concurrent, one solver process per logical CPU):
+  taskset -c 4 python3 run_trial_k9.py 9 kissat r3 600
+  taskset -c 6 python3 run_trial_k9.py 9 kissat r4 600
+  taskset -c 8 python3 run_trial_k9.py 9 kissat r5 600
+Each wrapper measures whole-process elapsed time and writes raw JSONL results.
+SHA-256:
+  benchmark.py: fab0c7ba18adddd6456d3643d7420211ef9b0155ec37f32c461ce1dd2a776cf0
+  run_trial_k9.py: 78c09248d65b96337bd4c1a7ee592c698f9a5c400062c9fed7870479686989dc
+  pysolvers.cpython-312-x86_64-linux-gnu.so: 1b938c6a7ad751d13decb7ae818cbf349df038b022a94949f7e53d36ee133c40
+The original two degree-9 Kissat runs were retained, not replaced.

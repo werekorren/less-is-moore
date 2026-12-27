@@ -1,0 +1,8 @@
+Requested balanced frontier: 768 jobs
+PROBE id=17 len=12 path=82:0,91:3,100:4,109:2,118:6,127:5,136:8,145:7,208:5,199:2,163:6,172:7,
+Balanced search: 1 thread(s), 1 adaptive MRV jobs, frontier symmetry-pruned=364 equivalent branches, frontier-build=0.244s
+Status printout interval: 10sec
+Depth profiling: bin=1 (405 bins), sample stride=65536 nodes
+[2026-12-20 14:03:48 +0100] status elapsed=00:00:10 jobs(done/run/queued)=0/1/0 task_done=0.000% nodes=196608 (live=196608) assign=902722 rate=19257 now/19257 avg n/s rss=1.4MiB peak=1.4MiB trail[p50,p90,maxseen]=[125,125,129]/405 age[p50,p90,max]=[00:00:10,00:00:10,00:00:10] livejob_nodes[p50,p90]=[0.20M,0.20M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[196608,196608] max=T0
+[2026-12-20 14:04:01 +0100] status elapsed=00:00:23 jobs(done/run/queued)=0/1/0 task_done=0.000% nodes=458752 (live=458752) assign=2107321 rate=21309 now/20379 avg n/s rss=1.4MiB peak=1.4MiB trail[p50,p90,maxseen]=[117,117,129]/405 age[p50,p90,max]=[00:00:23,00:00:23,00:00:23] livejob_nodes[p50,p90]=[0.46M,0.46M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[458752,458752] max=T0
+[2026-12-20 14:04:13 +0100] status elapsed=00:00:35 jobs(done/run/queued)=0/1/0 task_done=0.000% nodes=720896 (live=720896) assign=3318377 rate=21061 now/20622 avg n/s rss=1.4MiB peak=1.4MiB trail[p50,p90,maxseen]=[121,121,129]/405 age[p50,p90,max]=[00:00:35,00:00:35,00:00:35] livejob_nodes[p50,p90]=[0.72M,0.72M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[720896,720896] max=T0

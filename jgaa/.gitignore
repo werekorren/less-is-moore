@@ -1,0 +1,17 @@
+/results/
+/solver/run_k*/
+/versions/*/run_k*/
+/solver/moore_k[0-9]*
+/versions/*/moore_k[0-9]*
+/solver/moore_filter_test*
+/versions/*/moore_filter_test*
+/solver/experiments/results/
+/versions/*/experiments/results/
+__pycache__/
+*.pyc
+.DS_Store
+*.new
+*.tmp
+# These two archived depth artifacts are evidence, not disposable build outputs.
+!/solver/moore_k9_depth.csv
+!/solver/moore_k9_depth.tex

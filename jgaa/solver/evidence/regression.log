@@ -1,0 +1,25 @@
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k7_2_optimized (K=7, CHECK=2, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k8_0_optimized (K=8, CHECK=0, STATUS=30sec)
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k9_0_optimized (K=9, CHECK=0, STATUS=30sec)
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k8_1_optimized (K=8, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k9_1_optimized (K=9, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k8_2_optimized (K=8, CHECK=2, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_sumj/tmp/tmp7wip6osp/k9_2_optimized (K=9, CHECK=2, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+PASS K=8 CHECK=0 optimized: (588, 1557)
+PASS K=9 CHECK=0 optimized: (125935, 465299)
+PASS K=8 CHECK=1 optimized: (588, 1557)
+PASS K=9 CHECK=1 optimized: (125935, 465299)
+PASS K=8 CHECK=2 optimized: (588, 1557)
+PASS K=9 CHECK=2 optimized: (125935, 465299)
+ALL REGRESSION TESTS PASSED

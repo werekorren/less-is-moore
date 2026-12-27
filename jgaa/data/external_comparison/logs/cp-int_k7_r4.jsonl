@@ -1,0 +1,2 @@
+{"event": "model", "backend": "cp-int", "version": "9.15.6755", "k": 7, "vars": 540, "constraints": 506, "setup": 0.0027306169999974372}
+{"result": "SAT", "setup": 0.0027306169999974372, "solve": 0.23687753500001918, "wall": 0.23960815200001662, "branches": 1735, "conflicts": 0, "solver_wall": 0.23635145800000001, "verified": true}

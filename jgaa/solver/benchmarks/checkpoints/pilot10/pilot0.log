@@ -1,0 +1,16 @@
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Running K=10 with 4 threads; manifest SHA256=a727a7c437e99c8d11a89be147059c589cad8ec6aca449af2a441bc17a32ea55
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 768 jobs
+Intra-job checkpointing: enabled every 1 seconds
+Job order: deterministic shuffle seed=57 (frontier IDs unchanged)
+Balanced search: 4 thread(s), 487 adaptive MRV jobs, frontier symmetry-pruned=364 equivalent branches, frontier-build=0.227s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 2sec
+Depth profiling: bin=1 (405 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/487 previously completed jobs, nodes=0
+[2026-12-20 14:50:09 +0100] status elapsed=00:00:02 jobs(done/run/queued)=0/4/483 task_done=0.000% nodes=131072 (live=131072) assign=487177 rate=63214 now/63214 avg n/s rss=1.7MiB peak=1.7MiB trail[p50,p90,maxseen]=[125,125,163]/405 age[p50,p90,max]=[00:00:02,00:00:02,00:00:02] livejob_nodes[p50,p90]=[0.07M,0.07M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] ckpt_writes=8 active_saved=4/4 ckpt_nodes=254976 max_since_ckpt=0.1s core_nodes[min,max]=[0,65536] max=T0 | T0:J156/0j/0.07M/d125*/00:00:02 T1:J367/0j/0.00M/d98*/00:00:02 T2:J253/0j/0.00M/d100*/00:00:02 T3:J195/0j/0.07M/d127*/00:00:02
+[2026-12-20 14:50:11 +0100] status elapsed=00:00:04 jobs(done/run/queued)=0/4/483 task_done=0.000% nodes=327680 (live=327680) assign=1218168 rate=95860 now/79449 avg n/s rss=1.8MiB peak=1.8MiB trail[p50,p90,maxseen]=[128,128,166]/405 age[p50,p90,max]=[00:00:04,00:00:04,00:00:04] livejob_nodes[p50,p90]=[0.07M,0.07M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] ckpt_writes=16 active_saved=4/4 ckpt_nodes=512000 max_since_ckpt=0.1s core_nodes[min,max]=[65536,131072] max=T0 | T0:J156/0j/0.13M/d128*/00:00:04 T1:J367/0j/0.07M/d127*/00:00:04 T2:J253/0j/0.07M/d132*/00:00:04 T3:J195/0j/0.07M/d127*/00:00:04

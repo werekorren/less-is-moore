@@ -1,0 +1,3 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=57 -DMOORE_CHECK_LEVEL=1 -DSTATUS_PRINTOUT=\"5sec\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=65536 -DSTATUS_DETAIL=0   main.c moore_matrix.c -o moore_smoke57 -lm

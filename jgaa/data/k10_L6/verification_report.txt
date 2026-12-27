@@ -1,0 +1,7 @@
+PASS: byte-identical regenerated manifests; 932 unique prefix-free paths.
+PASS: all L6 durable records, L6 and L12 profiles agree job-by-job: 4,064,117,862 nodes, 15,549,832,006 assignments.
+PASS: per-job depth counts sum to archived L6 histogram; no active snapshots; final log and history reconcile.
+Binary identity: recorded hash 81009f1013a6bc04625fff962abdd3c027aa4d8865d7d585a0c2adb4db57b89a (supplied L6 binary checked)
+{"threads": 6, "wall_seconds": 50194.155274, "worker_seconds": 299585.2015971, "worker_hours": 83.21811155475, "busy_fraction": 0.9947546016122244, "nodes_per_wall_second": 80967.95014907178, "nodes_per_worker_second": 13565.816470019328, "median_job_seconds": 179.92904275, "p90_job_seconds": 744.03824184, "max_job_seconds": 10763.9870381, "top93_fraction": 0.38304776893396075}
+{"threads": 12, "wall_seconds": 55875.553225, "worker_seconds": 657198.986240196, "worker_hours": 182.55527395561, "busy_fraction": 0.9801528401186225, "nodes_per_wall_second": 72735.16998810887, "nodes_per_worker_second": 6183.998982181369, "median_job_seconds": 397.3983796, "p90_job_seconds": 1737.6874865599998, "max_job_seconds": 17704.865121, "top93_fraction": 0.3807130785424755}
+This audits the recorded coverage and work; it is not an independent proof certificate for all pruning.

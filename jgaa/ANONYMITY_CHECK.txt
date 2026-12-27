@@ -1,0 +1,32 @@
+Checked 2776 text payloads or nested archive members, plus all paths, for known author names, usernames, public repository links, local workspace/project paths, e-mail addresses and binary content. No matches remain. No Git history or compiled artifacts included. Zip metadata normalized. Hardware descriptions, numerical timestamps and original source text are retained; indirect identification is still possible. The repository hosting account and commits must separately be anonymized.
+
+External-comparison addendum: new source, output matrices, raw timing logs and
+documentation checked for known identifying names, paths and prior public
+repository URLs. No new identifying matches or external binaries included.
+
+The added degree-9 script, summary, documentation and raw timing records
+were checked for identifying names, paths and prior public repository URLs.
+The local build directory in the CHECK=2 compiler log was replaced with a neutral placeholder. No new identifying matches or external binaries are included.
+
+The extended GenReg timing record, wrapper output and revised analysis files
+were checked for identifying names, paths and prior public repository URLs.
+No new identifying matches or external binaries are included.
+
+The new Kissat raw records, reanalysis script and reproduction command
+were scanned for identifying paths, names and public repository URLs.
+The archive does not contain additional binaries or identifying metadata.
+
+The new unrooted-symmetry evidence and reproduction instructions were scanned for identifying paths, names and public repository URLs. No new identifying matches or executable files are included.
+
+Revision cycle 2: new scripts, raw logs, metadata and source-correspondence notes checked for author names, laptop names, local project and workspace paths. Audit build paths normalized to repository-relative placeholders; only text evidence, not newly compiled executables, included. No account or Git history added.
+
+Degree-8 reproduction evidence contains only source files, numeric logs, generic compiler and CPU descriptions, hashes and verification scripts. Neither the supplied laptop executable nor owner/archive metadata is included.
+
+Degree-10 L6 evidence: raw text ledger, logs, depth data and generic plot retained. The uploaded solver binary and lock file were excluded; no identifying paths, names or account metadata found in the additional text files.
+
+Cycle 5: only generic candidate-generation source, reference labels and verification scripts added; no identifying paths, names, binary or account metadata.
+
+Cycle 6: added pinned benchmark source, text logs, CSVs, generic platform
+metadata and source/hash checks. Build paths replaced with neutral
+placeholders; supplied executables and transient Python caches excluded.
+No new author identifiers, local project paths or account metadata retained.

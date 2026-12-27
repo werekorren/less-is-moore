@@ -1,0 +1,20 @@
+Searching degree 8 Moore graph with balanced-frontier CSP solver + exact path propagation...
+nodes=588 assignments=1557
+No graph found.
+Wall time: 0.025938 seconds
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Balanced search: 4 thread(s), 88 adaptive MRV jobs, frontier symmetry-pruned=45 equivalent branches, frontier-build=0.012s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 30sec
+Depth profiling: bin=1 (196 bins), sample stride=1 nodes
+[2026-12-20 15:46:48 +0100] status elapsed=00:00:00 jobs(done/run/queued)=88/0/0 task_done=100.000% nodes=588 (live=0) assign=1557 rate=169030 now/169030 avg n/s rss=1.4MiB peak=1.4MiB trail[p50,p90,maxseen]=[0,0,83]/196 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[127,168] max=T0
+Per-thread search work:
+  T00 jobs=    24 nodes=         168 assignments=         458 busy=    0.003s
+  T01 jobs=    22 nodes=         127 assignments=         309 busy=    0.003s
+  T02 jobs=    17 nodes=         145 assignments=         398 busy=    0.003s
+  T03 jobs=    25 nodes=         148 assignments=         392 busy=    0.003s
+EXHAUSTED frontier: 88/88 jobs
+Correctness mode: level 1
+Depth profile: bin=1 (196 bins), sample-stride=1, files=moore_k8_depth.csv moore_k8_depth.tex moore_k8_depth.png

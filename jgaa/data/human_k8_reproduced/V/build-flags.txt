@@ -1,0 +1,1 @@
+gcc -O3 -march=native -I. -mtune=native -flto -std=c11 main.c moore_matrix.c -o human_k8

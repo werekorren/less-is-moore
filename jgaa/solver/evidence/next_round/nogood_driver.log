@@ -1,0 +1,40 @@
+Building <benchmark-workspace>/moore_next_round/tests/nogood/ref_k7 (K=7, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/nogood/ref_k8 (K=8, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/nogood/ref_k9 (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/nogood/new_k7 (K=7, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/nogood/new_k8 (K=8, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/nogood/new_k9 (K=9, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+7 ref 0 0.013934 1 0
+OK: n=50, degree=7, girth=5
+7 new 0 0.013432 1 0
+K 7 median ref/new 0.013934 0.013432
+8 ref 0 0.040442 588 1557
+8 new 0 0.025213 588 1557
+K 8 median ref/new 0.040442 0.025213
+9 ref 0 0.822953 125935 465299
+9 new 0 0.853041 125935 465299
+9 new 1 0.811715 125935 465299
+9 ref 1 0.793043 125935 465299
+9 ref 2 0.799505 125935 465299
+9 new 2 0.841731 125935 465299
+9 new 3 0.843476 125935 465299
+9 ref 3 0.805013 125935 465299
+9 ref 4 0.799053 125935 465299
+9 new 4 0.930765 125935 465299
+K 9 median ref/new 0.799505 0.843476
+10 17 ref 0.513761 14682 68490
+10 17 new 0.563764 14678 68480
+CONFLICT attempted=7387 proved=3149 jumps=1 frames=1 learned=3146 hits=134
+10 89 ref 2.369329 71291 331614
+10 89 new 2.452815 71260 331519
+CONFLICT attempted=35814 proved=16245 jumps=5 frames=7 learned=16234 hits=724
+10 233 ref 1.046192 39053 144039
+10 233 new 1.069009 39053 144039
+CONFLICT attempted=20412 proved=10454 jumps=0 frames=0 learned=10425 hits=131

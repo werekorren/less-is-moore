@@ -1,0 +1,5 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=9 -DMOORE_CHECK_LEVEL=2 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=65536 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=256 -DPATH_AUDIT_MASK=127 -DMOORE_REGIN_SAMPLE_MASK=127 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/test_sampled/moore_ck9 -lm
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information

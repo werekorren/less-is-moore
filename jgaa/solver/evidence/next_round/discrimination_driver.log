@@ -1,0 +1,21 @@
+Building <benchmark-workspace>/moore_next_round/tests/discrimination/ref_k9 (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/discrimination/new_k9 (K=9, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+9 ref 0 0.817435 125935 465299
+9 new 0 1.417456 200342 767141
+9 new 1 1.23685 200342 767141
+9 ref 1 0.794691 125935 465299
+9 ref 2 0.727278 125935 465299
+9 new 2 1.325397 200342 767141
+9 new 3 1.302249 200342 767141
+9 ref 3 0.845379 125935 465299
+9 ref 4 0.793694 125935 465299
+9 new 4 1.439429 200342 767141
+K 9 median ref/new 0.794691 1.325397
+10 17 ref 0.517185 14682 68490
+10 17 new 1.574428 47351 205288
+10 89 ref 2.269730 71291 331614
+10 89 new 5.863601 157389 681573
+10 233 ref 0.950732 39053 144039
+10 233 new 1.180324 41266 163867

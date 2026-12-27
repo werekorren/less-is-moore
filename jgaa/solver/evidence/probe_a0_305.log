@@ -1,0 +1,5 @@
+
+libgomp: Error reading core/socket topology
+PREFIX id=305 path=82:2,91:3,100:4,109:0,118:6,127:5,136:8,145:7,208:3,199:5,172:2,190:8,181:7,155:6,209:4,200:0,191:7,173:8,182:3,
+PROBE result=0 nodes=1 assignments=0 hist=ff38f5e253967856 wall=0.000026 writes=0 bytes=0 write_seconds=0.000000 restores=0 restored_nodes=0
+111 1

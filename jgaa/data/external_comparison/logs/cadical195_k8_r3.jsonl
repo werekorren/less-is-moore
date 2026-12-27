@@ -1,0 +1,2 @@
+{"event": "model", "backend": "cadical195", "version": "1.9.dev27", "k": 8, "vars": 5292, "clauses": 61746, "setup": 0.030976264000003084}
+{"result": "UNSAT", "setup": 0.030976264000003084, "solve": 0.14197385500000337, "wall": 0.17295011900000645, "stats": {"restarts": 36, "conflicts": 5936, "decisions": 6936, "propagations": 1279852}}

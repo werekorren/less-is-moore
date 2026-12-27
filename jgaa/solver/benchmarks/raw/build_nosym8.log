@@ -1,0 +1,9 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=8 -DMOORE_CHECK_LEVEL=2 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DENABLE_FRONTIER_SYMMETRY_CANON=0 -DENABLE_STATIC_SYMMETRY_PREFIX=0 -DMOORE_AUDIT_INTERVAL=256 -DPATH_AUDIT_MASK=127 main.c moore_matrix.c -o moore_nosym8 -lm
+moore_matrix.c:126:17: warning: ‘sym_mask’ defined but not used [-Wunused-variable]
+  126 | static uint64_t sym_mask[SYM_COUNT ? SYM_COUNT : 1];
+      |                 ^~~~~~~~
+moore_matrix.c:125:17: warning: ‘sym_var’ defined but not used [-Wunused-variable]
+  125 | static uint32_t sym_var[SYM_COUNT ? SYM_COUNT : 1];
+      |                 ^~~~~~~

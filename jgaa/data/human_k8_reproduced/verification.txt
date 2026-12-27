@@ -1,0 +1,6 @@
+V baseline: 272.937157051 s (one complete process run)
+L1 baseline: 738.796032700 s
+All 74 maximum-depth milestones coincide with L1 and historical logs; last (15317859, 129)
+V single-CPU solver process median: 0.030769 s; internal wall median 0.029678 s
+V process-to-process speedup: 8870.5241x
+V/L1 baseline times: 2.7068x L1/V

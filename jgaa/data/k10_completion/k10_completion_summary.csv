@@ -1,0 +1,23 @@
+metric,value,unit,source
+degree,10,,final user log
+completion_date,2026-12-22,,final user log
+workers,12,,T00–T11
+actual_frontier_jobs,932,jobs,EXHAUSTED frontier and AUDIT
+completed_frontier_jobs,932,jobs,EXHAUSTED frontier and AUDIT
+nodes,4064117862,nodes,solver and AUDIT
+assignments,15549832006,assignments,solver and AUDIT
+check_level,1,,final user log
+final_invocation_wall_seconds,52164.41041,s,solver Wall time
+cumulative_job_worker_seconds,657198.986,worker-s,AUDIT
+restores,12,checkpoints,final invocation checkpoint summary
+restored_nodes,61186048,nodes,final invocation checkpoint summary
+checkpoint_writes,4716,writes,final invocation checkpoint summary
+checkpoint_bytes,185077804,bytes,final invocation checkpoint summary
+checkpoint_worker_write_seconds,69.829594,worker-s,final invocation checkpoint summary
+peak_reported_rss,13.8,MiB,final status
+unfinished_checkpoints,0,checkpoints,SNAPSHOT AUDIT
+final_depth_maxseen,176,assigned-variable trail depth,final status
+max_trail_capacity,405,assigned-variable trail capacity,final status
+depth_bin,1,,final user log
+depth_sample_stride,1,nodes,final user log
+total_recorded_wall_seconds,55875.553225,s,sum of run_history.csv wall_seconds

@@ -1,0 +1,5 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+AUDIT: 88/88 exact frontier paths have durable UNSAT records; nodes=588, assignments=1,557, worker_seconds=0.018
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+COMPLETE: all generated frontier paths have durable exhaustion records.

@@ -1,0 +1,55 @@
+Building <benchmark-workspace>/moore_next_round/tests/unrooted/ref_k7 (K=7, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/unrooted/ref_k8 (K=8, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/unrooted/ref_k9 (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/unrooted/new_k7 (K=7, CHECK=1, STATUS=30sec)
+In file included from moore_matrix.c:3336:
+deep_symmetry.inc: In function ‘iso_form’:
+deep_symmetry.inc:37:13: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   37 |             for(unsigned x=0;x<d;++x)h=iso_mix(h,m[x]);next[u]=h;
+      |             ^~~
+deep_symmetry.inc:37:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   37 |             for(unsigned x=0;x<d;++x)h=iso_mix(h,m[x]);next[u]=h;
+      |                                                        ^~~~
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/unrooted/new_k8 (K=8, CHECK=1, STATUS=30sec)
+In file included from moore_matrix.c:3336:
+deep_symmetry.inc: In function ‘iso_form’:
+deep_symmetry.inc:37:13: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   37 |             for(unsigned x=0;x<d;++x)h=iso_mix(h,m[x]);next[u]=h;
+      |             ^~~
+deep_symmetry.inc:37:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   37 |             for(unsigned x=0;x<d;++x)h=iso_mix(h,m[x]);next[u]=h;
+      |                                                        ^~~~
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/unrooted/new_k9 (K=9, CHECK=1, STATUS=30sec)
+In file included from moore_matrix.c:3336:
+deep_symmetry.inc: In function ‘iso_form’:
+deep_symmetry.inc:37:13: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   37 |             for(unsigned x=0;x<d;++x)h=iso_mix(h,m[x]);next[u]=h;
+      |             ^~~
+deep_symmetry.inc:37:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   37 |             for(unsigned x=0;x<d;++x)h=iso_mix(h,m[x]);next[u]=h;
+      |                                                        ^~~~
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+7 ref 0 0.015349 1 0
+OK: n=50, degree=7, girth=5
+7 new 0 0.014638 1 0
+K 7 median ref/new 0.015349 0.014638
+8 ref 0 0.032571 588 1557
+8 new 0 0.123414 570 1495
+K 8 median ref/new 0.032571 0.123414
+9 ref 0 0.861191 125935 465299
+9 new 0 3.115238 119830 444246
+9 new 1 3.146456 119830 444246
+9 ref 1 0.925173 125935 465299
+9 ref 2 0.95133 125935 465299
+9 new 2 3.271144 119830 444246
+9 new 3 2.900834 119830 444246
+9 ref 3 0.885209 125935 465299
+9 ref 4 0.939293 125935 465299
+9 new 4 2.972145 119830 444246
+K 9 median ref/new 0.925173 3.115238

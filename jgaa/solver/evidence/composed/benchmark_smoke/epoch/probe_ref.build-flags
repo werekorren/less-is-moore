@@ -1,0 +1,1 @@
+gcc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -DK=10 -DMOORE_CHECK_LEVEL=1 -DDEPTH_SAMPLE_STRIDE=1 <benchmark-workspace>/moore_incremental/src/sumj_probe.c -o <benchmark-workspace>/moore_incremental/tests/benchmark_smoke/epoch/probe_ref -lm

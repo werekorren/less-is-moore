@@ -1,0 +1,6 @@
+MOORE_PAUSE_PROTOCOL=1
+Requested balanced frontier: 1536 jobs
+Searching degree 10 Moore graph with balanced-frontier CSP solver + exact path propagation...
+
+Byte-identical to data/k10_completion/frontier.txt.
+SHA-256: 3e72cf3017bb240824c59e778170e893bf12f145526a27e4bb6c2afdd75a94a9

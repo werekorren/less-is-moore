@@ -1,0 +1,21 @@
+OK: n=50, degree=7, girth=5
+Run  1: 0.004769 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  2: 0.004914 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  3: 0.007152 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  4: 0.004918 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  5: 0.005069 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  6: 0.006241 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  7: 0.005049 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  8: 0.004772 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run  9: 0.005638 seconds; verified_graph
+OK: n=50, degree=7, girth=5
+Run 10: 0.004234 seconds; verified_graph
+Minimum: 0.004234 s; median: 0.004983 s; max: 0.007152 s

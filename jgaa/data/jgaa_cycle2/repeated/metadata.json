@@ -1,0 +1,162 @@
+{
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "cpu": "model name\t: AMD EPYC 9V45 96-Core Processor",
+  "affinity": "0,1,2,3",
+  "check": 1,
+  "repeats": 5,
+  "seed": 20261226,
+  "flags": [
+    "-std=c11",
+    "-O3",
+    "-march=native",
+    "-mtune=native",
+    "-flto",
+    "-fopenmp",
+    "-DNDEBUG",
+    "-DK=9",
+    "-DMOORE_CHECK_LEVEL=1",
+    "-DSTATUS_PRINTOUT=\"1d\"",
+    "-DDEPTH_BIN_SIZE=0",
+    "-DDEPTH_SAMPLE_STRIDE=1",
+    "-DSTATUS_DETAIL=0"
+  ],
+  "env": {
+    "OMP_DYNAMIC": "false",
+    "OMP_PLACES": "{0},{1},{2},{3}",
+    "OMP_PROC_BIND": "close",
+    "OMP_NUM_THREADS": "4",
+    "LC_ALL": "C"
+  },
+  "target": 768,
+  "workers": 4,
+  "sources": {
+    "legacy": {
+      "snapshot": "00_legacy",
+      "sha256": "302cd73e6e6e9fa3227bc4048dc3309e4e6d859f4ca2e82a21d3cb169b2012a9",
+      "flags": []
+    },
+    "coverage": {
+      "snapshot": "01_coverage",
+      "sha256": "c4b10e56a8972a6034b33d10cdea04b13ef91759f3dcb22e819a6f78f5cb50fc",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4"
+      ]
+    },
+    "unique": {
+      "snapshot": "02_unique",
+      "sha256": "bd53c73cfbace6280cd7be3bc9af6e0be6ad56d4cca37143016dfccab0cd1a6c",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4"
+      ]
+    },
+    "singleton": {
+      "snapshot": "03_hall_pairs",
+      "sha256": "8e72e25e5dcabd10c118eacdb0c13b8c7906dfc9fce15fc7147d476f2e63f511",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=0"
+      ]
+    },
+    "hall_pairs": {
+      "snapshot": "03_hall_pairs",
+      "sha256": "8e72e25e5dcabd10c118eacdb0c13b8c7906dfc9fce15fc7147d476f2e63f511",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1"
+      ]
+    },
+    "full_hall": {
+      "snapshot": "04_fullhall",
+      "sha256": "a47189b541ed3d5a80b465001e2191c41440d52337aaf34bd37c5a91b775742d",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=0",
+        "-DPATH_FULL_HALL=1"
+      ]
+    },
+    "reference": {
+      "snapshot": "05_rowhall",
+      "sha256": "c5fb93541c5a318db0b0772f9395a3892bd857b615924077a4aef4ef5d8d3d83",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1",
+        "-DPATH_FULL_HALL=0",
+        "-DPATH_ROW_HALL=1"
+      ]
+    },
+    "dual": {
+      "snapshot": "06_dual",
+      "sha256": "2f55c3324808eca9b0324015e6a3b01e3f77279d9d10e62173c53ebb99492f7d",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1",
+        "-DPATH_FULL_HALL=0",
+        "-DPATH_ROW_HALL=1",
+        "-DPATH_DUAL=1"
+      ]
+    },
+    "incidence": {
+      "snapshot": "07_incidence",
+      "sha256": "17cb023faec51c813415cce80ef1b58817185b0143794fae43a17d677e71aeaf",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1",
+        "-DPATH_FULL_HALL=0",
+        "-DPATH_ROW_HALL=1",
+        "-DPATH_DUAL=1",
+        "-DPATH_BRANCHING=1"
+      ]
+    },
+    "impact": {
+      "snapshot": "08_impact",
+      "sha256": "7636c38757a66685c18c0e0a5271f211d2de1ab7ae88a38a70b44736ddcf63f7",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1",
+        "-DPATH_FULL_HALL=0",
+        "-DPATH_ROW_HALL=1",
+        "-DPATH_DUAL=1",
+        "-DPATH_BRANCHING=1"
+      ]
+    },
+    "bitset": {
+      "snapshot": "09_fastmatch",
+      "sha256": "e6a40adcb51ecc741176369e3f22a3866efa2074ca8e1abb0798c2b52075d79e",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1",
+        "-DPATH_FULL_HALL=0",
+        "-DPATH_ROW_HALL=1",
+        "-DPATH_DUAL=1",
+        "-DPATH_BRANCHING=1",
+        "-DFAST_BLOCK_MATCH=1"
+      ]
+    },
+    "dirty": {
+      "snapshot": "10_dirty",
+      "sha256": "7426a93209eedcb87e1f75607820d235c410d853245a352c812bdd04a5cc44cf",
+      "flags": [
+        "-DPATH_COVERAGE=1",
+        "-DPATH_MIN_DEGREE=4",
+        "-DPATH_PAIRS=1",
+        "-DPATH_FULL_HALL=0",
+        "-DPATH_ROW_HALL=1",
+        "-DPATH_DUAL=1",
+        "-DPATH_BRANCHING=1",
+        "-DFAST_BLOCK_MATCH=1",
+        "-DFAST_DIRTY=1"
+      ]
+    }
+  },
+  "manifest_sha256": "7bd1f2bebddec18c0333e73a40404206d13254071dbf10aada0479cd92ef1ab3"
+}

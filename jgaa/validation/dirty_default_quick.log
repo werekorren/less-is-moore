@@ -1,0 +1,9 @@
+OK: n=50, degree=7, girth=5
+{'revision': 'sum_to_j', 'degree': 7, 'threads': 4, 'target': 128, 'actual_jobs': 31, 'nodes': 1, 'assignments': 0, 'wall_seconds': 0.013378, 'result': 'verified_graph', 'check': 2, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 8, 'threads': 4, 'target': 128, 'actual_jobs': 88, 'nodes': 588, 'assignments': 1557, 'wall_seconds': 0.028722, 'result': 'exhausted', 'check': 2, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 9, 'threads': 4, 'target': 768, 'actual_jobs': 555, 'nodes': 125935, 'assignments': 465299, 'wall_seconds': 0.930411, 'result': 'exhausted', 'check': 2, 'repetition': 1}
+OK: n=50, degree=7, girth=5
+{'revision': 'latest', 'degree': 7, 'threads': 4, 'target': 128, 'actual_jobs': 31, 'nodes': 1, 'assignments': 0, 'wall_seconds': 0.018259, 'result': 'verified_graph', 'check': 2, 'repetition': 1}
+{'revision': 'latest', 'degree': 8, 'threads': 4, 'target': 128, 'actual_jobs': 88, 'nodes': 588, 'assignments': 1557, 'wall_seconds': 0.031491, 'result': 'exhausted', 'check': 2, 'repetition': 1}
+{'revision': 'latest', 'degree': 9, 'threads': 4, 'target': 768, 'actual_jobs': 555, 'nodes': 125935, 'assignments': 465299, 'wall_seconds': 0.914915, 'result': 'exhausted', 'check': 2, 'repetition': 1}
+All configurations passed; wall time depends on hardware.

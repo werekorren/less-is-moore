@@ -1,0 +1,7 @@
+variant,expected,cases,trials,verified_cases,unknown_trials,pin_reject_cases,root_resolved_cases,nodes_sum,assignments_sum,median_case_wall_s,sum_case_medians_s,sum_case_median_process_s
+composed,SAT,1,1,1,0,0,0,15,102,0.0005636,0.0005636,0.0055882
+composed,UNSAT,48,48,48,0,0,0,1264,3500,0.0003904,0.0247208,0.23784180000000005
+final,SAT,1,1,1,0,0,0,15,102,0.0007817,0.0007817,0.0065384
+final,UNSAT,48,48,48,0,0,0,1132,3027,0.00025770000000000003,0.017254300000000004,0.23366590000000004
+short_cycle,SAT,1,1,1,0,0,0,23,138,0.0005674,0.0005674,0.0051458
+short_cycle,UNSAT,48,48,48,0,0,0,1837,5759,0.0005046,0.029729599999999995,0.24622669999999997

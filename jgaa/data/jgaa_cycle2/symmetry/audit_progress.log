@@ -1,0 +1,12 @@
+K=7: 120 complete first-use rows normalized
+K=8: 720 complete first-use rows normalized
+K=9: 5040 complete first-use rows normalized
+K=10: 40320 complete first-use rows normalized
+OK: n=50, degree=7, girth=5
+7 default {'orbit_discards': 1, 'dedup_discards': 0, 'orbit_caps': 0, 'canon_caps': 0, 'replayed_states': 1, 'permutations': 120} independently verified graph
+OK: n=50, degree=7, girth=5
+7 cap1 {'orbit_discards': 0, 'dedup_discards': 0, 'orbit_caps': 35, 'canon_caps': 1, 'replayed_states': 1, 'permutations': 120} independently verified graph
+8 default {'orbit_discards': 6, 'dedup_discards': 61, 'orbit_caps': 0, 'canon_caps': 0, 'replayed_states': 255, 'permutations': 720} exhausted
+8 cap1 {'orbit_discards': 0, 'dedup_discards': 0, 'orbit_caps': 615, 'canon_caps': 281, 'replayed_states': 281, 'permutations': 720} exhausted
+9 default {'orbit_discards': 23, 'dedup_discards': 213, 'orbit_caps': 0, 'canon_caps': 0, 'replayed_states': 753, 'permutations': 5040} exhausted
+ALL independent witness and first-use tests passed.

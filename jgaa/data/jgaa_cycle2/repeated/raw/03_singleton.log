@@ -1,0 +1,16 @@
+Requested balanced frontier: 768 jobs
+Balanced search: 4 thread(s), 555 adaptive MRV jobs, frontier symmetry-pruned=236 equivalent branches, frontier-build=0.230s
+Status printout interval: 1d
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+[2026-12-26 20:35:38 +0100] status elapsed=00:00:03 jobs(done/run/queued)=555/0/0 task_done=100.000% nodes=365144 (live=0) assign=1551643 rate=109404 now/109404 avg n/s rss=1.5MiB peak=1.5MiB trail[p50,p90,maxseen]=[0,0,91]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[90370,92585] max=T2
+Per-thread search work:
+  T00 jobs=   124 nodes=       90370 assignments=      381895 busy=    3.334s
+  T01 jobs=   157 nodes=       91226 assignments=      385702 busy=    3.337s
+  T02 jobs=   154 nodes=       92585 assignments=      397500 busy=    3.335s
+  T03 jobs=   105 nodes=       90963 assignments=      386546 busy=    3.335s
+Correctness mode: level 1
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+Searching degree 9 Moore graph with balanced-frontier CSP solver + full residual-orbit symmetry...
+nodes=365144 assignments=1551643
+No graph found.
+Wall time: 3.580242 seconds

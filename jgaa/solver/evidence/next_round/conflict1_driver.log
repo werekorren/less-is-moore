@@ -1,0 +1,40 @@
+Building <benchmark-workspace>/moore_next_round/tests/conflict1/ref_k7 (K=7, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/conflict1/ref_k8 (K=8, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/conflict1/ref_k9 (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/conflict1/new_k7 (K=7, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/conflict1/new_k8 (K=8, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/conflict1/new_k9 (K=9, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+7 ref 0 0.012007 1 0
+OK: n=50, degree=7, girth=5
+7 new 0 0.015235 1 0
+K 7 median ref/new 0.012007 0.015235
+8 ref 0 0.025276 588 1557
+8 new 0 0.023373 588 1557
+K 8 median ref/new 0.025276 0.023373
+9 ref 0 0.844979 125935 465299
+9 new 0 0.885972 125935 465299
+9 new 1 0.866953 125935 465299
+9 ref 1 0.869925 125935 465299
+9 ref 2 0.82204 125935 465299
+9 new 2 0.861431 125935 465299
+9 new 3 0.850993 125935 465299
+9 ref 3 0.842159 125935 465299
+9 ref 4 0.749235 125935 465299
+9 new 4 0.761576 125935 465299
+K 9 median ref/new 0.842159 0.861431
+10 17 ref 0.486283 14682 68490
+10 17 new 0.487615 14682 68490
+CONFLICT attempted=7523 proved=3284 jumps=2 frames=2 learned=0 hits=0
+10 89 ref 2.114859 71291 331614
+10 89 new 2.410320 71274 331587
+CONFLICT attempted=36544 proved=16965 jumps=7 frames=9 learned=0 hits=0
+10 233 ref 1.029621 39053 144039
+10 233 new 0.970251 39053 144039
+CONFLICT attempted=20543 proved=10572 jumps=0 frames=0 learned=0 hits=0

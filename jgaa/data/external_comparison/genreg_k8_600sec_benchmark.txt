@@ -1,0 +1,28 @@
+GenReg degree-8, extended 600-second benchmark
+Date: 2026-12-26
+Host CPU model: AMD EPYC 9V45 96-Core Processor
+Single logical CPU: 0 (taskset)
+GenReg binary SHA-256: 162636c7a81efb8542ac246122cde12f8df1ebebe3ca9dbc9ccce7067e2c986b
+Command: taskset -c 0 python3 run_genreg.py 8 long600 600
+Generator arguments: ./GenReg 65 8 5 -a stdout
+Time limit: 600 s
+Measured elapsed time: 600.001922 s
+Wrapper exit status: 124 (process terminated at time limit)
+Classification: TIMEOUT (censored), not UNSAT
+No graph output; no completed enumeration summary.
+
+[stdout]
+(empty)
+
+[stderr]
+
+          GENREG - Generator fuer regulaere Graphen
+          65 Knoten, Grad 8, Taillenweite mind. 5
+          Erzeugung gestartet...
+
+[wrapper timing]
+real 600.001922
+[wrapper exit record]
+124
+
+The original 60-second run is preserved separately. The measured elapsed duration is not a completed search time.

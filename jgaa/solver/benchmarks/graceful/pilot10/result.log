@@ -1,0 +1,1 @@
+PASS graceful SIGINT: 6 active jobs, 13,360,128 saved nodes, wall-to-ack=0.0671s, exact in-memory/disk count match

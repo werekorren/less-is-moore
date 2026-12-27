@@ -1,0 +1,9 @@
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 4 unfinished job checkpoints; saved nodes=648,192; 0 stale snapshots for completed jobs ignored.
+INCOMPLETE: 487 jobs still require search.
+
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 4 unfinished job checkpoints; saved nodes=1,028,096; 0 stale snapshots for completed jobs ignored.
+INCOMPLETE: 487 jobs still require search.
+
+PASS: K10 production wrapper interrupted and resumed at a different worker count; exact manifest and valid active snapshots; not exhausted.

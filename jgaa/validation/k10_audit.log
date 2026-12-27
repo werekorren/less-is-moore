@@ -1,0 +1,5 @@
+MATCH: all 932 exact frontier paths
+MATCH: job 0, 0 nodes, 0 assignments, 0.581s
+MATCH: job 345, 160787 nodes, 604513 assignments, 5.513s
+MATCH: job 346, 161310 nodes, 602230 assignments, 5.945s
+Manifest and three independent replays matched; not a full K=10 rerun.
