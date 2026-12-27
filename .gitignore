@@ -1,0 +1,4 @@
+# Generated reviewer audit output is not part of either publication artifact.
+/reviewer-results/
+__pycache__/
+*.py[cod]

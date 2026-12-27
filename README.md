@@ -1,33 +1,58 @@
 # Less is Moore
 
-Efficient C software for constructing and searching diameter-two Moore graphs, by Paul Stankovski Wagner.
+**Reproducible algorithms for diameter-two Moore graph search.**
 
-The known possible degrees are 2, 3, 7 and 57; the degree-57 case remains unresolved. The software also supports constructive searches at other degrees to evaluate algorithms without using the known degree restriction as an exclusion shortcut.
+C/OpenMP solver implementations, exact-search experiments, archived raw evidence and independent verification tools by Paul Stankovski Wagner. The software constructs degree-7 Moore graphs and benchmarks exhaustive constructive searches at degrees 8–10 without using the known degree restriction as an exclusion shortcut. The unresolved degree-57 problem is the broader motivation; this repository does not claim to resolve it.
 
-## Choose a publication artifact
+## Start here
 
-| Publication | Implementation | Start here |
-| --- | --- | --- |
-| [arXiv preprint (arXiv:2610.04815)](https://arxiv.org/abs/2610.04815) | [`ai_optimized/`](ai_optimized/) | Original implementation, preserved with its Git history. |
-| JGAA manuscript (Cycle 6 review artifact) | [`jgaa/`](jgaa/) | [Reproduction guide](jgaa/README.md) and [validation record](jgaa/VALIDATION.md). |
+| What you want to do | Where to go |
+|---|---|
+| Review or verify the JGAA manuscript's computational evidence | **[Reviewer guide](REVIEWERS.md)** — one command and a self-explaining report |
+| Run the current solver, reproduce a specific experiment or inspect the raw records | [JGAA artifact guide](jgaa/README.md) |
+| Inspect the existing validation record | [JGAA validation](jgaa/VALIDATION.md) |
+| Reproduce the original [arXiv preprint](https://arxiv.org/abs/2610.04815) | [Original `ai_optimized/` code](ai_optimized/) |
 
-The original [human baseline](human_baseline/) and [utilities](utils/) remain available at their historical locations. The JGAA artifact is self-contained and includes its own archived baseline, measured and latest solver sources, historical revisions, data and independent verification tools.
+## One-command verification (JGAA)
 
-## Reproduce the JGAA results
-
-On Linux or Ubuntu under WSL, with GCC/OpenMP, GNU Make and Python 3:
+From the repository root on Linux or Ubuntu under WSL, with Python 3.9+, GCC/OpenMP and GNU Make installed:
 
 ```sh
-cd jgaa
-sha256sum -c SHA256SUMS
-python3 scripts/verify_data.py
-python3 scripts/reproduce.py quick --output results/quick --check 2
+python3 verify_jgaa.py
 ```
 
-The quick check builds the measured and latest solver, independently verifies degree-7 graphs, and checks exact search counters and exhaustion for degrees 8 and 9. For the degree-10 audit, checkpoint recovery, complete reruns, historical measurements and external solver comparisons, see [the artifact guide](jgaa/README.md).
+This runs the same **reviewer audit** as GitHub Actions. It checks every archived payload, reconstructs the available experimental evidence, verifies graph witnesses, regenerates figure coordinates, builds and tests both solver versions, checks matching filters and recovery, and regenerates the degree-10 frontier plus three selected job replays. The original source and data are not modified; the tests run in a clean temporary copy.
 
-The degree-10 archived ledger and selected replay audit are not a stand-alone formal UNSAT certificate, and no new full degree-10 rerun or degree-57 nonexistence proof is claimed.
+Open the printed output directory's `report.md` for a human-readable explanation of each result. `report.json` is suitable for automated checking, and `logs/` and `evidence/` preserve commands, observed results and newly generated data. The command exits nonzero if any selected check fails.
+
+For a fast audit of archived records without compiler tests:
+
+```sh
+python3 verify_jgaa.py --profile data
+```
+
+You can also find the latest workflow runs under [Actions → JGAA reproducibility](https://github.com/werekorren/less-is-moore/actions/workflows/jgaa-verify.yml). Each run publishes the report in its job summary and provides a downloadable evidence artifact.
+
+**Important:** this audit verifies the available historical records and freshly executes bounded checks. It does not rerun the entire degree-10 search, reproduce historical timing on identical hardware, certify external UNSAT outcomes, or prove degree-57 non-existence. The [reviewer guide](REVIEWERS.md) explains the distinction and links to the full rerun procedures.
+
+## Repository map
+
+```text
+README.md                  Start here
+REVIEWERS.md               Reviewer instructions and evidence interpretation
+verify_jgaa.py             Local and CI audit entry point
+jgaa/                      Self-contained JGAA Cycle 6 artifact
+  solver/                  Recommended solver implementation
+  human_baseline/         Original human search used in the experiments
+  versions/               Historical measured implementation snapshots
+  scripts/                Reproduction and verification tools
+  data/                   Raw records, timing data and independent checks
+  validation/             Archived verification records
+ai_optimized/              Original arXiv implementation (preserved)
+human_baseline/            Earlier baseline at its historical path (preserved)
+utils/                     Earlier utilities (preserved)
+```
 
 ## Citation and release status
 
-Please cite the [arXiv preprint](https://arxiv.org/abs/2610.04815) for the original implementation. The JGAA artifact is a submission-stage companion; use the eventual publication and corresponding immutable Git tag when citing it. No software distribution license has yet been assigned in this repository.
+For the earlier implementation, cite the [arXiv preprint](https://arxiv.org/abs/2610.04815). The JGAA materials are a submission-stage companion. Use the exact commit or, once assigned, the immutable manuscript release tag. The repository-level software distribution license has not yet been specified.
