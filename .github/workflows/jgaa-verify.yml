@@ -1,0 +1,58 @@
+name: JGAA reproducibility
+
+on:
+  pull_request:
+    paths:
+      - 'jgaa/**'
+      - '.github/workflows/jgaa-verify.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'jgaa/**'
+      - '.github/workflows/jgaa-verify.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: jgaa
+    env:
+      OMP_DYNAMIC: 'false'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Check out the exact revision
+        uses: actions/checkout@v4
+      - name: Record toolchain
+        run: |
+          gcc --version
+          make --version
+          python3 --version
+      - name: Check archived file integrity
+        run: sha256sum -c SHA256SUMS --quiet
+      - name: Verify archived data and symmetry witnesses
+        run: |
+          python3 scripts/verify_data.py
+          python3 scripts/verify_symmetry_witnesses.py
+      - name: Reproduce measured and latest small-degree outputs
+        run: python3 scripts/reproduce.py quick --output results/quick --check 2
+      - name: Reproduce human baseline graph
+        run: python3 human_baseline/reproduce.py --output results/human7 --repeats 1
+      - name: Check matching filters and solver regression
+        working-directory: jgaa/solver
+        run: |
+          make test-filters
+          python3 regression.py
+      - name: Check graceful checkpoint recovery
+        working-directory: jgaa/solver
+        run: python3 graceful_tests.py --output ../results/graceful9
+      - name: Regenerate degree-10 frontier and replay three jobs
+        run: python3 scripts/reproduce.py k10-audit --output results/k10_audit
+      - name: Verify archive integrity after tests
+        run: sha256sum -c SHA256SUMS --quiet
