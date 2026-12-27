@@ -1,0 +1,2 @@
+make SIGINT exit code -2 elapsed 0.11734367700000803
+PASS: cached build, pinned executable resume, make SIGINT and timed pilot, audit, CSV tuner.

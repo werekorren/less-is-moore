@@ -1,0 +1,20 @@
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 768 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Balanced search: 4 thread(s), 555 adaptive MRV jobs, frontier symmetry-pruned=236 equivalent branches, frontier-build=0.131s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+[2026-12-21 13:15:50 +0100] status elapsed=00:00:01 jobs(done/run/queued)=555/0/0 task_done=100.000% nodes=125935 (live=0) assign=465299 rate=164033 now/164033 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,125]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[30828,32226] max=T2
+Per-thread search work:
+  T00 jobs=   153 nodes=       30942 assignments=      113068 busy=    0.767s
+  T01 jobs=   115 nodes=       31939 assignments=      118460 busy=    0.766s
+  T02 jobs=   162 nodes=       32226 assignments=      118091 busy=    0.766s
+  T03 jobs=   125 nodes=       30828 assignments=      115680 busy=    0.766s
+EXHAUSTED frontier: 555/555 jobs
+Correctness mode: level 1
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=125935 assignments=465299
+No graph found.
+Wall time: 0.911854 seconds

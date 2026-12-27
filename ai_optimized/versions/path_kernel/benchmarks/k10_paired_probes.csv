@@ -1,0 +1,14 @@
+extra_decisions,job_id,baseline_nodes,baseline_wall_s,baseline_status,optimized_nodes,optimized_wall_s,paths_identical,node_reduction,optimized_stage
+10,17,256974,10.460301,exhausted,480,0.63405,True,535.362,impact
+10,89,,35,timeout_lower_bound,1633,0.515382,True,,impact
+10,161,2388,0.49973,exhausted,684,0.470481,True,3.491,impact
+10,233,22696,1.137473,exhausted,41,0.424986,True,553.561,impact
+10,305,7698,0.602613,exhausted,1,0.461462,True,7698.0,impact
+10,377,46328,2.099488,exhausted,1,0.470028,True,46328.0,impact
+10,449,269419,9.653584,exhausted,1,0.394235,True,269419.0,impact
+8,17,,45,timeout_lower_bound,1891,0.279515,True,,dirty-only final kernel
+8,89,,45,timeout_lower_bound,5367,0.419029,True,,dirty-only final kernel
+8,233,306726,9.327204,exhausted,3025,0.311425,True,101.397,dirty-only final kernel
+8,305,218154,6.758478,exhausted,1,0.235385,True,218154.0,dirty-only final kernel
+8,377,98536,3.635436,exhausted,9,0.26898,True,10948.444,dirty-only final kernel
+8,449,,45,timeout_lower_bound,375,0.229556,True,,dirty-only final kernel

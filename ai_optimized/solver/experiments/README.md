@@ -1,0 +1,7 @@
+# Historical ablation snapshots
+
+`ablation.sh` compiles the successive implementation snapshots and exhausts K=9 with the same requested frontier (768) and 4 workers. Use `THREADS=12 ./ablation.sh` or change the environment as needed. The snapshots are for historical experiments only. They predate the final error handling, independent solution verification and checkpoint improvements. **Do not use these snapshots for a production nonexistence claim.**
+
+`probe_patch.py` was used to instrument a snapshot with deterministic fixed-subtree experiments. It is an experiment script, not a production feature. For example, copy a snapshot into a scratch file, run `python3 probe_patch.py scratch.c`, compile with the same macros as ablation.sh (K=10), and execute using `MOORE_JOB_INDEX=17 MOORE_PROBE_STEPS=10 MOORE_PROBE_SEED=18`. Its printed PROBE path must be compared exactly with the corresponding baseline path before comparing counts. A probe exhausts a subtree only, even when the historical driver says "No graph found." The packaged current solver labels subtree-only completion clearly.
+
+The raw logs include the original stage measurements; some were run while other tests were active, and CHECK 2 was used for the unique-path and dual tests. The final A/B repeats use identical validation configuration and final code, and are the primary wall-clock comparison. The raw K=10 whole-job timeouts are censored observations, never completed results.

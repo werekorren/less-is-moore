@@ -1,0 +1,27 @@
+Author-supplied results, 2026-12-22, Intel Core i7-10750H laptop (WSL), single thread. Original K=7 baseline, Linux compatibility headers.
+Requested build: gcc -O3 -march=native -I. main.c moore_matrix.c -o human_k7
+Timing: Python time.perf_counter around subprocess.run, stdout redirected to individual log.
+Run  1: 0.016569 s
+Run  2: 0.012995 s
+Run  3: 0.017501 s
+Run  4: 0.018181 s
+Run  5: 0.013808 s
+Run  6: 0.012106 s
+Run  7: 0.011759 s
+Run  8: 0.012549 s
+Run  9: 0.014408 s
+Run 10: 0.013883 s
+Minimum: 0.011759 s
+Median: 0.013846 s
+Maximum: 0.018181 s
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+OK: n=50, degree=7, girth=5
+Verification status transcribed from the author's independent verification script output. The ten raw graph files were not supplied with these results.

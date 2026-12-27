@@ -1,0 +1,26 @@
+{
+  "platform": "Linux-4.4.0-26100-Microsoft-x86_64-with-glibc2.35",
+  "cpu": 0,
+  "allowed_before": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "check": 1,
+  "repeats": 5,
+  "timeout_seconds": 10.0,
+  "cc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0",
+  "cpu_model": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+  "solver_sha256": "96ff4e10cf7acd64049f18bd59eafc64045f3695a2cb4488045772ecfc6b42f1",
+  "random_seed": 57,
+  "sat": false
+}

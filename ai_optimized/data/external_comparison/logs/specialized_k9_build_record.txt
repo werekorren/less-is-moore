@@ -1,0 +1,3 @@
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=9 -DMOORE_CHECK_LEVEL=1 -DSTATUS_PRINTOUT=\"30sec\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0   main.c moore_matrix.c -lm
+879c89a147a377d9415f946d697bf1b6ab0d5d24553030c6e7831d4088cc5c84  moore_k9
+gcc (Debian 14.2.0-19) 14.2.0

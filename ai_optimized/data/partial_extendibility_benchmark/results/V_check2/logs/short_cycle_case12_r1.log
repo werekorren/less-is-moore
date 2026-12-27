@@ -1,0 +1,3 @@
+PINBENCH result=UNSAT phase=dfs nodes=66 assignments=191 pin_assignments=12 setup=0.000072468 search=0.000651872 wall=0.000724340 check=2
+
+libgomp: Error reading core/socket topology

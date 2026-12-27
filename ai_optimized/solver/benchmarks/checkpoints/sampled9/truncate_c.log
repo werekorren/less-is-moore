@@ -1,0 +1,11 @@
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Balanced search: 1 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.017s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 1d
+Depth profiling: bin=1 (288 bins), sample stride=65536 nodes
+Intra-job snapshots ready to resume: 1
+Checkpoint: verified 6/117 previously completed jobs, nodes=0
+ERROR: invalid intra-job checkpoint <benchmark-workspace>/moore_intra/test_sampled/truncate/active/00000006.state; refusing to skip search.

@@ -1,0 +1,6 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 4 unfinished job checkpoints; saved nodes=151,552; 0 stale snapshots for completed jobs ignored.
+INCOMPLETE: 487 jobs still require search.
+make: *** [Makefile:83: audit] Error 1

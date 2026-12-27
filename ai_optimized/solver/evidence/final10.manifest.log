@@ -1,0 +1,5 @@
+
+libgomp: Error reading core/socket topology
+MOORE_PAUSE_PROTOCOL=1
+Requested balanced frontier: 768 jobs
+Searching degree 10 Moore graph with balanced-frontier CSP solver + exact path propagation...

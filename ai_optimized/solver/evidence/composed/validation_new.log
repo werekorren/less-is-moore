@@ -1,0 +1,50 @@
+PASS reference 8
+OK: n=50, degree=7, girth=5
+PASS reference 7
+PASS reference 9
+OK: n=50, degree=7, girth=5
+PASS epoch 7
+PASS epoch 8
+PASS precise 8
+OK: n=50, degree=7, girth=5
+PASS precise 7
+PASS epoch 9
+OK: n=50, degree=7, girth=5
+PASS inverse_watch 7
+PASS inverse_watch 8
+PASS precise 9
+OK: n=50, degree=7, girth=5
+PASS node_local 7
+PASS node_local 8
+PASS inverse_watch 9
+OK: n=50, degree=7, girth=5
+PASS noop 7
+PASS node_local 9
+PASS noop 8
+OK: n=50, degree=7, girth=5
+PASS slot 7
+PASS slot 8
+PASS noop 9
+OK: n=50, degree=7, girth=5
+PASS packed 7
+PASS packed 8
+PASS slot 9
+OK: n=50, degree=7, girth=5
+PASS fused 7
+PASS fused 8
+PASS packed 9
+OK: n=50, degree=7, girth=5
+PASS nonempty 7
+PASS nonempty 8
+PASS fused 9
+OK: n=50, degree=7, girth=5
+PASS certificate 7
+PASS certificate 8
+PASS nonempty 9
+OK: n=50, degree=7, girth=5
+PASS default 7
+PASS certificate 9
+PASS default 8
+PASS default 9
+PASS K10 exact prefixes, default counts and histograms; certificate nodes/histograms conserved on these probes (eager contradiction detection may reduce assignments)
+All composed-propagation regressions passed.

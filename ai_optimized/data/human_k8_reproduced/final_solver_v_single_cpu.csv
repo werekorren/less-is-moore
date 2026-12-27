@@ -1,0 +1,6 @@
+solver,k,run,result,model_search_wall,process_wall,setup,solve,verified_graph,protocol,cpu,limit_seconds
+specialized,8,1,UNSAT,0.029016,0.030205,,,False,isolated,0,
+specialized,8,2,UNSAT,0.029678,0.030769,,,False,isolated,0,
+specialized,8,3,UNSAT,0.029692,0.030847,,,False,isolated,0,
+specialized,8,4,UNSAT,0.029912,0.031031,,,False,isolated,0,
+specialized,8,5,UNSAT,0.027965,0.029082,,,False,isolated,0,

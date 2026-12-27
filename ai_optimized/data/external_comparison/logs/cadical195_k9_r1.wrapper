@@ -1,0 +1,4 @@
+cadical195 k=9 run=r1 rc=0
+{"event": "model", "backend": "cadical195", "version": "1.9.dev27", "k": 9, "vars": 10976, "clauses": 149639, "setup": 0.11939974000006259}
+{"result": "UNSAT", "setup": 0.11939974000006259, "solve": 120.48694663800006, "wall": 120.60634637800013, "stats": {"restarts": 30364, "conflicts": 1278110, "decisions": 1905454, "propagations": 501129774}}
+process elapsed 120.696269

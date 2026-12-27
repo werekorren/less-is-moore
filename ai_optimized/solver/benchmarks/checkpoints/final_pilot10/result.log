@@ -1,0 +1,5 @@
+K10 status counters (total, live, saved): [('157696', '157696', '124928'), ('458752', '458752', '397312')]
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 4 unfinished job checkpoints; saved nodes=671,744; 0 stale snapshots for completed jobs ignored.
+INCOMPLETE: 487 jobs still require search.
+

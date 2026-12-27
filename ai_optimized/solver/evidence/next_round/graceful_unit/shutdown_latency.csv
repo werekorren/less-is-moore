@@ -1,0 +1,4 @@
+trial,threads,interval_s,signal,wall_to_ack_s,forced_saves
+0,4,0,SIGINT,0.06584841799849528,3
+1,2,0,SIGTERM,0.21441716800109134,0
+2,1,0.005,SIGINT,0.06372121200001857,1

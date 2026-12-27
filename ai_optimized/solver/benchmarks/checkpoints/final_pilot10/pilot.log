@@ -1,0 +1,16 @@
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Running K=10 with 4 threads; manifest SHA256=a727a7c437e99c8d11a89be147059c589cad8ec6aca449af2a441bc17a32ea55
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 768 jobs
+Intra-job checkpointing: enabled every 1 seconds
+Job order: deterministic shuffle seed=57 (frontier IDs unchanged)
+Balanced search: 4 thread(s), 487 adaptive MRV jobs, frontier symmetry-pruned=364 equivalent branches, frontier-build=0.201s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 2sec
+Depth profiling: bin=1 (405 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/487 previously completed jobs, nodes=0
+[2026-12-20 14:51:31 +0100] status elapsed=00:00:02 jobs(done/run/queued)=0/4/483 task_done=0.000% nodes=157696 (live=157696) assign=585850 rate=77655 now/77655 avg n/s rss=1.7MiB peak=1.7MiB trail[p50,p90,maxseen]=[126,126,166]/405 age[p50,p90,max]=[00:00:02,00:00:02,00:00:02] livejob_nodes[p50,p90]=[0.03M,0.03M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] ckpt_writes=4 active_saved=4/4 ckpt_nodes=124928 max_since_ckpt=1.0s core_nodes[min,max]=[29696,65536] max=T0 | T0:J156/0j/0.07M/d125*/00:00:02 T1:J253/0j/0.03M/d125*/00:00:02 T2:J195/0j/0.03M/d126*/00:00:02 T3:J367/0j/0.03M/d131*/00:00:02
+[2026-12-20 14:51:33 +0100] status elapsed=00:00:04 jobs(done/run/queued)=0/4/483 task_done=0.000% nodes=458752 (live=458752) assign=1710128 rate=148743 now/113141 avg n/s rss=1.7MiB peak=1.7MiB trail[p50,p90,maxseen]=[130,130,166]/405 age[p50,p90,max]=[00:00:04,00:00:04,00:00:04] livejob_nodes[p50,p90]=[0.13M,0.13M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] ckpt_writes=12 active_saved=4/4 ckpt_nodes=397312 max_since_ckpt=1.0s core_nodes[min,max]=[96256,131072] max=T0 | T0:J156/0j/0.13M/d128*/00:00:04 T1:J253/0j/0.10M/d125*/00:00:04 T2:J195/0j/0.13M/d130*/00:00:04 T3:J367/0j/0.10M/d135*/00:00:04

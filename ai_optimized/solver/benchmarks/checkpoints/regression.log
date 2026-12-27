@@ -1,0 +1,35 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=7 -DMOORE_CHECK_LEVEL=2 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=16 -DPATH_AUDIT_MASK=15 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k7_2_optimized -lm
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=8 -DMOORE_CHECK_LEVEL=0 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=16 -DPATH_AUDIT_MASK=15 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k8_0_optimized -lm
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=9 -DMOORE_CHECK_LEVEL=0 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=256 -DPATH_AUDIT_MASK=127 -DMOORE_REGIN_SAMPLE_MASK=127 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k9_0_optimized -lm
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=8 -DMOORE_CHECK_LEVEL=1 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=16 -DPATH_AUDIT_MASK=15 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k8_1_optimized -lm
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=9 -DMOORE_CHECK_LEVEL=1 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=256 -DPATH_AUDIT_MASK=127 -DMOORE_REGIN_SAMPLE_MASK=127 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k9_1_optimized -lm
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=8 -DMOORE_CHECK_LEVEL=2 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=16 -DPATH_AUDIT_MASK=15 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k8_2_optimized -lm
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+cc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -Wall -Wextra -Wshadow -Wconversion -Wno-sign-conversion -DK=9 -DMOORE_CHECK_LEVEL=2 -DSTATUS_PRINTOUT=\"1d\" -DDEPTH_BIN_SIZE=0 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_DETAIL=0  -DMOORE_AUDIT_INTERVAL=256 -DPATH_AUDIT_MASK=127 -DMOORE_REGIN_SAMPLE_MASK=127 main.c moore_matrix.c -o <benchmark-workspace>/moore_intra/src/tmpj8402srk/k9_2_optimized -lm
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+PASS K=8 CHECK=0 optimized: (588, 1557)
+PASS K=9 CHECK=0 optimized: (125935, 465299)
+PASS K=8 CHECK=1 optimized: (588, 1557)
+PASS K=9 CHECK=1 optimized: (125935, 465299)
+PASS K=8 CHECK=2 optimized: (588, 1557)
+PASS K=9 CHECK=2 optimized: (125935, 465299)
+ALL REGRESSION TESTS PASSED

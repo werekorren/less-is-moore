@@ -1,0 +1,19 @@
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 1536 jobs
+Searching degree 10 Moore graph with balanced-frontier CSP solver + exact path propagation...
+PROBE id=346 len=14 path=82:2,91:0,100:4,109:3,118:6,127:5,136:8,145:7,208:2,199:3,190:7,181:8,172:5,155:7,
+Balanced search: 1 thread(s), 1 adaptive MRV jobs, frontier symmetry-pruned=695 equivalent branches, frontier-build=0.416s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Sum-to-J: dirty=2 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (405 bins), sample stride=1 nodes
+[2026-12-22 10:48:06 +0100] status elapsed=00:00:04 jobs(done/run/queued)=1/0/0 task_done=100.000% nodes=161310 (live=0) assign=602230 rate=42304 now/42304 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,167]/405 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[161310,161310] max=T0
+Per-thread search work:
+  T00 jobs=     1 nodes=      161310 assignments=      602230 busy=    3.813s
+EXHAUSTED selected subtree: 1/1 jobs
+Correctness mode: level 2
+Depth profile: bin=1 (405 bins), sample-stride=1, files=moore_k10_depth.csv moore_k10_depth.tex moore_k10_depth.png
+nodes=161310 assignments=602230
+Selected subtree exhausted; no global conclusion.
+Wall time: 4.240103 seconds

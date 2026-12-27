@@ -1,0 +1,21 @@
+Manifest SHA-256: 3e72cf3017bb240824c59e778170e893bf12f145526a27e4bb6c2afdd75a94a9
+Pinned laptop binary SHA-256 (recorded, not supplied): 81009f1013a6bc04625fff962abdd3c027aa4d8865d7d585a0c2adb4db57b89a
+K=10, requested=1536, jobs=932, symmetry-pruned=695
+932 unique, prefix-free manifest paths; 932 matched exhausted profile rows
+Nodes: 4,064,117,862; assignments: 15,549,832,006; worker seconds: 657198.986240196
+Recorded wall seconds: 55875.553225; aggregate busy-worker fraction: 98.0153%
+Median job seconds: 397.398; 90th percentile: 1745.092; max: 17704.865
+Top 10% of jobs (93) account for 38.07% of worker time
+Regenerated frontier is byte-for-byte identical.
+Level-2 replay job 0 matched nodes and assignments.
+Level-2 replay job 345 matched nodes and assignments.
+Level-2 replay job 346 matched nodes and assignments.
+Coverage/accounting checks passed (not a proof of every pruning decision).
+Final invocation busy worker seconds: 612675.814
+Worker-table nodes (including restored continuations): 3521566527
+Previous completed-job nodes: 542551335
+Previous completed-job count: 146
+Audited cumulative worker-hours: 182.5552738888889
+Mean checkpoint-write ms: 14.806953774385072
+Recorded write time / invocation busy time (%): 0.011397478471379644
+All transcribed totals consistent.

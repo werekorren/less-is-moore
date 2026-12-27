@@ -1,0 +1,3 @@
+{'variant': 'legacy', 'repetition': 1, 'threads': 4, 'jobs': 555, 'nodes': 2920685, 'assignments': 11252982, 'wall_seconds': 21.44903}
+{'variant': 'optimized', 'repetition': 1, 'threads': 4, 'jobs': 555, 'nodes': 125935, 'assignments': 465299, 'wall_seconds': 0.939972}
+{'legacy': 21.44903, 'optimized': 0.939972} ratio 22.818796730115366

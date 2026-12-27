@@ -1,0 +1,4 @@
+Physical-core estimate: 2, available logical CPUs: 9, thread sweep: [2]
+{'threads': 2, 'requested_jobs': 32, 'jobs_per_thread': 16, 'actual_jobs': 24, 'nodes': 937, 'assignments': 2615, 'wall_median_s': 0.022457, 'wall_min_s': 0.022457, 'wall_max_s': 0.022457, 'frontier_median_s': 0.004}
+{'threads': 2, 'requested_jobs': 64, 'jobs_per_thread': 32, 'actual_jobs': 41, 'nodes': 785, 'assignments': 2269, 'wall_median_s': 0.022682, 'wall_min_s': 0.022682, 'wall_max_s': 0.022682, 'frontier_median_s': 0.006}
+Best measured combination: {'threads': 2, 'requested_jobs': 32, 'jobs_per_thread': 16, 'actual_jobs': 24, 'nodes': 937, 'assignments': 2615, 'wall_median_s': 0.022457, 'wall_min_s': 0.022457, 'wall_max_s': 0.022457, 'frontier_median_s': 0.004}

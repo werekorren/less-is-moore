@@ -1,0 +1,10 @@
+cc -std=c11 -O2 -fopenmp -DNDEBUG -DK=9 test_filters.c -o moore_filter_test9 -lm
+./moore_filter_test9
+
+libgomp: Error reading core/socket topology
+PASS K=9: 8000 path matching and 4000 block matching instances vs exhaustive subset DP.
+cc -std=c11 -O2 -fopenmp -DNDEBUG -DK=10 test_filters.c -o moore_filter_test10 -lm
+./moore_filter_test10
+
+libgomp: Error reading core/socket topology
+PASS K=10: 8000 path matching and 4000 block matching instances vs exhaustive subset DP.

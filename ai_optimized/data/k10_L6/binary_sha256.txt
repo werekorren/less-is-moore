@@ -1,0 +1,1 @@
+81009f1013a6bc04625fff962abdd3c027aa4d8865d7d585a0c2adb4db57b89a  solver (supplied L6 executable; not redistributed)

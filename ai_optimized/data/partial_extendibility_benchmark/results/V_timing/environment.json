@@ -1,0 +1,24 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": 0,
+  "allowed_before": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "check": 1,
+  "repeats": 5,
+  "timeout_seconds": 10.0,
+  "cc": "gcc (Debian 14.2.0-19) 14.2.0",
+  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+  "solver_sha256": "96ff4e10cf7acd64049f18bd59eafc64045f3695a2cb4488045772ecfc6b42f1",
+  "random_seed": 57,
+  "sat": true,
+  "pysat_version": "1.9.dev27"
+}

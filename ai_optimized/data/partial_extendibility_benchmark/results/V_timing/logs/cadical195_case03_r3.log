@@ -1,0 +1,1 @@
+PINBENCH result=UNSAT phase=sat nodes=NA assignments=NA pin_assignments=12 setup=0.011269898 search=0.001382372 wall=0.012652270 check=SAT decisions=72 conflicts=65

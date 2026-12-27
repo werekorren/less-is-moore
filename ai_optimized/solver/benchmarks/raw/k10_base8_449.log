@@ -1,0 +1,5 @@
+Requested balanced frontier: 768 jobs
+PROBE id=449 len=20 path=82:0,91:3,100:2,109:5,118:6,127:7,136:8,145:4,208:2,199:6,172:7,181:8,163:5,189:8,171:6,162:4,153:7,207:5,198:2,372:7,
+Balanced search: 1 thread(s), 1 adaptive MRV jobs, frontier symmetry-pruned=364 equivalent branches, frontier-build=0.373s
+Status printout interval: 1d
+Depth profiling: bin=1 (405 bins), sample stride=65536 nodes

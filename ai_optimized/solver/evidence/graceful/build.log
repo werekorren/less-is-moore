@@ -1,0 +1,3 @@
+Building <benchmark-workspace>/moore_sumj/tests/graceful/solver_build (K=9, CHECK=2, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information

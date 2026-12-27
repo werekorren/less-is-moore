@@ -1,0 +1,17 @@
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 4 unfinished job checkpoints; saved nodes=648,192; 0 stale snapshots for completed jobs ignored.
+Running K=10 with 2 threads; manifest SHA256=a727a7c437e99c8d11a89be147059c589cad8ec6aca449af2a441bc17a32ea55
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 768 jobs
+Intra-job checkpointing: enabled every 1 seconds
+Job order: deterministic shuffle seed=57 (frontier IDs unchanged)
+Balanced search: 2 thread(s), 487 adaptive MRV jobs, frontier symmetry-pruned=364 equivalent branches, frontier-build=0.196s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 2sec
+Depth profiling: bin=1 (405 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 4
+Checkpoint: verified 0/487 previously completed jobs, nodes=0
+Resumed job 156: nodes=161792 frames=22 saved_worker_seconds=5.039
+Resumed job 195: nodes=160768 frames=17 saved_worker_seconds=5.090
+[2026-12-20 14:50:16 +0100] status elapsed=00:00:03 jobs(done/run/queued)=0/2/485 task_done=0.000% nodes=458752 (live=458752) assign=1705956 rate=51741 now/51741 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[132,130,173]/405 age[p50,p90,max]=[00:00:08,00:00:08,00:00:08] livejob_nodes[p50,p90]=[0.26M,0.20M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] restored_nodes=322560 ckpt_writes=4 active_saved=2/2 ckpt_nodes=473088 max_since_ckpt=0.6s core_nodes[min,max]=[196608,262144] max=T1 | T0:J156/0j/0.20M/d132*/00:00:08 T1:J195/0j/0.26M/d130*/00:00:08

@@ -1,0 +1,1 @@
+gcc -std=c11 -O3 -march=native -mtune=native -flto -fopenmp -DNDEBUG -DK=10 -DMOORE_CHECK_LEVEL=1 -DDEPTH_SAMPLE_STRIDE=1 -DSTATUS_PRINTOUT="30sec" <benchmark-workspace>/moore_next_round/src/main.c <benchmark-workspace>/moore_next_round/src/moore_matrix.c -lm -o <benchmark-workspace>/moore_next_round/tests/pgo10/moore_ref_k10

@@ -1,0 +1,22 @@
+AUDIT: 0/555 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+Running K=9 with 4 threads; manifest SHA256=699901df34eb94abb190f91e5502adc73382142866000172790e386d5816154c
+Requested balanced frontier: 768 jobs
+Balanced search: 4 thread(s), 555 adaptive MRV jobs, frontier symmetry-pruned=236 equivalent branches, frontier-build=0.121s
+Status printout interval: 1d
+Depth profiling: bin=1 (288 bins), sample stride=1024 nodes
+Checkpoint: verified 0/555 previously completed jobs, nodes=0
+[2026-12-20 14:05:57 +0100] status elapsed=00:00:01 jobs(done/run/queued)=555/0/0 task_done=100.000% nodes=125935 (live=0) assign=465299 rate=106773 now/106773 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,99]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[29994,33760] max=T3
+Per-thread search work:
+  T00 jobs=   142 nodes=       31511 assignments=      115162 busy=    0.769s
+  T01 jobs=   141 nodes=       30670 assignments=      113427 busy=    0.769s
+  T02 jobs=   132 nodes=       29994 assignments=      110919 busy=    0.765s
+  T03 jobs=   125 nodes=       33760 assignments=      125791 busy=    0.800s
+EXHAUSTED frontier: 555/555 jobs
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1024, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+nodes=125935 assignments=465299
+No graph found.
+Wall time: 1.312267 seconds
+AUDIT: 555/555 exact frontier paths have durable UNSAT records; nodes=125,935, assignments=465,299, worker_seconds=3.103
+COMPLETE: all generated frontier paths have durable exhaustion records.

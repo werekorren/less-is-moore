@@ -1,0 +1,37 @@
+Building <benchmark-workspace>/moore_next_round/tests/pressure/ref_k7 (K=7, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/pressure/ref_k8 (K=8, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/pressure/ref_k9 (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/pressure/new_k7 (K=7, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/pressure/new_k8 (K=8, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/pressure/new_k9 (K=9, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+7 ref 0 0.012608 1 0
+OK: n=50, degree=7, girth=5
+7 new 0 0.013053 1 0
+K 7 median ref/new 0.012608 0.013053
+8 ref 0 0.027937 588 1557
+8 new 0 0.024198 583 1802
+K 8 median ref/new 0.027937 0.024198
+9 ref 0 0.842236 125935 465299
+9 new 0 1.182377 171463 631216
+9 new 1 1.144762 171463 631216
+9 ref 1 0.827128 125935 465299
+9 ref 2 0.855359 125935 465299
+9 new 2 1.123765 171463 631216
+9 new 3 1.103473 171463 631216
+9 ref 3 0.831888 125935 465299
+9 ref 4 0.752461 125935 465299
+9 new 4 1.144141 171463 631216
+K 9 median ref/new 0.831888 1.144141
+10 17 ref 0.448275 14682 68490
+10 17 new 2.055118 59410 262225
+10 89 ref 2.681043 71291 331614
+10 89 new 8.749875 223825 988172
+10 233 ref 1.219127 39053 144039
+10 233 new 2.262732 71784 296009

@@ -1,0 +1,13 @@
+OK: n=50, degree=7, girth=5
+{'revision': 'sum_to_j', 'degree': 7, 'threads': 1, 'target': 128, 'actual_jobs': 31, 'nodes': 1, 'assignments': 0, 'wall_seconds': 0.013882, 'result': 'verified_graph', 'check': 1, 'repetition': 1}
+OK: n=50, degree=7, girth=5
+{'revision': 'sum_to_j', 'degree': 7, 'threads': 6, 'target': 768, 'actual_jobs': 31, 'nodes': 1, 'assignments': 0, 'wall_seconds': 0.029741, 'result': 'verified_graph', 'check': 1, 'repetition': 1}
+OK: n=50, degree=7, girth=5
+{'revision': 'sum_to_j', 'degree': 7, 'threads': 12, 'target': 1536, 'actual_jobs': 31, 'nodes': 1, 'assignments': 0, 'wall_seconds': 0.021666, 'result': 'verified_graph', 'check': 1, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 8, 'threads': 1, 'target': 128, 'actual_jobs': 88, 'nodes': 588, 'assignments': 1557, 'wall_seconds': 0.039608, 'result': 'exhausted', 'check': 1, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 8, 'threads': 6, 'target': 768, 'actual_jobs': 706, 'nodes': 370, 'assignments': 667, 'wall_seconds': 0.105173, 'result': 'exhausted', 'check': 1, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 8, 'threads': 12, 'target': 1536, 'actual_jobs': 1477, 'nodes': 0, 'assignments': 0, 'wall_seconds': 0.277715, 'result': 'exhausted', 'check': 1, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 9, 'threads': 1, 'target': 128, 'actual_jobs': 117, 'nodes': 170707, 'assignments': 631790, 'wall_seconds': 3.949058, 'result': 'exhausted', 'check': 1, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 9, 'threads': 6, 'target': 768, 'actual_jobs': 555, 'nodes': 125935, 'assignments': 465299, 'wall_seconds': 0.717514, 'result': 'exhausted', 'check': 1, 'repetition': 1}
+{'revision': 'sum_to_j', 'degree': 9, 'threads': 12, 'target': 1536, 'actual_jobs': 1213, 'nodes': 128039, 'assignments': 467655, 'wall_seconds': 0.675186, 'result': 'exhausted', 'check': 1, 'repetition': 1}
+All configurations passed; wall time depends on hardware.

@@ -1,0 +1,31 @@
+AUDIT: 0/117 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Running K=9 with 4 threads; manifest SHA256=a335d890c41eba7c4e617663f34e6d4158ec338dec7f21c108c2a1b7c51e53cf
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: enabled every 120 seconds
+Balanced search: 4 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.017s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/117 previously completed jobs, nodes=0
+[2026-12-20 15:20:09 +0100] status elapsed=00:00:01 jobs(done/run/queued)=117/0/0 task_done=100.000% nodes=170707 (live=0) assign=631790 rate=157217 now/157217 avg n/s rss=1.5MiB peak=1.5MiB trail[p50,p90,maxseen]=[0,0,126]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH ckpt_writes=0 active_saved=0/0 ckpt_nodes=0 max_since_ckpt=0.0s core_nodes[min,max]=[41269,43683] max=T3
+Per-thread search work:
+  T00 jobs=    21 nodes=       42966 assignments=      162590 busy=    0.989s
+  T01 jobs=    32 nodes=       41269 assignments=      151281 busy=    0.970s
+  T02 jobs=    31 nodes=       42789 assignments=      157747 busy=    1.005s
+  T03 jobs=    33 nodes=       43683 assignments=      160172 busy=    1.014s
+Intra-job checkpoint summary: writes=0 bytes=0 worker_write_seconds=0.000000 restores=0 restored_nodes=0 graceful_saves=0
+EXHAUSTED frontier: 117/117 jobs
+Correctness mode: level 1
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=170707 assignments=631790
+No graph found.
+Wall time: 1.114182 seconds
+AUDIT: 117/117 exact frontier paths have durable UNSAT records; nodes=170,707, assignments=631,790, worker_seconds=3.978
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Profiles: <benchmark-workspace>/moore_graceful/overhead_previous/checkpointed_4/job_profile.csv, <benchmark-workspace>/moore_graceful/overhead_previous/checkpointed_4/run_history.csv; log: <benchmark-workspace>/moore_graceful/overhead_previous/checkpointed_4/run.log
+COMPLETE: all generated frontier paths have durable exhaustion records.

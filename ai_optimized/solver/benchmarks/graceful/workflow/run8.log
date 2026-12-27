@@ -1,0 +1,39 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make[1]: Entering directory '<benchmark-workspace>/moore_graceful/src'
+<benchmark-workspace>/moore_graceful/workflow/moore_k8 is up to date
+make[1]: Leaving directory '<benchmark-workspace>/moore_graceful/src'
+AUDIT: 0/88 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Running K=8 with 4 threads; manifest SHA256=cd466bc555409276d414d13978b8a268e9cf3203ddfa36e347027fc6112411b2
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 8 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: enabled every 120 seconds
+Job order: deterministic shuffle seed=57 (frontier IDs unchanged)
+Balanced search: 4 thread(s), 88 adaptive MRV jobs, frontier symmetry-pruned=45 equivalent branches, frontier-build=0.011s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 30sec
+Depth profiling: bin=1 (196 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/88 previously completed jobs, nodes=0
+[2026-12-20 15:23:24 +0100] status elapsed=00:00:00 jobs(done/run/queued)=88/0/0 task_done=100.000% nodes=588 (live=0) assign=1557 rate=9800 now/9800 avg n/s rss=1.5MiB peak=1.5MiB trail[p50,p90,maxseen]=[0,0,83]/196 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH ckpt_writes=0 active_saved=0/0 ckpt_nodes=0 max_since_ckpt=0.0s core_nodes[min,max]=[110,191] max=T3
+Per-thread search work:
+  T00 jobs=    22 nodes=         169 assignments=         527 busy=    0.006s
+  T01 jobs=    23 nodes=         110 assignments=         311 busy=    0.004s
+  T02 jobs=    22 nodes=         118 assignments=         304 busy=    0.004s
+  T03 jobs=    21 nodes=         191 assignments=         415 busy=    0.004s
+Intra-job checkpoint summary: writes=0 bytes=0 worker_write_seconds=0.000000 restores=0 restored_nodes=0 graceful_saves=0
+EXHAUSTED frontier: 88/88 jobs
+Correctness mode: level 1
+Depth profile: bin=1 (196 bins), sample-stride=1, files=moore_k8_depth.csv moore_k8_depth.tex moore_k8_depth.png
+nodes=588 assignments=1557
+No graph found.
+Wall time: 0.083343 seconds
+AUDIT: 88/88 exact frontier paths have durable UNSAT records; nodes=588, assignments=1,557, worker_seconds=0.018
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Profiles: <benchmark-workspace>/moore_graceful/workflow/run8/job_profile.csv, <benchmark-workspace>/moore_graceful/workflow/run8/run_history.csv; log: <benchmark-workspace>/moore_graceful/workflow/run8/run.log
+COMPLETE: all generated frontier paths have durable exhaustion records.

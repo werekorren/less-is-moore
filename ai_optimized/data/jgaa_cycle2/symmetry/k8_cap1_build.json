@@ -1,0 +1,21 @@
+[
+  "gcc",
+  "-std=c11",
+  "-O2",
+  "-fopenmp",
+  "-DNDEBUG",
+  "-DK=8",
+  "-DMOORE_CHECK_LEVEL=2",
+  "-DMOORE_AUDIT_INTERVAL=256",
+  "-DMOORE_REGIN_SAMPLE_MASK=127",
+  "-DDEPTH_SAMPLE_STRIDE=1",
+  "-I",
+  "solver",
+  "-DSYM_AUTOMORPHISM_NODE_LIMIT=1",
+  "-DSYM_CANON_NODE_LIMIT=1",
+  "solver/main.c",
+  "audit-output/witness_solver.c",
+  "-lm",
+  "-o",
+  "audit-output/k8_cap1"
+]

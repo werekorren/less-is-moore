@@ -1,0 +1,6 @@
+Requested balanced frontier: 4096 jobs
+Searching degree 10 Moore graph with balanced-frontier CSP solver + exact path propagation...
+
+real	0m1.769s
+user	0m1.766s
+sys	0m0.001s

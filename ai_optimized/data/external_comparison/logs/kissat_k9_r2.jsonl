@@ -1,0 +1,2 @@
+{"event": "model", "backend": "kissat", "version": "1.9.dev27", "k": 9, "vars": 10976, "clauses": 149639, "setup": 0.14999146099989957}
+{"result": "UNSAT", "setup": 0.14999146099989957, "solve": 243.97065592699983, "wall": 244.12064738799972}

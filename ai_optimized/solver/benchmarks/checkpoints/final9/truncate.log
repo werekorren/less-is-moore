@@ -1,0 +1,2 @@
+AUDIT: 6/117 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+ERROR: invalid snapshot length: <benchmark-workspace>/moore_intra/test_deliver/truncate/active/00000006.state

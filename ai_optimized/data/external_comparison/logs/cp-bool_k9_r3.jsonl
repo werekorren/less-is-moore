@@ -1,0 +1,2 @@
+{"event": "model", "backend": "cp-bool", "version": "9.15.6755", "k": 9, "vars": 10976, "constraints": 69671, "setup": 0.20187751000003118}
+{"result": "UNSAT", "setup": 0.20187751000003118, "solve": 89.84174623500007, "wall": 90.0436237450001, "branches": 3414905, "conflicts": 820815, "solver_wall": 89.840805433}

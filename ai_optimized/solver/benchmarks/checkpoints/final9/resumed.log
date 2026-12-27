@@ -1,0 +1,33 @@
+AUDIT: 7/117 exact frontier paths have durable UNSAT records; nodes=1,334, assignments=5,572, worker_seconds=0.028
+SNAPSHOT AUDIT: 2 unfinished job checkpoints; saved nodes=2,048; 0 stale snapshots for completed jobs ignored.
+Running K=9 with 4 threads; manifest SHA256=a335d890c41eba7c4e617663f34e6d4158ec338dec7f21c108c2a1b7c51e53cf
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Intra-job checkpointing: enabled every 0.005 seconds
+Job order: deterministic shuffle seed=1729 (frontier IDs unchanged)
+Balanced search: 4 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.016s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 1d
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 2
+Checkpoint: verified 7/117 previously completed jobs, nodes=1334
+Resumed job 20: nodes=1024 frames=12 saved_worker_seconds=0.022
+Resumed job 27: nodes=1024 frames=7 saved_worker_seconds=0.020
+[2026-12-20 14:50:57 +0100] status elapsed=00:00:01 jobs(done/run/queued)=117/0/0 task_done=100.000% nodes=170707 (live=0) assign=631790 rate=135820 now/135820 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,126]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH restored_nodes=2048 ckpt_writes=116 active_saved=0/0 ckpt_nodes=0 max_since_ckpt=0.0s core_nodes[min,max]=[40406,45694] max=T3
+Per-thread search work:
+  T00 jobs=    27 nodes=       41510 assignments=      147273 busy=    1.145s
+  T01 jobs=    24 nodes=       40406 assignments=      147490 busy=    1.095s
+  T02 jobs=    27 nodes=       41763 assignments=      156565 busy=    1.086s
+  T03 jobs=    29 nodes=       45694 assignments=      174890 busy=    1.159s
+Intra-job checkpoint summary: writes=116 bytes=3184704 worker_write_seconds=0.269460 restores=2 restored_nodes=2048
+EXHAUSTED frontier: 117/117 jobs
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+nodes=170707 assignments=631790
+No graph found.
+Wall time: 1.260622 seconds
+AUDIT: 117/117 exact frontier paths have durable UNSAT records; nodes=170,707, assignments=631,790, worker_seconds=4.555
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+COMPLETE: all generated frontier paths have durable exhaustion records.

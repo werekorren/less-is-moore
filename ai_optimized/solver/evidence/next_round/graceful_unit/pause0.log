@@ -1,0 +1,37 @@
+AUDIT: 0/117 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Running K=9 with 4 threads; manifest SHA256=a335d890c41eba7c4e617663f34e6d4158ec338dec7f21c108c2a1b7c51e53cf
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 128 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Balanced search: 4 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.019s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=0 certificate=0
+Sum-to-J: dirty=2 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/117 previously completed jobs, nodes=0
+Pause requested: waiting for durable checkpoints from all active workers.
+Paused job 20: nodes=2048 assignments=8700 frames=10 (durable)
+Paused job 19: nodes=3072 assignments=13442 frames=9 (durable)
+Paused job 21: nodes=2048 assignments=8673 frames=8 (durable)
+[2026-12-21 14:20:50 +0100] status elapsed=00:00:00 jobs(done/run/queued)=19/0/98 task_done=16.239% nodes=21996 (live=0) assign=93938 rate=115866 now/115866 avg n/s rss=1.5MiB peak=1.5MiB trail[p50,p90,maxseen]=[0,0,125]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA_scenario50~00:00:01 ETA_scenario90~00:00:01 evidence=MED regime=stable completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[5295,5858] max=T0
+Per-thread search work:
+  T00 jobs=     5 nodes=        5858 assignments=       24829 busy=    0.169s
+  T01 jobs=     5 nodes=        5412 assignments=       23309 busy=    0.160s
+  T02 jobs=     4 nodes=        5295 assignments=       22293 busy=    0.157s
+  T03 jobs=     5 nodes=        5431 assignments=       23507 busy=    0.162s
+Intra-job checkpoint summary: writes=3 bytes=86468 worker_write_seconds=0.010103 restores=0 restored_nodes=0 graceful_saves=3
+PAUSED frontier: 19/117 jobs exhausted; 3 active jobs saved at safe DFS boundaries
+Correctness mode: level 2
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=21996 assignments=93938
+Search paused safely; frontier not exhausted.
+Wall time: 0.221064 seconds
+AUDIT: 19/117 exact frontier paths have durable UNSAT records; nodes=14,828, assignments=63,123, worker_seconds=0.441
+SNAPSHOT AUDIT: 3 unfinished job checkpoints; saved nodes=7,168; 0 stale snapshots for completed jobs ignored.
+Profiles: <benchmark-workspace>/moore_next_round/tests/graceful_unit/paused/job_profile.csv, <benchmark-workspace>/moore_next_round/tests/graceful_unit/paused/run_history.csv; log: <benchmark-workspace>/moore_next_round/tests/graceful_unit/paused/run.log
+PAUSED: active DFS continuations committed and audited; rerun the same command to continue.

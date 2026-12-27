@@ -1,0 +1,46 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make[1]: Entering directory '<benchmark-workspace>/moore_graceful/src'
+<benchmark-workspace>/moore_graceful/workflow/moore_k10 is up to date
+make[1]: Leaving directory '<benchmark-workspace>/moore_graceful/src'
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 0 unfinished job checkpoints; saved nodes=0; 0 stale snapshots for completed jobs ignored.
+Running K=10 with 4 threads; manifest SHA256=a727a7c437e99c8d11a89be147059c589cad8ec6aca449af2a441bc17a32ea55
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 768 jobs
+Searching degree 10 Moore graph with balanced-frontier CSP solver + exact path propagation...
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Job order: deterministic shuffle seed=57 (frontier IDs unchanged)
+Balanced search: 4 thread(s), 487 adaptive MRV jobs, frontier symmetry-pruned=364 equivalent branches, frontier-build=0.216s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Status printout interval: 1sec
+Depth profiling: bin=1 (405 bins), sample stride=1 nodes
+Intra-job snapshots ready to resume: 0
+Checkpoint: verified 0/487 previously completed jobs, nodes=0
+Pause requested: waiting for durable checkpoints from all active workers.
+Paused job 253: nodes=36864 assignments=139161 frames=21 (durable)
+[2026-12-20 15:23:30 +0100] status elapsed=00:00:01 jobs(done/run/queued)=0/3/484 task_done=0.000% nodes=36864 (live=0) assign=139161 rate=30280 now/30280 avg n/s rss=1.7MiB peak=1.7MiB trail[p50,p90,maxseen]=[100,100,163]/405 age[p50,p90,max]=[00:00:01,00:00:01,00:00:01] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[0,36864] max=T3
+Paused job 195: nodes=37888 assignments=140648 frames=19 (durable)
+Paused job 367: nodes=37888 assignments=138936 frames=20 (durable)
+Paused job 156: nodes=38912 assignments=145536 frames=20 (durable)
+[2026-12-20 15:23:30 +0100] status elapsed=00:00:01 jobs(done/run/queued)=0/0/487 task_done=0.000% nodes=151552 (live=0) assign=564281 rate=5461333 now/122378 avg n/s rss=1.8MiB peak=1.8MiB trail[p50,p90,maxseen]=[0,0,166]/405 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=unknown conf=LOW regime=unknown completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[36864,38912] max=T0
+Per-thread search work:
+  T00 jobs=     0 nodes=       38912 assignments=      145536 busy=    1.237s
+  T01 jobs=     0 nodes=       37888 assignments=      138936 busy=    1.231s
+  T02 jobs=     0 nodes=       37888 assignments=      140648 busy=    1.217s
+  T03 jobs=     0 nodes=       36864 assignments=      139161 busy=    1.216s
+Intra-job checkpoint summary: writes=4 bytes=156616 worker_write_seconds=0.009469 restores=0 restored_nodes=0 graceful_saves=4
+PAUSED frontier: 0/487 jobs exhausted; 4 active jobs saved at safe DFS boundaries
+Correctness mode: level 1
+Depth profile: bin=1 (405 bins), sample-stride=1, files=moore_k10_depth.csv moore_k10_depth.tex moore_k10_depth.png
+nodes=151552 assignments=564281
+Search paused safely; frontier not exhausted.
+Wall time: 1.465858 seconds
+AUDIT: 0/487 exact frontier paths have durable UNSAT records; nodes=0, assignments=0, worker_seconds=0.000
+SNAPSHOT AUDIT: 4 unfinished job checkpoints; saved nodes=151,552; 0 stale snapshots for completed jobs ignored.
+Profiles: <benchmark-workspace>/moore_graceful/workflow/run10/job_profile.csv, <benchmark-workspace>/moore_graceful/workflow/run10/run_history.csv; log: <benchmark-workspace>/moore_graceful/workflow/run10/run.log
+PAUSED: active DFS continuations committed and audited; rerun the same command to continue.
+make: *** [Makefile:77: run] Error 130

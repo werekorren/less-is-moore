@@ -1,0 +1,4 @@
+kissat k=9 run=r4 rc=0
+{"event": "model", "backend": "kissat", "version": "1.9.dev27", "k": 9, "vars": 10976, "clauses": 149639, "setup": 0.19958215200040286}
+{"result": "UNSAT", "setup": 0.19958215200040286, "solve": 242.6124079709998, "wall": 242.81199012300021}
+process elapsed 242.933786

@@ -1,0 +1,2 @@
+PASS K=9: 8000 path matching and 4000 block matching instances vs exhaustive subset DP.
+PASS K=10: 8000 path matching and 4000 block matching instances vs exhaustive subset DP.

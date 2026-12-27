@@ -1,0 +1,4 @@
+
+libgomp: Error reading core/socket topology
+Intra-job checkpointing: enabled every 0.5 seconds
+Resumed job 17: nodes=16384 frames=15 saved_worker_seconds=0.507

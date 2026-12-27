@@ -1,0 +1,4 @@
+K10 fixed job pause acknowledgement: 0.0649s
+K10 precise pause cut: 65,536 nodes and 302,310 assignments.
+PROBE result=0 nodes=1170317 assignments=5427622 hist=af813faab6784e4c wall=38.364043 writes=0 bytes=0 write_seconds=0.000000 restores=1 restored_nodes=65536
+PASS: identical complete K10 subtree, exact raw depth bins, no skipped or duplicated nodes.

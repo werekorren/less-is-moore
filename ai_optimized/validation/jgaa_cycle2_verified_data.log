@@ -1,0 +1,76 @@
+VERIFIED: 60 raw logs, 12 identical ordered manifests, source hashes and reported statistics.
+All 90 runs checked: 30 independently verified Moore graph adjacency matrices at degree 7; 60 completed exhaustive searches at degrees 8 and 9.
+Worker counters sum exactly; all repetitions agree on actual frontier size and worker counts.
+{'degree': 7, 'threads': 1, 'requested_jobs': 128, 'actual_jobs': 31, 'symmetry_pruned': 1, 'nodes': 1, 'assignments': 0, 'median_wall_s': '0.0215650', 'min_wall_s': '0.020066', 'max_wall_s': '0.023320', 'median_frontier_s': '0.0055'}
+{'degree': 7, 'threads': 6, 'requested_jobs': 768, 'actual_jobs': 31, 'symmetry_pruned': 1, 'nodes': 1, 'assignments': 0, 'median_wall_s': '0.0224740', 'min_wall_s': '0.020461', 'max_wall_s': '0.024897', 'median_frontier_s': '0.0050'}
+{'degree': 7, 'threads': 12, 'requested_jobs': 1536, 'actual_jobs': 31, 'symmetry_pruned': 1, 'nodes': 1, 'assignments': 0, 'median_wall_s': '0.0297220', 'min_wall_s': '0.026225', 'max_wall_s': '0.040712', 'median_frontier_s': '0.0065'}
+{'degree': 8, 'threads': 1, 'requested_jobs': 128, 'actual_jobs': 88, 'symmetry_pruned': 45, 'nodes': 588, 'assignments': 1557, 'median_wall_s': '0.0654850', 'min_wall_s': '0.063126', 'max_wall_s': '0.069641', 'median_frontier_s': '0.0285'}
+{'degree': 8, 'threads': 6, 'requested_jobs': 768, 'actual_jobs': 706, 'symmetry_pruned': 68, 'nodes': 370, 'assignments': 667, 'median_wall_s': '0.2534435', 'min_wall_s': '0.235810', 'max_wall_s': '0.268967', 'median_frontier_s': '0.2210'}
+{'degree': 8, 'threads': 12, 'requested_jobs': 1536, 'actual_jobs': 1477, 'symmetry_pruned': 6, 'nodes': 0, 'assignments': 0, 'median_wall_s': '0.6373685', 'min_wall_s': '0.578311', 'max_wall_s': '0.657208', 'median_frontier_s': '0.5945'}
+{'degree': 9, 'threads': 1, 'requested_jobs': 128, 'actual_jobs': 117, 'symmetry_pruned': 33, 'nodes': 170707, 'assignments': 631790, 'median_wall_s': '6.3799855', 'min_wall_s': '6.241703', 'max_wall_s': '6.437814', 'median_frontier_s': '0.0415'}
+{'degree': 9, 'threads': 6, 'requested_jobs': 768, 'actual_jobs': 555, 'symmetry_pruned': 236, 'nodes': 125935, 'assignments': 465299, 'median_wall_s': '1.1708755', 'min_wall_s': '1.094727', 'max_wall_s': '1.198223', 'median_frontier_s': '0.3150'}
+{'degree': 9, 'threads': 12, 'requested_jobs': 1536, 'actual_jobs': 1213, 'symmetry_pruned': 347, 'nodes': 128039, 'assignments': 467655, 'median_wall_s': '1.1785860', 'min_wall_s': '1.169880', 'max_wall_s': '1.203385', 'median_frontier_s': '0.6000'}
+Manifest SHA-256: 3e72cf3017bb240824c59e778170e893bf12f145526a27e4bb6c2afdd75a94a9
+Pinned laptop binary SHA-256 (recorded, not supplied): 81009f1013a6bc04625fff962abdd3c027aa4d8865d7d585a0c2adb4db57b89a
+K=10, requested=1536, jobs=932, symmetry-pruned=695
+932 unique, prefix-free manifest paths; 932 matched exhausted profile rows
+Nodes: 4,064,117,862; assignments: 15,549,832,006; worker seconds: 657198.986240196
+Recorded wall seconds: 55875.553225; aggregate busy-worker fraction: 98.0153%
+Median job seconds: 397.398; 90th percentile: 1745.092; max: 17704.865
+Top 10% of jobs (93) account for 38.07% of worker time
+Regenerated frontier is byte-for-byte identical.
+Level-2 replay job 0 matched nodes and assignments.
+Level-2 replay job 345 matched nodes and assignments.
+Level-2 replay job 346 matched nodes and assignments.
+Coverage/accounting checks passed (not a proof of every pruning decision).
+Final invocation busy worker seconds: 612675.814
+Worker-table nodes (including restored continuations): 3521566527
+Previous completed-job nodes: 542551335
+Previous completed-job count: 146
+Audited cumulative worker-hours: 182.5552738888889
+Mean checkpoint-write ms: 14.806953774385072
+Recorded write time / invocation busy time (%): 0.011397478471379644
+All transcribed totals consistent.
+Verified 360 raw runs, 180 alternating pairs; 120 independently verified adjacency matrices; 240 complete negative searches.
+All work counters including actual jobs and symmetry prunes match within pairs, and are constant within configurations.
+K=7 t=1: 0.021298 / 0.020521 s, paired -3.67% [-7.15, +6.98], wins 11/20; frontier 0.0060/0.0055 s; post-frontier -0.76%
+K=7 t=6: 0.020934 / 0.021559 s, paired +3.54% [-2.38, +6.36], wins 7/20; frontier 0.0050/0.0050 s; post-frontier +0.82%
+K=7 t=12: 0.028081 / 0.029085 s, paired +3.08% [-5.37, +10.62], wins 8/20; frontier 0.0050/0.0050 s; post-frontier +2.43%
+K=8 t=1: 0.065338 / 0.061922 s, paired -3.23% [-8.26, -0.16], wins 15/20; frontier 0.0270/0.0250 s; post-frontier -3.70%
+K=8 t=6: 0.246178 / 0.250933 s, paired +1.55% [-4.27, +7.85], wins 8/20; frontier 0.2135/0.2180 s; post-frontier +0.83%
+K=8 t=12: 0.631919 / 0.638130 s, paired +2.08% [-1.91, +4.61], wins 7/20; frontier 0.5840/0.5930 s; post-frontier -3.04%
+K=9 t=1: 6.341455 / 6.287299 s, paired -0.96% [-1.86, +0.48], wins 14/20; frontier 0.0440/0.0445 s; post-frontier -0.92%
+K=9 t=6: 1.171721 / 1.182964 s, paired +1.36% [-0.47, +1.73], wins 6/20; frontier 0.2945/0.3050 s; post-frontier -0.29%
+K=9 t=12: 1.178809 / 1.196462 s, paired +1.10% [-0.05, +3.04], wins 6/20; frontier 0.5755/0.5995 s; post-frontier -0.75%
+Intervals are descriptive nominal 95.86% sign-based intervals conditional on independent pairs; no multiple-comparison adjustment. Frontier timing is rounded to milliseconds; post-frontier time is subtraction, not a pure worker-only benchmark.
+Human K=7 V median: 0.00392086100009692 (five graph logs independently verified)
+Human K=7 L1 median: 0.0138455 (ten author-reported verification outcomes)
+Human K=8 historical wall seconds: 45446
+Final K=8 L1 median wall seconds: 0.0653375
+Historical wall-time ratio: 695557.6812703271 (same-laptop historical baseline; original build settings not archived)
+V timing-table medians:
+final 7 5 0.013554
+final 8 5 0.026278
+final 9 1 0.934996
+no_frontier_sym 7 5 0.015716
+no_frontier_sym 8 5 0.039112
+no_frontier_sym 9 1 52.167755
+residual_orbits 7 5 0.017516
+residual_orbits 8 5 0.048026
+residual_orbits 9 1 20.141412
+sum_to_j 7 5 0.013717
+sum_to_j 8 5 0.028101
+sum_to_j 9 1 0.857458
+transpositions 7 5 0.01571
+transpositions 8 5 0.037427
+transpositions 9 1 41.501297
+pooled identical defaults 7 10 0.0136355
+pooled identical defaults 8 10 0.027079
+pooled identical defaults 9 2 0.8962270000000001
+prior V kernel ('legacy', 7) 0.018592
+prior V kernel ('legacy', 8) 0.047074
+prior V kernel ('optimized', 7) 0.01322
+prior V kernel ('optimized', 8) 0.02622
+Controlled K=9 earlier-vs-path-kernel ratio: 23.50860118376939
+All 16 exploratory K=9 ablation rows agree numerically with their raw logs; 15 also report the expected validation level.
+Primary archived data checks passed.

@@ -1,0 +1,4 @@
+PASS graceful SIGINT: 3 active jobs, 9,216 saved nodes, wall-to-ack=0.0658s, exact in-memory/disk count match
+PASS graceful SIGTERM: 1 active jobs, 2,048 saved nodes, wall-to-ack=0.0637s, exact in-memory/disk count match
+PASS graceful SIGINT: 1 active jobs, 2,048 saved nodes, wall-to-ack=0.0637s, exact in-memory/disk count match
+PASS: all 117 job paths, node counts, assignment counts and depth bins equal reference.

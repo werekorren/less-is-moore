@@ -1,0 +1,6 @@
+GenReg k=9 run=r1 rc=124 process=600.001942 graph=False
+
+          GENREG - Generator fuer regulaere Graphen
+          82 Knoten, Grad 9, Taillenweite mind. 5
+          Erzeugung gestartet...
+

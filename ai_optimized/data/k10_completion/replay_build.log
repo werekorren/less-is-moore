@@ -1,0 +1,5 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+Building <benchmark-workspace>/paper_update/k10_audit_overleaf/replay/moore_k10_check2 (K=10, CHECK=2, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information

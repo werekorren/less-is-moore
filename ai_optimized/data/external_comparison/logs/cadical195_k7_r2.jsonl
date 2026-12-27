@@ -1,0 +1,2 @@
+{"event": "model", "backend": "cadical195", "version": "1.9.dev27", "k": 7, "vars": 2250, "clauses": 21875, "setup": 0.010637505999966379}
+{"result": "SAT", "setup": 0.010637505999966379, "solve": 0.0008332440000344832, "wall": 0.011470750000000862, "stats": {"restarts": 0, "conflicts": 31, "decisions": 38, "propagations": 5195}, "verified": true}

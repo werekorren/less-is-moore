@@ -1,0 +1,1 @@
+PINBENCH result=UNSAT phase=dfs nodes=38 assignments=99 pin_assignments=12 setup=0.000064900 search=0.000369900 wall=0.000434800 check=1

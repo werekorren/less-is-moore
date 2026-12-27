@@ -1,0 +1,40 @@
+Building <benchmark-workspace>/moore_next_round/tests/nogood_unit/ref_k7 (K=7, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/nogood_unit/ref_k8 (K=8, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/nogood_unit/ref_k9 (K=9, CHECK=1, STATUS=30sec)
+Building <benchmark-workspace>/moore_next_round/tests/nogood_unit/new_k7 (K=7, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/nogood_unit/new_k8 (K=8, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+Building <benchmark-workspace>/moore_next_round/tests/nogood_unit/new_k9 (K=9, CHECK=1, STATUS=30sec)
+lto-wrapper: warning: using serial compilation of 2 LTRANS jobs
+lto-wrapper: note: see the ‘-flto’ option documentation for more information
+OK: n=50, degree=7, girth=5
+7 ref 0 0.018837 1 0
+OK: n=50, degree=7, girth=5
+7 new 0 0.015479 1 0
+K 7 median ref/new 0.018837 0.015479
+8 ref 0 0.028183 588 1557
+8 new 0 0.024119 587 1556
+K 8 median ref/new 0.028183 0.024119
+9 ref 0 0.918227 125935 465299
+9 new 0 0.877606 122245 456803
+9 new 1 0.888766 122245 456803
+9 ref 1 0.911595 125935 465299
+9 ref 2 0.960875 125935 465299
+9 new 2 0.923694 122245 456803
+9 new 3 0.860694 122245 456803
+9 ref 3 0.958097 125935 465299
+9 ref 4 0.901218 125935 465299
+9 new 4 0.882825 122245 456803
+K 9 median ref/new 0.918227 0.882825
+10 17 ref 0.482374 14682 68490
+10 17 new 0.461639 14129 67313
+CONFLICT attempted=7168 proved=2990 jumps=1 frames=1 learned=2987 hits=40 units=542
+10 89 ref 2.615004 71291 331614
+10 89 new 2.803447 68531 325847
+CONFLICT attempted=34767 proved=15613 jumps=5 frames=7 learned=15602 hits=249 units=2457
+10 233 ref 1.168191 39053 144039
+10 233 new 1.223987 38353 142987
+CONFLICT attempted=20044 proved=10200 jumps=0 frames=0 learned=10176 hits=58 units=746

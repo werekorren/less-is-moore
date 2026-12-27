@@ -1,0 +1,23 @@
+
+libgomp: Error reading core/socket topology
+Requested balanced frontier: 768 jobs
+Searching degree 9 Moore graph with balanced-frontier CSP solver...
+Balanced search: 4 thread(s), 768 adaptive MRV jobs, frontier symmetry-pruned=12 equivalent branches, frontier-build=0.082s
+Algorithm: path=0 dual=0 incidence-MRV=0 path-min-degree=4 block-bitmatch=0
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=0 certificate=0
+Sum-to-J: dirty=0 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+[2026-12-21 13:54:27 +0100] status elapsed=00:00:30 jobs(done/run/queued)=591/3/174 task_done=76.953% nodes=4260025 (live=0) assign=16411972 rate=141967 now/141967 avg n/s rss=1.5MiB peak=1.5MiB trail[p50,p90,maxseen]=[84,85,126]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA_scenario50~00:00:06 ETA_scenario90~00:00:19 evidence=HIGH regime=stable completed_job[p50,p90]=[00:00:00,00:00:00] core_nodes[min,max]=[1054590,1074798] max=T3
+[2026-12-21 13:54:38 +0100] status elapsed=00:00:41 jobs(done/run/queued)=768/0/0 task_done=100.000% nodes=5820280 (live=0) assign=22689245 rate=136876 now/140563 avg n/s rss=1.6MiB peak=1.6MiB trail[p50,p90,maxseen]=[0,0,127]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[1447853,1464794] max=T3
+Per-thread search work:
+  T00 jobs=   192 nodes=     1447853 assignments=     5635291 busy=   41.319s
+  T01 jobs=   189 nodes=     1450420 assignments=     5646387 busy=   41.115s
+  T02 jobs=   191 nodes=     1457213 assignments=     5691343 busy=   41.405s
+  T03 jobs=   196 nodes=     1464794 assignments=     5716224 busy=   41.315s
+EXHAUSTED frontier: 768/768 jobs
+Correctness mode: level 1
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png
+nodes=5820280 assignments=22689245
+No graph found.
+Wall time: 41.501297 seconds

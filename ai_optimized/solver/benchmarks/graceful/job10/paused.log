@@ -1,0 +1,44 @@
+
+libgomp: Error reading core/socket topology
+Intra-job checkpointing: writes disabled; existing snapshots restored
+Paused job 17: nodes=65536 assignments=302310 frames=14 (durable)
+PROBE result=3 nodes=65536 assignments=302310 hist=0af3ea2f1d9f9213 wall=2.035416 writes=1 bytes=38916 write_seconds=0.003021 restores=0 restored_nodes=0
+101 1
+102 1
+103 1
+105 1
+106 3
+107 5
+108 10
+109 16
+110 30
+112 164
+113 587
+114 1171
+115 1450
+116 1887
+117 2551
+118 1031
+119 6104
+120 7026
+121 6544
+122 5620
+123 6277
+124 2280
+125 10411
+126 4594
+127 3098
+128 1659
+129 1189
+130 447
+131 669
+132 405
+133 173
+134 63
+135 21
+136 22
+137 4
+138 6
+139 7
+140 4
+145 4

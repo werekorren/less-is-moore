@@ -1,0 +1,5 @@
+MOORE_PAUSE_PROTOCOL=1
+Requested balanced frontier: 3072 jobs
+Searching degree 10 Moore graph with balanced-frontier CSP solver + exact path propagation...
+DEEP_SYM eligible=1605 exact_checks=12569 removed=0
+Elapsed manifest wall: 31.406988

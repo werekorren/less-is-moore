@@ -1,0 +1,12 @@
+implementation,platform,threads,requested_jobs,degree,seconds,nodes,assignments,provenance
+human baseline,L,1,,8,738.7960327000001,,,reproduced one complete process run
+human baseline,V,1,,8,272.937157051,,,reproduced one complete process run
+human baseline historical provenance,L,1,,8,45446,,,historical simulation transcript; not used in performance ratio
+no additional frontier symmetry,L,6,768,9,47.605914,7293331,28537446,author-supplied terminal output
+frontier transpositions,L,6,768,9,37.240115,5820280,22689245,author-supplied terminal output
+full residual orbit and deduplication,L,6,768,9,17.874081,2920685,11252982,author-supplied terminal output
+earlier symmetry solver,L,12,1152,9,11.969683,2767847,10700474,author-supplied terminal output
+earlier symmetry solver,16-core machine,16,1152,9,7.91,,,reported in manuscript
+earlier symmetry solver,16-core machine,32,1024,9,5.28,,,reported five-run median in manuscript
+Sum-to-J B,L,6,1536,10,50194.155274,4064117862,15549832006,verified completed L6 run
+Sum-to-J B,L,12,1536,10,55875.553225,4064117862,15549832006,verified cumulative L12 process wall time
