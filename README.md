@@ -8,17 +8,17 @@ C/OpenMP solver implementations, exact-search experiments, archived raw evidence
 
 | What you want to do | Where to go |
 |---|---|
-| Review or verify the JGAA manuscript's computational evidence | **[Reviewer guide](REVIEWERS.md)** — one command and a self-explaining report |
-| Run the current solver, reproduce a specific experiment or inspect the raw records | [JGAA artifact guide](jgaa/README.md) |
-| Inspect the existing validation record | [JGAA validation](jgaa/VALIDATION.md) |
-| Reproduce the original [arXiv preprint](https://arxiv.org/abs/2610.04815) | [Original `ai_optimized/` code](ai_optimized/) |
+| Review or verify the current manuscript's computational evidence | **[Reviewer guide](REVIEWERS.md)** — one command and a self-explaining report |
+| Run the current solver, reproduce a specific experiment or inspect the raw records | [Current implementation and experiments](ai_optimized/README.md) |
+| Inspect the existing validation record | [Validation record](ai_optimized/VALIDATION.md) |
+| Reproduce the original [arXiv preprint](https://arxiv.org/abs/2610.04815) | [Original arXiv code](ai_optimized/v1_arxiv/) |
 
-## One-command verification (JGAA)
+## One-command verification
 
 From the repository root on Linux or Ubuntu under WSL, with Python 3.9+, GCC/OpenMP and GNU Make installed:
 
 ```sh
-python3 verify_jgaa.py
+python3 verify.py
 ```
 
 This runs the same **reviewer audit** as GitHub Actions. It checks every archived payload, reconstructs the available experimental evidence, verifies graph witnesses, regenerates figure coordinates, builds and tests both solver versions, checks matching filters and recovery, and regenerates the degree-10 frontier plus three selected job replays. The original source and data are not modified; the tests run in a clean temporary copy.
@@ -28,10 +28,10 @@ Open the printed output directory's `report.md` for a human-readable explanation
 For a fast audit of archived records without compiler tests:
 
 ```sh
-python3 verify_jgaa.py --profile data
+python3 verify.py --profile data
 ```
 
-You can also find the latest workflow runs under [Actions → JGAA reproducibility](https://github.com/werekorren/less-is-moore/actions/workflows/jgaa-verify.yml). Each run publishes the report in its job summary and provides a downloadable evidence artifact.
+You can also find the latest workflow runs under [Actions → Reproducibility audit](https://github.com/werekorren/less-is-moore/actions/workflows/reproducibility.yml). Each run publishes the report in its job summary and provides a downloadable evidence artifact.
 
 **Important:** this audit verifies the available historical records and freshly executes bounded checks. It does not rerun the entire degree-10 search, reproduce historical timing on identical hardware, certify external UNSAT outcomes, or prove degree-57 non-existence. The [reviewer guide](REVIEWERS.md) explains the distinction and links to the full rerun procedures.
 
@@ -40,19 +40,24 @@ You can also find the latest workflow runs under [Actions → JGAA reproducibili
 ```text
 README.md                  Start here
 REVIEWERS.md               Reviewer instructions and evidence interpretation
-verify_jgaa.py             Local and CI audit entry point
-jgaa/                      Self-contained JGAA Cycle 6 artifact
+verify.py                  Local and CI audit entry point
+ai_optimized/              Current manuscript companion
   solver/                  Recommended solver implementation
-  human_baseline/         Original human search used in the experiments
-  versions/               Historical measured implementation snapshots
-  scripts/                Reproduction and verification tools
-  data/                   Raw records, timing data and independent checks
-  validation/             Archived verification records
-ai_optimized/              Original arXiv implementation (preserved)
-human_baseline/            Earlier baseline at its historical path (preserved)
-utils/                     Earlier utilities (preserved)
+  human_baseline/          Reproduction copy used in current experiments
+  versions/                Required measured revisions; see versions/README.md
+  scripts/                 Reproduction and verification tools
+  data/                    Raw records, timing data and independent checks
+  validation/              Archived verification records
+  v1_arxiv/                Original arXiv implementation (unchanged)
+human_baseline/            Earlier baseline at its historical path (unchanged)
+utils/                     Earlier utilities (unchanged)
 ```
+
+The current audit covers the current artifact, not the separate `v1_arxiv/`
+snapshot. See the [solver-version audit](ai_optimized/versions/README.md)
+for the reason each historical implementation is retained. The original
+arXiv layout is also accessible at [the original commit](https://github.com/werekorren/less-is-moore/tree/21a943a2b2e228dc5d2f2b62e8cead78209933eb).
 
 ## Citation and release status
 
-For the earlier implementation, cite the [arXiv preprint](https://arxiv.org/abs/2610.04815). The JGAA materials are a submission-stage companion. Use the exact commit or, once assigned, the immutable manuscript release tag. The repository-level software distribution license has not yet been specified.
+For the earlier implementation, cite the [arXiv preprint](https://arxiv.org/abs/2610.04815). The current materials are a submission-stage companion for the JGAA manuscript; repository paths are journal-independent. Use the exact commit or, once assigned, the immutable manuscript release tag. The repository-level software distribution license has not yet been specified.

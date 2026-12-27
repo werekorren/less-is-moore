@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 import tempfile
 import unittest
-import verify_jgaa as v
+import verify as v
 
 
 class ReviewerDriverTests(unittest.TestCase):
@@ -29,10 +29,46 @@ class ReviewerDriverTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             manifest = root / "SHA256SUMS"
-            for names in (["../secret"], ["/absolute"], ["./a", "a"]):
+            for names in (["../secret"], ["/absolute"], ["./a", "a"], ["./v1_arxiv/main.c"]):
                 manifest.write_text("".join("0" * 64 + "  " + name + "\n" for name in names))
                 with self.assertRaises(RuntimeError):
                     v.manifest_entries(root)
+
+    def test_current_coverage_excludes_only_legacy_directory(self):
+        self.assertEqual(
+            v.current_tracked_paths([
+                "ai_optimized/SHA256SUMS",
+                "ai_optimized/solver/main.c",
+                "ai_optimized/v1_arxiv/main.c",
+                "ai_optimized/v1_arxiv/nested/extra.txt",
+                "ai_optimized/v1_arxiv_extra.txt",
+                "human_baseline/main.c",
+                ""
+            ]),
+            {"SHA256SUMS", "solver/main.c", "v1_arxiv_extra.txt"}
+        )
+
+    def test_git_coverage_rejects_unlisted_current_file(self):
+        if not shutil.which("git"):
+            self.skipTest("Git not installed")
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            archive = root / "ai_optimized"
+            (archive / "v1_arxiv").mkdir(parents=True)
+            (archive / "v1_arxiv" / "old.c").write_text("legacy")
+            (archive / "current.c").write_text("current")
+            h = hashlib.sha256((archive / "current.c").read_bytes()).hexdigest()
+            (archive / "SHA256SUMS").write_text(f"{h}  ./current.c\n")
+            subprocess.run(["git", "init", "-q", str(root)], check=True)
+            subprocess.run(["git", "-C", str(root), "add", "ai_optimized"], check=True)
+            with patch.object(v, "ROOT", root), (root / "log").open("w") as log:
+                entries = v.manifest_entries(archive)
+                self.assertIn("v1_arxiv/ excluded", " ".join(v.integrity(archive, entries, log, check_git=True)))
+                (archive / "extra.c").write_text("unlisted")
+                subprocess.run(["git", "-C", str(root), "add", "ai_optimized/extra.c"], check=True)
+                with self.assertRaisesRegex(RuntimeError, "Manifest coverage mismatch"):
+                    v.integrity(archive, entries, log, check_git=True)
 
     def test_evidence_markers_cannot_silently_disappear(self):
         with tempfile.TemporaryDirectory() as td:
@@ -46,13 +82,13 @@ class ReviewerDriverTests(unittest.TestCase):
     def test_invalid_archive_aborts_cli_before_running_code(self):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
-            shutil.copy2(v.ROOT / "verify_jgaa.py", root / "verify_jgaa.py")
-            archive = root / "jgaa"
+            shutil.copy2(v.ROOT / "verify.py", root / "verify.py")
+            archive = root / "ai_optimized"
             archive.mkdir()
             (archive / "payload").write_text("incorrect bytes")
             (archive / "SHA256SUMS").write_text("0" * 64 + "  ./payload\n")
             out = root / "output"
-            proc = subprocess.run([sys.executable, str(root / "verify_jgaa.py"), "--output", str(out)], capture_output=True, text=True)
+            proc = subprocess.run([sys.executable, str(root / "verify.py"), "--output", str(out)], capture_output=True, text=True)
             self.assertNotEqual(proc.returncode, 0)
             report = json.loads((out / "report.json").read_text())
             self.assertTrue(report["complete"])

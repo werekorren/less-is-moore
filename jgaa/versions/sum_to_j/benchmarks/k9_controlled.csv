@@ -1,7 +1,0 @@
-algorithm,repeat,nodes,assignments,wall_seconds,check,actual_jobs,symmetry_pruned,log
-legacy,1,2920685,11252982,19.851371,1,555,236,fair_legacy9_1.log
-legacy,2,2920685,11252982,20.446935,1,555,236,fair_legacy9_2.log
-legacy,3,2920685,11252982,20.925568,1,555,236,fair_legacy9_3.log
-final,1,125935,465299,0.886374,1,555,236,fair_final9_1.log
-final,2,125935,465299,0.869764,1,555,236,fair_final9_2.log
-final,3,125935,465299,0.821183,1,555,236,fair_final9_3.log

@@ -1,6 +1,6 @@
-# JGAA reviewer guide
+# Reviewer guide
 
-This guide is the shortest path to checking the computational evidence accompanying the Less is Moore JGAA manuscript. The one-command audit and the GitHub workflow execute the same checks and create the same report. The archived `jgaa/` artifact remains unchanged from its verified Cycle 6 snapshot.
+This guide is the shortest path to checking the computational evidence accompanying the current Less is Moore manuscript. The one-command audit and the GitHub workflow execute the same checks and create the same report. The current artifact in `ai_optimized/` retains the Cycle 6 solver, its necessary historical measured revisions and the archived evidence. Only a redundant development revision has been moved out of the active tree; see the [version audit](ai_optimized/versions/README.md).
 
 ## 1. Get the code
 
@@ -11,7 +11,7 @@ git clone --branch jgaa-reproducibility https://github.com/werekorren/less-is-mo
 cd less-is-moore
 ```
 
-Repository access is required while this repository is private. An authorized checkout or source archive of the specified revision is sufficient for the audit. The original arXiv implementation in `ai_optimized/` is separate and is not modified or tested by this JGAA procedure.
+Repository access is required while this repository is private. An authorized checkout or source archive of the specified revision is sufficient for the audit. The original arXiv implementation in `ai_optimized/v1_arxiv/` is a separate, unchanged snapshot and is not part of this verification procedure.
 
 ## 2. Run the audit
 
@@ -24,7 +24,7 @@ sudo apt install build-essential python3 git
 From the repository root, run:
 
 ```sh
-python3 verify_jgaa.py
+python3 verify.py
 ```
 
 The command writes a uniquely named report directory below `reviewer-results/` and prints each check's status. All tests run in a temporary copy of the checksum-listed artifact, so earlier build products and future local experiments cannot silently substitute for archived records. The verifier checks the original and the tested copy again at the end.
@@ -32,13 +32,13 @@ The command writes a uniquely named report directory below `reviewer-results/` a
 If you only want to inspect archived data without compiling C:
 
 ```sh
-python3 verify_jgaa.py --profile data
+python3 verify.py --profile data
 ```
 
 For an automated or repeatable invocation, specify a new output directory:
 
 ```sh
-python3 verify_jgaa.py --output reviewer-results/run-01
+python3 verify.py --output reviewer-results/run-01
 ```
 
 The output path must not already exist. An exit code of 0 means every check selected by that profile passed; a nonzero exit code means failure or inability to perform the audit. A data-only pass does not imply that omitted compiler tests passed. `--help` lists the options.
@@ -58,7 +58,7 @@ For example, after a successful default audit, the JSON should report `schema_ve
 
 | Evidence group | What the automatic reviewer profile does | Interpretation |
 |---|---|---|
-| File integrity and coverage | Checks each SHA-256 payload; in a Git clone ensures every tracked file in `jgaa/` is covered apart from the manifest itself. Rechecks the original and test copy after execution. | Confirms exact available bytes and completeness of the archived file list, not the truth of every claim. |
+| File integrity and coverage | Checks each SHA-256 payload; in a Git clone ensures every tracked current-artifact file in `ai_optimized/` is covered (except the manifest itself and the separate `v1_arxiv/` subtree). Rechecks the original and test copy after execution. | Confirms exact available bytes and completeness of the archived file list, not the truth of every claim. |
 | Archived timing and experimental records | Recomputes primary statistics, checks raw logs and verified matrices, checks the degree-10 L6/L12 job accounting, reconstructs external comparison CSVs, checks all 60 cumulative-kernel repeated logs and the 360-run dirty-check experiment. | Reanalysis of existing evidence; not new timing trials. Censored external trials remain censored. |
 | Symmetry and partial extendibility | Checks 46,200 prefix permutations, 304 witnessed deletions, 932 capped tests, 49 independently labelled two-block classes and associated archived trial results. | Independent finite checks of the recorded structures and graph witnesses, not a proof of every possible pruning case. |
 | Figure coordinates | Regenerates ablation and degree-10 matched-work distribution CSVs. | Reproducible numerical input for plotting, not an automatic check of manuscript typesetting. |
@@ -71,21 +71,21 @@ The report distinguishes archived record checks, independent verification, new e
 
 ## 5. GitHub Actions (no local installation)
 
-Open [Actions → JGAA reproducibility](https://github.com/werekorren/less-is-moore/actions/workflows/jgaa-verify.yml) or the check on the manuscript's pull request. Select the workflow run for the revision you are reviewing. The job summary renders `report.md`; the **Artifacts** section provides a ZIP containing the report, JSON, logs and generated evidence. A failed run also publishes its partial report and available logs. Reports are kept for the artifact retention period, so save a copy if needed for permanent reference.
+Open [Actions → Reproducibility audit](https://github.com/werekorren/less-is-moore/actions/workflows/reproducibility.yml) or the check on the manuscript's pull request. Select the workflow run for the revision you are reviewing. The job summary renders `report.md`; the **Artifacts** section provides a ZIP containing the report, JSON, logs and generated evidence. A failed run also publishes its partial report and available logs. Reports are kept for the artifact retention period, so save a copy if needed for permanent reference.
 
-The workflow calls exactly `python3 verify_jgaa.py --profile reviewer --output reviewer-results/ci` for normal pull requests and main-branch pushes. Once the workflow is on the default branch, manual workflow dispatch can select the data-only profile. The workflow also runs unit tests for the audit driver itself. Local and hosted verification therefore share one executable definition of the checking procedure.
+The workflow calls exactly `python3 verify.py --profile reviewer --output reviewer-results/ci` for normal pull requests and main-branch pushes. Once the workflow is on the default branch, manual workflow dispatch can select the data-only profile. The workflow also runs unit tests for the audit driver itself. Local and hosted verification therefore share one executable definition of the checking procedure.
 
 ## 6. Reproducing individual experiments or the complete search
 
-The [archived artifact guide](jgaa/README.md) maps the manuscript's tables and figures to their source files and contains the detailed commands for exact historical revisions, external solvers, matched comparisons and longer searches. Consult the [validation record](jgaa/VALIDATION.md) to distinguish new experiments from archived measurements. The solver's [Makefile](jgaa/solver/Makefile) and the historical Makefiles specify build and validation settings.
+The [archived artifact guide](ai_optimized/README.md) maps the manuscript's tables and figures to their source files and contains the detailed commands for exact historical revisions, external solvers, matched comparisons and longer searches. Consult the [validation record](ai_optimized/VALIDATION.md) to distinguish new experiments from archived measurements. The solver's [Makefile](ai_optimized/solver/Makefile) and the historical Makefiles specify build and validation settings.
 
-The full degree-10 calculation is intentionally not an automatic audit step: it is a long-running, checkpointable computation. Follow the [degree-10 instructions](jgaa/README.md#degree-10-quick-audit-vs-full-rerun) if a complete independent rerun is desired. Preserve the resulting pinned executable, full frontier, durable records and logs. A selected replay or an accounting check alone does not provide a full independent UNSAT certificate.
+The full degree-10 calculation is intentionally not an automatic audit step: it is a long-running, checkpointable computation. Follow the [degree-10 instructions](ai_optimized/README.md#degree-10-quick-audit-vs-full-rerun) if a complete independent rerun is desired. Preserve the resulting pinned executable, full frontier, durable records and logs. A selected replay or an accounting check alone does not provide a full independent UNSAT certificate.
 
 ## 7. Limitations and reporting issues
 
 - Historical timings are machine-dependent; the default procedure checks functional results, not reproduction of numerical runtimes on unrelated hardware. External SAT/CP-SAT/GenReg solvers are not reinstalled or freshly rerun by default.
-- Some historical records and the original degree-10 executable are unavailable; they are identified in the [artifact guide](jgaa/README.md) and [data README](jgaa/data/README.md). The degree-10 L6 durable ledger and archived L12 profile are checked to the extent available.
+- Some historical records and the original degree-10 executable are unavailable; they are identified in the [artifact guide](ai_optimized/README.md) and [data README](ai_optimized/data/README.md). The degree-10 L6 durable ledger and archived L12 profile are checked to the extent available.
 - No formal proof of every pruning decision, complete independent UNSAT certificate for degree 10 or proof of degree-57 non-existence is claimed by this audit.
-- The current `jgaa/` archive is kept intact; new root-level automation and documentation are versioned separately. Report output is never part of the archived source snapshot.
+- Current solver code and raw experimental records are unchanged; the checksum manifest covers the curated current artifact. The original arXiv snapshot and root-level automation are versioned separately. Report output is never part of the archived source snapshot.
 
 When reporting a discrepancy, provide the exact Git revision, audit profile, `report.json` and the relevant log(s), plus any requested generated evidence. Do not edit the archival data or checksum manifest to make a test pass.

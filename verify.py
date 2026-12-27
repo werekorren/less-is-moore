@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-command reviewer audit for the archived JGAA submission (Python 3.9+)."""
+"""One-command reviewer audit for the current manuscript artifact (Python 3.9+)."""
 import argparse
 import csv
 import hashlib
@@ -19,13 +19,14 @@ from datetime import datetime, timezone
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parent
-ARCHIVE = ROOT / "jgaa"
+ARCHIVE = ROOT / "ai_optimized"
+LEGACY_DIR = "v1_arxiv"
 SCOPE = [
     "Archived-data checks verify the available records, graph witnesses, exact counters and derived statistics. They do not authenticate the original experiments or supply missing historical raw evidence.",
     "Fresh degree-7/8/9 searches, independent matching oracles and recovery tests check the implementation on bounded test cases; they are not a formal proof of every pruning rule.",
     "The degree-10 audit reconciles the recorded ledgers, regenerates all 932 frontier paths and freshly replays three selected jobs; it is not a new complete degree-10 run or an independently checkable full UNSAT certificate.",
     "External SAT/CP-SAT/GenReg logs are audited, not freshly rerun. Timeouts remain censored; recorded UNSAT statuses are not proof certificates.",
-    "New timings depend on the machine. The audit regenerates numerical figure coordinates, not the manuscript's rendered plots. No claim is made about degree 57. See jgaa/README.md and jgaa/VALIDATION.md for archival limitations and long-run recipes.",
+    "New timings depend on the machine. The audit regenerates numerical figure coordinates, not the manuscript's rendered plots. No claim is made about degree 57. See ai_optimized/README.md and ai_optimized/VALIDATION.md for archival limitations and long-run recipes.",
 ]
 TEXT_EVIDENCE = {".csv", ".log", ".txt", ".json", ".done", ".verify", ".matrix", ".tex", ".build-flags"}
 
@@ -45,14 +46,22 @@ def manifest_entries(root):
         p = PurePosixPath(raw)
         require(not p.is_absolute() and ".." not in p.parts and p.as_posix() != ".", f"Unsafe path: {raw}")
         key = p.as_posix()
+        require(p.parts[0] != LEGACY_DIR, f"Original arXiv snapshot is outside the current manifest: {raw}")
         require(key not in entries and key != "SHA256SUMS", f"Duplicate or self-referential manifest path: {raw}")
         entries[key] = digest
     require(entries, "Empty checksum manifest")
     return entries
 
 
+def current_tracked_paths(raw_paths):
+    """Select current artifact Git paths; exclude only the separate v1 snapshot."""
+    prefix = "ai_optimized/"
+    paths = {p.removeprefix(prefix) for p in raw_paths if p.startswith(prefix)}
+    return {p for p in paths if p.split("/", 1)[0] != LEGACY_DIR}
+
+
 def integrity(root, entries, log, check_git=False):
-    """Verify every listed payload, and coverage of all tracked JGAA files."""
+    """Verify every listed payload, and coverage of all tracked current-artifact files."""
     for name, digest in entries.items():
         path = root / name
         require(path.is_file() and not path.is_symlink() and path.resolve().is_relative_to(root.resolve()), f"Missing or unsafe file: {name}")
@@ -63,10 +72,10 @@ def integrity(root, entries, log, check_git=False):
         if git:
             top = subprocess.run([git, "-C", str(ROOT), "rev-parse", "--show-toplevel"], capture_output=True, text=True)
             if top.returncode == 0 and Path(top.stdout.strip()).resolve() == ROOT.resolve():
-                query = subprocess.run([git, "-C", str(ROOT), "ls-files", "-z", "--", "jgaa/"], capture_output=True, check=True)
-                tracked = {p.removeprefix("jgaa/") for p in query.stdout.decode("utf-8").split("\0") if p}
+                query = subprocess.run([git, "-C", str(ROOT), "ls-files", "-z", "--", "ai_optimized/"], capture_output=True, check=True)
+                tracked = current_tracked_paths(query.stdout.decode("utf-8").split("\0"))
                 require(tracked == set(entries) | {"SHA256SUMS"}, f"Manifest coverage mismatch: {len(tracked - set(entries) - {'SHA256SUMS'})} unlisted tracked files; {len(set(entries) - tracked)} untracked listed files")
-                result.append(f"All {len(tracked):,} tracked JGAA files covered (including the manifest itself).")
+                result.append(f"All {len(tracked):,} tracked current-artifact files covered (including the manifest itself; v1_arxiv/ excluded).")
             else:
                 result.append("No Git index available; manifest payloads were verified, not tracked-file coverage.")
         else:
@@ -158,7 +167,7 @@ class Report:
         totals["elapsed_seconds"] = round(time.monotonic() - self.timer, 3)
         payload = {"schema_version": 1, "status": status, "complete": complete, "environment": self.meta, "summary": totals, "steps": self.steps, "limitations": self.scope}
         (self.out / "report.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        lines = ["# Less is Moore — JGAA reviewer audit", "", f"**Result: {status}** · Profile: `{self.meta['profile']}`", "", f"{totals['pass']} passed, {totals['fail']} failed, {totals['skip']} skipped; {totals['elapsed_seconds']:.1f} seconds elapsed.", "", "## Execution environment", ""]
+        lines = ["# Less is Moore — reviewer audit", "", f"**Result: {status}** · Profile: `{self.meta['profile']}`", "", f"{totals['pass']} passed, {totals['fail']} failed, {totals['skip']} skipped; {totals['elapsed_seconds']:.1f} seconds elapsed.", "", "## Execution environment", ""]
         lines += [f"- **{k.replace('_', ' ')}:** {v}" for k, v in self.meta.items()]
         lines += ["", "## Check results", "", "| Check | Evidence type | Status | Seconds | Raw log |", "|---|---|---:|---:|---|"]
         for s in self.steps:
@@ -212,7 +221,7 @@ def main():
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
     out = (args.output or ROOT / "reviewer-results" / stamp).resolve()
     if out.is_relative_to(ARCHIVE.resolve()):
-        parser.error("Use an output directory outside the immutable jgaa/ artifact")
+        parser.error("Use an output directory outside ai_optimized/ (current and arXiv artifacts)")
     try:
         out.mkdir(parents=True, exist_ok=False)
     except FileExistsError:
@@ -222,9 +231,9 @@ def main():
     report = Report(out, args.profile)
     print(f"Output: {out}", flush=True)
 
-    with tempfile.TemporaryDirectory(prefix="jgaa-review-") as temp:
+    with tempfile.TemporaryDirectory(prefix="moore-review-") as temp:
         temp = Path(temp)
-        work = temp / "jgaa"
+        work = temp / "ai_optimized"
         entries = {}
 
         def start(log):
@@ -311,7 +320,7 @@ def main():
             ("11_recovery", "Graceful checkpoint recovery", "Fresh execution", "Interrupts and resumes controlled searches, checking checkpoint accounting and exact per-job paths, counts and depth bins against an uninterrupted reference.", fresh("graceful_tests.py", "graceful_recovery", [], [r"^PASS graceful SIGINT:", r"^PASS graceful SIGTERM:", r"^PASS: all .*job paths"], cwd=work / "solver")),
             ("12_k10", "Degree-10 frontier and selected job replay", "Limited fresh replay", "Regenerates every recorded frontier path and independently replays jobs 0, 345 and 346 at CHECK=2 with exact paths and counts. This is not a full degree-10 rerun.", fresh("scripts/reproduce.py", "k10_audit", ["k10-audit"], [r"^MATCH: all 932 exact frontier paths", r"^MATCH: job (0|345|346),", r"^Manifest and three independent replays matched;"])),
         ]
-        ok = report.run("01_integrity", "Archive integrity and clean test copy", "Integrity", "Checks every SHA-256 digest and, in a Git clone, verifies coverage of all tracked JGAA files. Only listed files are copied to a fresh temporary test directory.", start)
+        ok = report.run("01_integrity", "Archive integrity and clean test copy", "Integrity", "Checks every SHA-256 digest and, in a Git clone, verifies coverage of all tracked current-artifact files. The separate arXiv snapshot is intentionally excluded. Only listed files are copied to a fresh temporary test directory.", start)
         if ok:
             for step in archived:
                 report.run(*step)

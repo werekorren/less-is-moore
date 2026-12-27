@@ -1,4 +1,4 @@
-name: JGAA reproducibility
+name: Reproducibility audit
 
 on:
   pull_request:
@@ -27,9 +27,9 @@ jobs:
       - name: Check out the exact revision
         uses: actions/checkout@v4
       - name: Test reviewer driver
-        run: python3 -m unittest discover -s tests -p test_verify_jgaa.py
-      - name: Run one-command JGAA audit
-        run: python3 verify_jgaa.py --profile "${{ inputs.profile || 'reviewer' }}" --output reviewer-results/ci
+        run: python3 -m unittest discover -s tests -p test_verify.py
+      - name: Run one-command reviewer audit
+        run: python3 verify.py --profile "${{ inputs.profile || 'reviewer' }}" --output reviewer-results/ci
       - name: Publish readable evidence summary
         if: always()
         run: |
@@ -42,7 +42,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jgaa-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          name: less-is-moore-evidence-${{ github.run_id }}-${{ github.run_attempt }}
           path: reviewer-results/ci/
           if-no-files-found: warn
           retention-days: 90
