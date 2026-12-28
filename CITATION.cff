@@ -9,7 +9,8 @@ version: "2.1"
 date-released: 2026-12-28
 license: MIT
 repository-code: "https://github.com/werekorren/less-is-moore"
-url: "https://github.com/werekorren/less-is-moore/releases/tag/v2.1"
+doi: "10.5281/zenodo.25730753"
+url: "https://doi.org/10.5281/zenodo.25730753"
 abstract: "Reproducible C/OpenMP algorithms for constructive diameter-two Moore graph search, archived experiments, and independent verification tools."
 keywords:
   - Moore graphs
