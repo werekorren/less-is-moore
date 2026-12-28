@@ -298,10 +298,7 @@ or identifying repository links. The repository checkout itself is not anonymous
 been normalized. Compiler/hardware descriptions and numerical timestamps
 are retained as experimental provenance. Source-code similarity or publicly
 known prior work may still make identity inferable; anonymity is not a
-guarantee. JGAA uses single-blind review; this archive retains the earlier privacy-preserving redactions for reproducibility. Verify hosting and licence before public release.
-A public distribution licence should be selected by the code owner before
-the public release; this package does not purport to change ownership or
-grant an additional licence.
+guarantee. JGAA uses single-blind review; this archive retains the earlier privacy-preserving redactions for reproducibility. The repository licenses original software under MIT and original experimental data and figures under CC BY 4.0. See [licensing and attribution](../LICENSES.md) for scope and third-party terms.
 
 ## External solver comparison (K=7,8)
 

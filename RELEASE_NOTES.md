@@ -24,4 +24,8 @@ The complete fresh degree-10 run is deliberately not part of the default check; 
 
 ## Provenance and citation
 
-The computational payload derives from verified commit `983e0b5baefd8d86ded1cf772845fc7c3c0e58e2`. Release metadata and clarified documentation do not change the recorded source or numerical observations. Cite the exact software release using `CITATION.cff`, and cite the associated paper separately. The earlier preprint is [arXiv:2610.04815](https://arxiv.org/abs/2610.04815). No journal acceptance is implied.
+The computational payload derives from verified commit `983e0b5baefd8d86ded1cf772845fc7c3c0e58e2`. Release metadata, clarified documentation and the four legacy utility license notices do not change the recorded solver source or numerical observations. Cite the exact software release using `CITATION.cff`, and cite the associated paper separately. The earlier preprint is [arXiv:2610.04815](https://arxiv.org/abs/2610.04815). No journal acceptance is implied.
+
+## Licensing
+
+Original software is available under MIT and original experimental data and figures under CC BY 4.0. See `LICENSE`, `LICENSE-DATA`, and `LICENSES.md` for scope and third-party terms. The original utility copyright attributions and the complete Git history are retained.
