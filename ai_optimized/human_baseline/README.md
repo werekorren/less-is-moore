@@ -5,7 +5,7 @@ byte-for-byte. The compatibility headers implement Windows-specific
 logging, keyboard and assertion interfaces for Linux/WSL. No search
 logic was changed.
 
-The original header defines K=7. From the repository root:
+The original header defines K=7. From the artifact root (`ai_optimized/` in the full repository):
 
     python3 human_baseline/reproduce.py --output results/human7 --repeats 10
 

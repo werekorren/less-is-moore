@@ -1,17 +1,17 @@
 # Reviewer guide
 
-This guide is the shortest path to checking the computational evidence accompanying the current Less is Moore manuscript. The one-command audit and the GitHub workflow execute the same checks and create the same report. The current artifact in `ai_optimized/` retains the Cycle 6 solver, its necessary historical measured revisions and the archived evidence. Only a redundant development revision has been moved out of the active tree; see the [version audit](ai_optimized/versions/README.md).
+This guide is the shortest path to checking the computational evidence accompanying the current Less is Moore manuscript. The one-command audit and the GitHub workflow execute the same checks and create the same report. The current artifact in `ai_optimized/` retains the current solver, its necessary historical measured revisions and the archived evidence. Only a redundant development revision has been moved out of the active tree; see the [version audit](ai_optimized/versions/README.md).
 
 ## 1. Get the code
 
-Use the manuscript's specified Git revision or release tag when available. For the current submission-stage review, use the `jgaa-reproducibility` branch of this repository:
+Use the exact release tag or commit cited by the manuscript. Once the v2.0 release is published, download its source ZIP from [GitHub Releases](https://github.com/werekorren/less-is-moore/releases), extract it, or use:
 
 ```sh
-git clone --branch jgaa-reproducibility https://github.com/werekorren/less-is-moore.git
+git clone --branch v2.0 https://github.com/werekorren/less-is-moore.git
 cd less-is-moore
 ```
 
-Repository access is required while this repository is private. An authorized checkout or source archive of the specified revision is sufficient for the audit. The original arXiv implementation in `ai_optimized/v1_arxiv/` is a separate, unchanged snapshot and is not part of this verification procedure.
+Before the release is published, use an authorized checkout or source archive of the specified commit (repository access is required while private). The original arXiv implementation in `ai_optimized/v1_arxiv/` is a separate, unchanged snapshot and is not part of this verification procedure.
 
 ## 2. Run the audit
 

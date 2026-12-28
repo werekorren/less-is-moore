@@ -60,4 +60,4 @@ arXiv layout is also accessible at [the original commit](https://github.com/were
 
 ## Citation and release status
 
-For the earlier implementation, cite the [arXiv preprint](https://arxiv.org/abs/2610.04815). The current materials are a submission-stage companion for the JGAA manuscript; repository paths are journal-independent. Use the exact commit or, once assigned, the immutable manuscript release tag. The repository-level software distribution license has not yet been specified.
+For the current implementation and experimental evidence, cite the exact software release using [CITATION.cff](CITATION.cff). The [v2.0 release notes](RELEASE_NOTES.md) describe the release scope. Cite the associated manuscript separately; for the earlier implementation, see the [arXiv preprint](https://arxiv.org/abs/2610.04815). Repository versions are independent of any journal decision. Use the exact release tag or commit shown in the paper. The distribution license is pending the author's final approval.
