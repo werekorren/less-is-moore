@@ -1,0 +1,26 @@
+{
+  "solver": "MooreSearch",
+  "k": 7,
+  "n": 50,
+  "run": "isolated60_r3",
+  "protocol": "isolated",
+  "cpu": 0,
+  "limit_seconds": 60.0,
+  "command": [
+    "specialized/moore_k7",
+    "1",
+    "128"
+  ],
+  "memory_limit_mib": 2304,
+  "process_wall": 0.01657637900007103,
+  "cpu_user": 0.015182999999999999,
+  "cpu_system": 0.0,
+  "peak_rss_kib": 7676,
+  "exit_code": 0,
+  "completed": true,
+  "result": "SAT",
+  "verified": true,
+  "model_search_wall": 0.013855,
+  "graphs": 1,
+  "completion_wall": 0.01657637900007103
+}

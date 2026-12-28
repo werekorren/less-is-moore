@@ -1,7 +1,5 @@
 # Less is Moore
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25718526.svg)](https://doi.org/10.5281/zenodo.25718526)
-
 **Reproducible algorithms for diameter-two Moore graph search.**
 
 C/OpenMP solver implementations, exact-search experiments, archived raw evidence and independent verification tools by Paul Stankovski Wagner. The software constructs degree-7 Moore graphs and benchmarks exhaustive constructive searches at degrees 8–10 without using the known degree restriction as an exclusion shortcut. The unresolved degree-57 problem is the broader motivation; this repository does not claim to resolve it.
@@ -23,7 +21,7 @@ From the repository root on Linux or Ubuntu under WSL, with Python 3.9+, GCC/Ope
 python3 verify.py
 ```
 
-This runs the same **reviewer audit** as GitHub Actions. It checks every archived payload, reconstructs the available experimental evidence, verifies graph witnesses, regenerates figure coordinates, builds and tests both solver versions, checks matching filters and recovery, and regenerates the degree-10 frontier plus three selected job replays. The original source and data are not modified; the tests run in a clean temporary copy.
+This runs the same **reviewer audit** as GitHub Actions. It checks every archived payload, reconstructs the available experimental evidence (including the paired girthDiamGen comparison), verifies graph witnesses, regenerates figure coordinates, builds and tests both solver versions, checks matching filters and recovery, and regenerates the degree-10 frontier plus three selected job replays. The original source and data are not modified; the tests run in a clean temporary copy.
 
 Open the printed output directory's `report.md` for a human-readable explanation of each result. `report.json` is suitable for automated checking, and `logs/` and `evidence/` preserve commands, observed results and newly generated data. The command exits nonzero if any selected check fails.
 
@@ -62,11 +60,11 @@ arXiv layout is also accessible at [the original commit](https://github.com/were
 
 ## Citation and release status
 
-For the current manuscript's reproducibility artifact, cite the permanent, version-specific Zenodo archive:
+For the revised manuscript's reproducibility artifact, use [v2.1](https://github.com/werekorren/less-is-moore/releases/tag/v2.1). This release adds the [paired girthDiamGen benchmark](ai_optimized/data/external_comparison/girthdiamgen/) with 44 final trial records, an offline audit included in the one-command verifier, and exact upstream source provenance. The v2.0 archive and tag remain unchanged:
 
 > Stankovski Wagner, P. (2026). *Less Is Moore: Code and Computational Evidence* (version 2.0). Zenodo. [10.5281/zenodo.25718526](https://doi.org/10.5281/zenodo.25718526).
 
-Download the archived source from Zenodo or from the [GitHub v2.0 release](https://github.com/werekorren/less-is-moore/releases/tag/v2.0). Both identify the audited release commit [`6c4598a`](https://github.com/werekorren/less-is-moore/commit/6c4598a33e2601c16c47c4b996d39a52ad1f9644). For machine-readable citation metadata, see [CITATION.cff](CITATION.cff). The [v2.0 release notes](RELEASE_NOTES.md) describe its scope. Cite the associated manuscript separately; for the earlier implementation, see the [arXiv preprint](https://arxiv.org/abs/2610.04815). Repository releases are independent of any journal decision.
+For machine-readable citation metadata, see [CITATION.cff](CITATION.cff), and use the version-specific DOI linked from the GitHub release when available. See [release notes](RELEASE_NOTES.md) for scope. Cite the associated manuscript separately; for the earlier implementation, see the [arXiv preprint](https://arxiv.org/abs/2610.04815). Repository releases are independent of any journal decision.
 
 ## License
 

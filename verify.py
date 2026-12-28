@@ -25,7 +25,7 @@ SCOPE = [
     "Archived-data checks verify the available records, graph witnesses, exact counters and derived statistics. They do not authenticate the original experiments or supply missing historical raw evidence.",
     "Fresh degree-7/8/9 searches, independent matching oracles and recovery tests check the implementation on bounded test cases; they are not a formal proof of every pruning rule.",
     "The degree-10 audit reconciles the recorded ledgers, regenerates all 932 frontier paths and freshly replays three selected jobs; it is not a new complete degree-10 run or an independently checkable full UNSAT certificate.",
-    "External SAT/CP-SAT/GenReg logs are audited, not freshly rerun. Timeouts remain censored; recorded UNSAT statuses are not proof certificates.",
+    "External SAT/CP-SAT/GenReg and girthDiamGen logs are audited, not freshly rerun. Timeouts and allocation-related errors are incomplete; recorded exhaustion/UNSAT statuses are not proof certificates.",
     "New timings depend on the machine. The audit regenerates numerical figure coordinates, not the manuscript's rendered plots. No claim is made about degree 57. See ai_optimized/README.md and ai_optimized/VALIDATION.md for archival limitations and long-run recipes.",
 ]
 TEXT_EVIDENCE = {".csv", ".log", ".txt", ".json", ".done", ".verify", ".matrix", ".tex", ".build-flags"}
@@ -267,6 +267,26 @@ def main():
             summary.extend(observed(log, r"^Independently verified \d+ degree-7 graphs", r"^K=9 level-2 functional regression", r"TIMEOUT.*core=censored"))
             return summary, [dest.relative_to(out).as_posix()]
 
+        def girthdiam(log):
+            source = work / "data/external_comparison/girthdiamgen"
+            # Ensure the tested MooreSearch source is the identical released source,
+            # not merely a similarly named executable.
+            files = 0
+            for line in (source / "specialized_source_sha256.txt").read_text().splitlines():
+                digest, name = line.split("  ", 1)
+                require(name == Path(name).name and re.fullmatch(r"[0-9a-f]{64}", digest), "Invalid specialized source manifest row")
+                require(hashlib.sha256((work / "solver" / name).read_bytes()).hexdigest() == digest,
+                        f"girthDiamGen comparison: specialized release source mismatch: {name}")
+                files += 1
+            require(files == 10, "Expected all ten specialized build/verifier source hashes")
+            dest = report.evidence / "girthdiamgen.csv"
+            command(["bash", "check.sh", dest], source, log, env)
+            rows = read_csv(dest)
+            require(sum(int(r["n_trials"]) for r in rows) == 44, "Unexpected girthDiamGen trial count")
+            summary = [f"All {files} MooreSearch source hashes match the released solver; third-party source is pinned by Git blob and SHA-256 manifests (not fetched in this audit)."]
+            summary += observed(log, r"^PASS archive file hashes", r"^PASS k=", r"^  .*elapsed.*cap", r"^PASS 44 trial records; 10 independently checked positive witnesses", r"^PASS archived results.csv agrees")
+            return summary, [dest.relative_to(out).as_posix()]
+
         def figures(log):
             dest = report.evidence / "figure_data"
             run_python("scripts/figure_data.py", log, "--output", dest)
@@ -308,6 +328,7 @@ def main():
         archived = [
             ("02_data", "Archived experimental data", "Archived records", "Recomputes recorded statistics, validates graph witnesses, reconciles the degree-10 ledgers and checks the independent partial-extendibility labels. These are checks of available historical evidence, not new full experiments.", script("scripts/verify_data.py", r"^All 90 runs checked:", r"^PASS: all L6 durable records", r"^PASS: both independently verified graphs", r"^PASS (V_check2|V_timing|extendibility_L1_check2|extendibility_L1_timing):", r"^Verified 360 raw runs", r"^Reproduced K=8 L1 solver-wall ratio:", r"^Controlled K=9 earlier-vs-path-kernel ratio:", r"^Primary archived data checks passed\.")),
             ("03_external", "External solver comparison", "Archived records", "Revalidates the degree-7 graph matrices and reconstructs comparison rows from the archived C, SAT, CP-SAT and GenReg logs. Censored runs stay separate; external UNSAT outcomes are not independently certified.", external),
+            ("03b_girthdiam", "Paired girthDiamGen comparison", "Archived records", "Checks 44 final trial records, independently validates ten degree-7 witnesses, checks matching degree-8/9 exhaustion counts and explicit degree-10 resource outcomes, and reconstructs the paired statistics. No external executable is fetched or rerun.", girthdiam),
             ("04_repeat", "Cumulative kernel repeats", "Archived records", "Checks all 60 matched-prefix raw logs, ordered frontiers, source correspondence and derived timing statistics.", script("scripts/verify_cycle2.py", r"^VERIFIED: 60 raw logs")),
             ("05_symmetry", "Symmetry witnesses", "Independent check", "Independently verifies prefix normalizations, witnessed deletions and capped unknown cases; this is a finite audit of archived traces.", script("scripts/verify_symmetry_witnesses.py", r"^VERIFIED .*prefix permutations")),
             ("06_figures", "Numerical figure data", "Regeneration", "Regenerates ablation and degree-10 work-distribution coordinates directly from archived measurements; does not compare the rendered manuscript plots.", figures),

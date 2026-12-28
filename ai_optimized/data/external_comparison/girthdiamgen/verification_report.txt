@@ -1,0 +1,20 @@
+PASS k= 7  MooreSearch   default       isolated           5 trial(s)  SAT  completed median 0.013305 s
+PASS k= 7  girthDiamGen  full          isolated           5 trial(s)  SAT  completed median 0.022860 s
+PASS k= 8  MooreSearch   default       isolated           5 trial(s)  EXHAUSTED  completed median 0.030574 s
+PASS k= 8  girthDiamGen  full          isolated           5 trial(s)  EXHAUSTED  completed median 0.189049 s
+PASS k= 9  MooreSearch   default       concurrent-screen  5 trial(s)  EXHAUSTED  completed median 4.229338 s
+PASS k= 9  girthDiamGen  full          concurrent-screen  5 trial(s)  EXHAUSTED  completed median 5.897191 s
+PASS k= 9  MooreSearch   default       isolated           5 trial(s)  EXHAUSTED  completed median 3.083147 s
+PASS k= 9  girthDiamGen  full          isolated           5 trial(s)  EXHAUSTED  completed median 4.321869 s
+PASS k=10  MooreSearch   default       concurrent-screen  1 trial(s)  TIMEOUT  no completed timing
+  screen600_r1: elapsed 600.002 s (cap 600 s), exit 124, address-space cap 2304 MiB, observed peak RSS 10.2 MiB
+PASS k=10  girthDiamGen  full          concurrent-screen  1 trial(s)  ERROR  no completed timing
+  screen600_r1: elapsed 47.550 s (cap 600 s), exit -11, address-space cap 2304 MiB, observed peak RSS 2262.4 MiB
+  nauty reports a null canonical-graph buffer; consistent with allocation failure near the cap, not a proof of nonexistence.
+PASS k=10  girthDiamGen  bounded-P20   concurrent-sensitivity 1 trial(s)  TIMEOUT  no completed timing
+  boundedP20_screen600_r1: elapsed 600.001 s (cap 600 s), exit 124, address-space cap 2304 MiB, observed peak RSS 10.2 MiB
+PASS k=10  girthDiamGen  full-highmem  memory-sensitivity 1 trial(s)  ERROR  no completed timing
+  fullP_highmem600_r1: elapsed 126.026 s (cap 600 s), exit -11, address-space cap 6144 MiB, observed peak RSS 6102.7 MiB
+  nauty reports a null canonical-graph buffer; consistent with allocation failure near the cap, not a proof of nonexistence.
+PASS 44 trial records; 10 independently checked positive witnesses.
+EXHAUSTED means the executable reports normal exhaustion (not a separately checkable UNSAT certificate). TIMEOUT/ERROR are incomplete runs and are excluded from completed-time statistics.

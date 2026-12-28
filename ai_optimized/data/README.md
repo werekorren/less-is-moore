@@ -46,3 +46,5 @@ counted as a complete degree-10 result.
 * `partial_extendibility_benchmark/`: completed degree-7 extendibility evaluation, 49 independently labelled cases, 2,058 verified trials on L1 and V, all raw outcomes, build flags, graph witnesses, and verification code. The earlier design directory records the proposed experiment and its reference labels.
 
 Original experimental records, data and figures are licensed under CC BY 4.0; analysis and verification code remains MIT-licensed. See [licensing and attribution](../../LICENSES.md) for the scope, attribution and third-party terms.
+
+* `external_comparison/girthdiamgen/`: v2.1 paired comparison of MooreSearch with the pinned independent graph generator, including all final raw observations, pilot records (excluded from summary), verified graph witnesses, build provenance, statistics, and the standalone offline audit. Degree-10 timeouts and errors are not completed searches.

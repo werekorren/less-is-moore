@@ -1,0 +1,4 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+gcc -DUSE_64_BIT -o girthDiamGen64 girthDiamGen.c numeric/numeric.c nauty/nautyL1.a -DMAXN=WORDSIZE -lm -Inauty -Inumeric -O4 -march=native -no-pie
+gcc -DUSE_128_BIT_ARRAY -o girthDiamGen128 girthDiamGen.c numeric/numeric.c nauty/nautyL.a -DMAXN=128 -lm -Inauty -Inumeric -O4 -march=native -no-pie

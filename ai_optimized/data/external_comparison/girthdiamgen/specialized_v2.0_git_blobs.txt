@@ -1,0 +1,10 @@
+71a8d5d5d7e41d353aeabcd4a97354b44a9e487a  Makefile
+0cbbb3b4407e2b94237169ebf805529d4e2d3a8b  main.c
+b4b978c40c4d09444bc47d8fd16bc14f3429bdbd  moore_matrix.c
+7b56ab272074e391c86ffb3aa3ad8bb7ec1193d8  moore_matrix.h
+41704ecd14bd06b5532c13fe8ad6b795c9f591ea  checkpoint.inc
+b717d7b3c843cfcd66a7bca2a30e9f4f74f1e777  snapshot.inc
+2e55c82d36684a0b8134a9f313f9cdc3ffbabf9c  conflict_experiment.inc
+afb573dd4151ea7aaafafce13a2fd871d8debf04  branch_experiment.inc
+9b38847de1e8afc12f70c477fdb36252405acd91  deep_symmetry.inc
+991503603a57984078e573ef6e5ebbd2e17909e5  verify_moore_output.py

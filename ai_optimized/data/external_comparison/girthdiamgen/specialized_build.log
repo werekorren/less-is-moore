@@ -1,0 +1,20 @@
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make: Entering directory 'specialized'
+Building moore_k7 (K=7, CHECK=1, STATUS=30sec)
+make: Leaving directory 'specialized'
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make: Entering directory 'specialized'
+Building moore_k8 (K=8, CHECK=1, STATUS=30sec)
+make: Leaving directory 'specialized'
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make: Entering directory 'specialized'
+Building moore_k9 (K=9, CHECK=1, STATUS=30sec)
+make: Leaving directory 'specialized'
+make: TMPDIR value /tmp: No such file or directory
+make: using default temporary directory '/tmp'
+make: Entering directory 'specialized'
+Building moore_k10 (K=10, CHECK=1, STATUS=30sec)
+make: Leaving directory 'specialized'
