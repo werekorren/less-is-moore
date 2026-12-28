@@ -1,0 +1,4 @@
+Searching degree 9 Moore graph with balanced-frontier CSP solver + exact path propagation...
+nodes=170707 assignments=631790
+No graph found.
+Wall time: 4.343598 seconds

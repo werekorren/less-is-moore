@@ -1,0 +1,49 @@
+
+Options:
+ n,k,g,d=10,3,5,2
+ phase=1
+ res,mod=-1,-1
+ P,l0,l1,l2=999999,-1,7,3
+ verbose=true
+ stopFound=true
+
+Adjacency list start tree: 
+0: 1 2 3
+1: 0 4 5
+2: 0 6 7
+3: 0 8 9
+4: 1
+5: 1
+6: 2
+7: 2
+8: 3
+9: 3
+
+Legal edges start tree: 
+4: 6 7 8 9
+5: 6 7 8 9
+6: 4 5 8 9
+7: 4 5 8 9
+8: 4 5 6 7
+9: 4 5 6 7
+
+Index start tree: 
+4 5 6 7 8 9 
+Number of 3-regular graphs found with 10 vertices, girth at least 5, diameter at least 2: 1
+Number of graphs visited with 10 vertices: 7
+Number of graphs visited per level:
+1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 
+Number of graphs pruned because already visited: 0
+Number of graphs pruned degree k adding edge: 0
+Number of graphs pruned diameter adding edge: 0
+Number of graphs pruned updating dists adding edge: 1
+Number of graphs pruned updating dists adding edge per level:
+1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+Number of graphs pruned with pruning rule: 2
+Number of graphs pruned with pruning rule per level:
+1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 
+Number of times pruning rule made graph illegal: 0
+Time spent: 0.000096 s
+Time spent in createCanonicalForm: 0.000030 s
+Time spent in prunable: 0.000004 s
+Search ended successfully

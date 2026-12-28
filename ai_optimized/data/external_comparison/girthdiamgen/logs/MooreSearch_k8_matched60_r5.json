@@ -1,0 +1,30 @@
+{
+  "solver": "MooreSearch",
+  "k": 8,
+  "n": 65,
+  "run": "matched60_r5",
+  "protocol": "isolated",
+  "cpu": 0,
+  "limit_seconds": 60.0,
+  "command": [
+    "specialized/moore_k8",
+    "1",
+    "128"
+  ],
+  "memory_limit_mib": 2304,
+  "timer": "blocking_wait_with_SIGALRM",
+  "process_wall": 0.03090154500000608,
+  "cpu_user": 0.030671,
+  "cpu_system": 0.0,
+  "peak_rss_kib": 10496,
+  "exit_code": 0,
+  "completed": true,
+  "result": "EXHAUSTED",
+  "verified": false,
+  "model_search_wall": 0.029767,
+  "graphs": 0,
+  "jobs": 88,
+  "nodes": 588,
+  "assignments": 1557,
+  "completion_wall": 0.03090154500000608
+}

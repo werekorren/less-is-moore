@@ -1,0 +1,10 @@
+2026-12-28T21:28:39+01:00
+Linux x86_64
+model name	: AMD EPYC 9V45 96-Core Processor
+Cpus_allowed_list:	0-8
+MemTotal:       10206448 kB
+SwapTotal:             0 kB
+gcc (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+x86_64-linux-gnu
+Upstream: 0e510583e339c5524e4e51d753f6456e29ea2afb

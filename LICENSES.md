@@ -13,7 +13,7 @@ These categories describe the material, not merely its directory: executable ana
 
 ## Third-party material
 
-External dependencies and third-party material remain subject to their own terms. GenReg, OR-Tools, PySAT, SAT backends, GCC/OpenMP and Python are not bundled as executables or vendored dependencies. Their names and compiler/solver output document the experiments; the project does not relicense third-party software or third-party notices. The original `utils/bittwiddling.c` refers to Sean Eron Anderson's [Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html), whose individual snippets are described there as public domain unless otherwise noted. That reference and the original copyright attribution are retained. The licenses grant only rights the author can grant and do not license a separately published manuscript or third-party content.
+External dependencies and third-party material remain subject to their own terms. GenReg, girthDiamGen (GPL-3.0 upstream), OR-Tools, PySAT, SAT backends, GCC/OpenMP and Python are not bundled as executables or vendored dependencies. Their names and compiler/solver output document the experiments; the project does not relicense third-party software or third-party notices. The original `utils/bittwiddling.c` refers to Sean Eron Anderson's [Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html), whose individual snippets are described there as public domain unless otherwise noted. That reference and the original copyright attribution are retained. The licenses grant only rights the author can grant and do not license a separately published manuscript or third-party content.
 
 ## How to cite
 

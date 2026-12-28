@@ -300,6 +300,10 @@ are retained as experimental provenance. Source-code similarity or publicly
 known prior work may still make identity inferable; anonymity is not a
 guarantee. JGAA uses single-blind review; this archive retains the earlier privacy-preserving redactions for reproducibility. The repository licenses original software under MIT and original experimental data and figures under CC BY 4.0. See [licensing and attribution](../LICENSES.md) for scope and third-party terms.
 
+## Paired girthDiamGen benchmark (K=7--10, v2.1)
+
+The independent comparison in [data/external_comparison/girthdiamgen/](data/external_comparison/girthdiamgen/) contains pinned source provenance, build instructions, raw outputs, all 44 final trial records and derived statistics. The repository-level reviewer and data profiles audit these records, including independent positive graph verification and the distinction between completed searches and resource-limited outcomes at degree 10. Run `bash data/external_comparison/girthdiamgen/check.sh` from this directory for the standalone offline audit. See its README for optional fresh runs using the original upstream source.
+
 ## External solver comparison (K=7,8)
 
 The additional `data/external_comparison/` directory contains the exact

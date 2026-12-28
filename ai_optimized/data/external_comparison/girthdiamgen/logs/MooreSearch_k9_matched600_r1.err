@@ -1,0 +1,13 @@
+Requested balanced frontier: 128 jobs
+Balanced search: 1 thread(s), 117 adaptive MRV jobs, frontier symmetry-pruned=33 equivalent branches, frontier-build=0.016s
+Algorithm: path=1 dual=1 incidence-MRV=1 path-min-degree=4 block-bitmatch=1
+Composed propagation: dirty=0 noop-cache=0 slot-cache=0 packed=0 fused=0 nonempty=0 certificate=0
+Sum-to-J: dirty=0 min-degree=4 dual-block=0 transpose-canon=0
+Status printout interval: 30sec
+Depth profiling: bin=1 (288 bins), sample stride=1 nodes
+[2026-12-28 21:35:39 +0100] status elapsed=00:00:03 jobs(done/run/queued)=117/0/0 task_done=100.000% nodes=170707 (live=0) assign=631790 rate=57505 now/57505 avg n/s rss=1.3MiB peak=1.3MiB trail[p50,p90,maxseen]=[0,0,126]/288 age[p50,p90,max]=[00:00:00,00:00:00,00:00:00] livejob_nodes[p50,p90]=[0.00M,0.00M] ETA=done conf=HIGH core_nodes[min,max]=[170707,170707] max=T0
+Per-thread search work:
+  T00 jobs=   117 nodes=      170707 assignments=      631790 busy=    2.968s
+EXHAUSTED frontier: 117/117 jobs
+Correctness mode: level 1
+Depth profile: bin=1 (288 bins), sample-stride=1, files=moore_k9_depth.csv moore_k9_depth.tex moore_k9_depth.png

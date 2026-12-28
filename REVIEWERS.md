@@ -4,14 +4,14 @@ This guide is the shortest path to checking the computational evidence accompany
 
 ## 1. Get the code
 
-Use the exact release tag or commit cited by the manuscript. Once the v2.0 release is published, download its source ZIP from [GitHub Releases](https://github.com/werekorren/less-is-moore/releases), extract it, or use:
+Use the exact release tag or commit cited by the manuscript. For the revised manuscript, download the v2.1 source ZIP from [GitHub Releases](https://github.com/werekorren/less-is-moore/releases), extract it, or use:
 
 ```sh
-git clone --branch v2.0 https://github.com/werekorren/less-is-moore.git
+git clone --branch v2.1 https://github.com/werekorren/less-is-moore.git
 cd less-is-moore
 ```
 
-Before the release is published, use an authorized checkout or source archive of the specified commit (repository access is required while private). The original arXiv implementation in `ai_optimized/v1_arxiv/` is a separate, unchanged snapshot and is not part of this verification procedure.
+The original arXiv implementation in `ai_optimized/v1_arxiv/` is a separate, unchanged snapshot and is not part of this verification procedure.
 
 ## 2. Run the audit
 
@@ -83,9 +83,11 @@ The full degree-10 calculation is intentionally not an automatic audit step: it 
 
 ## 7. Limitations and reporting issues
 
-- Historical timings are machine-dependent; the default procedure checks functional results, not reproduction of numerical runtimes on unrelated hardware. External SAT/CP-SAT/GenReg solvers are not reinstalled or freshly rerun by default.
+- Historical timings are machine-dependent; the default procedure checks functional results, not reproduction of numerical runtimes on unrelated hardware. External SAT/CP-SAT/GenReg and girthDiamGen solvers are not reinstalled or freshly rerun by default.
 - Some historical records and the original degree-10 executable are unavailable; they are identified in the [artifact guide](ai_optimized/README.md) and [data README](ai_optimized/data/README.md). The degree-10 L6 durable ledger and archived L12 profile are checked to the extent available.
 - No formal proof of every pruning decision, complete independent UNSAT certificate for degree 10 or proof of degree-57 non-existence is claimed by this audit.
 - Current solver code and raw experimental records are unchanged; the checksum manifest covers the curated current artifact. The original arXiv snapshot and root-level automation are versioned separately. Report output is never part of the archived source snapshot.
 
 When reporting a discrepancy, provide the exact Git revision, audit profile, `report.json` and the relevant log(s), plus any requested generated evidence. Do not edit the archival data or checksum manifest to make a test pass.
+
+The v2.1 [paired girthDiamGen comparison](ai_optimized/data/external_comparison/girthdiamgen/) is audited in both profiles. Ten graph witnesses, 44 final trial records and the derived statistics are checked, including the two degree-10 timeouts and two allocation-related errors; no external tool is needed for verification. The report includes the reconstructed CSV and exact source-hash check. Use that directory’s README for optional fresh runs.
