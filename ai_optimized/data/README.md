@@ -3,11 +3,11 @@
   metadata), GNU compiler/hardware output, derived CSVs and analyzer.
   The ten L1 human-baseline timings and verifier messages were supplied
   separately; their original graph logs are not in the archive.
-* `k10_completion/`: reported degree-10 computation configuration, manifest,
+* `k10_completion/`: reported twelve-worker (L12) degree-10 computation configuration, manifest,
   932 exhausted-job profiles, run history, terminal-output transcriptions,
   byte-identical regenerated manifest, and three level-2 replays.
   The original pinned executable, full on-disk completion ledger and
-  complete depth CSV were not provided. The CSV audit does not authenticate
+  complete L12 depth CSV were not provided (the later L6 ledger and depth profile are archived separately). The CSV audit does not authenticate
   every pruning decision or replay the entire computation.
 * `v_previous_kernel/`: archived V small-degree repetitions for the prior
   common-driver CSP kernel, plus build flags.
@@ -42,3 +42,7 @@ counted as a complete degree-10 result.
 * `partial_extendibility_design/`: independent candidate enumeration and
   reference labels for a proposed pinned degree-7 completion experiment; not
   solver performance results.
+
+* `partial_extendibility_benchmark/`: completed degree-7 extendibility evaluation, 49 independently labelled cases, 2,058 verified trials on L1 and V, all raw outcomes, build flags, graph witnesses, and verification code. The earlier design directory records the proposed experiment and its reference labels.
+
+Original experimental records, data and figures are licensed under CC BY 4.0; analysis and verification code remains MIT-licensed. See [licensing and attribution](../../LICENSES.md) for the scope, attribution and third-party terms.

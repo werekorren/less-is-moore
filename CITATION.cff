@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its computational evidence, cite the specific release. Cite the associated paper separately when available."
+title: "Less Is Moore: Code and Computational Evidence"
+type: software
+authors:
+  - family-names: "Stankovski Wagner"
+    given-names: Paul
+version: "2.0"
+license: MIT
+repository-code: "https://github.com/werekorren/less-is-moore"
+url: "https://github.com/werekorren/less-is-moore"
+abstract: "Reproducible C/OpenMP algorithms for constructive diameter-two Moore graph search, archived experiments, and independent verification tools."
+keywords:
+  - Moore graphs
+  - exact search
+  - graph algorithms
+  - constraint propagation
+  - algorithm engineering
+  - reproducibility

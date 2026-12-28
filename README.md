@@ -50,7 +50,7 @@ ai_optimized/              Current manuscript companion
   validation/              Archived verification records
   v1_arxiv/                Original arXiv implementation (unchanged)
 human_baseline/            Earlier baseline at its historical path (unchanged)
-utils/                     Earlier utilities (unchanged)
+utils/                     Earlier utilities (license notices updated)
 ```
 
 The current audit covers the current artifact, not the separate `v1_arxiv/`
@@ -60,4 +60,8 @@ arXiv layout is also accessible at [the original commit](https://github.com/were
 
 ## Citation and release status
 
-For the earlier implementation, cite the [arXiv preprint](https://arxiv.org/abs/2610.04815). The current materials are a submission-stage companion for the JGAA manuscript; repository paths are journal-independent. Use the exact commit or, once assigned, the immutable manuscript release tag. The repository-level software distribution license has not yet been specified.
+For the current implementation and experimental evidence, cite the exact software release using [CITATION.cff](CITATION.cff). The [v2.0 release notes](RELEASE_NOTES.md) describe the release scope. Cite the associated manuscript separately; for the earlier implementation, see the [arXiv preprint](https://arxiv.org/abs/2610.04815). Repository versions are independent of any journal decision. Use the exact release tag or commit shown in the paper.
+
+## License
+
+Original software is licensed under the [MIT License](LICENSE); original experimental data and figures under [CC BY 4.0](LICENSE-DATA). See [licensing and attribution](LICENSES.md) for precise scope and third-party terms.

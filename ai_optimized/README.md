@@ -59,7 +59,7 @@ supplied. No claim is made that a fresh compilation is byte-identical to it.
 
 ### Laptop (L1, L6, L12), final solver
 
-From the repository root:
+From the artifact root (`ai_optimized/` in the full repository):
 
 ```sh
 export OMP_DYNAMIC=false OMP_PLACES=cores OMP_PROC_BIND=close
@@ -86,7 +86,7 @@ make K=9 CHECK=1
 
 ### Human baseline (L1 and V)
 
-From the repository root:
+From the artifact root (`ai_optimized/` in the full repository):
 
 ```sh
 python3 human_baseline/reproduce.py --output results/human_L1 --repeats 10
@@ -94,7 +94,7 @@ python3 human_baseline/reproduce.py --output results/human_V --profile V --repea
 ```
 
 The degree-8 baseline has now been reproduced on both platforms. Run
-from the repository root, using fresh output directories:
+from the artifact root (`ai_optimized/` in the full repository), using fresh output directories:
 
 ```sh
 python3 human_baseline/reproduce.py --output results/human_k8_L1 \
@@ -282,10 +282,11 @@ nonexistence. Avoid running multiple timing experiments simultaneously.
 ## Scope, anonymity, and archival limitations
 
 This artifact accompanies a manuscript at submission stage. The original standalone Cycle 6 archive is preserved in Git history. Only the
-available evidence is included. In particular, the original K=10 pinned
-executable, all original `.done` records, final complete depth profile,
-the ten raw human-L1 solution logs, and some older laptop/16-core raw
-logs were not supplied. The corresponding records are explicitly
+available evidence is included. The original K=10 pinned executable, full
+original L12 on-disk `.done` ledger and complete L12 depth profile, the ten
+raw human-L1 solution logs, and some older laptop/16-core raw logs were not
+supplied. The later L6 run has a complete durable `.done` ledger and depth
+profile in `data/k10_L6/`; its per-job work matches the archived L12 profile. The corresponding records are explicitly
 identified as reported or transcribed; no missing results are invented.
 Retain these original records for the public archive when available.
 
@@ -297,10 +298,7 @@ or identifying repository links. The repository checkout itself is not anonymous
 been normalized. Compiler/hardware descriptions and numerical timestamps
 are retained as experimental provenance. Source-code similarity or publicly
 known prior work may still make identity inferable; anonymity is not a
-guarantee. JGAA uses single-blind review; this archive retains the earlier privacy-preserving redactions for reproducibility. Verify hosting and licence before public release.
-A public distribution licence should be selected by the code owner before
-the public release; this package does not purport to change ownership or
-grant an additional licence.
+guarantee. JGAA uses single-blind review; this archive retains the earlier privacy-preserving redactions for reproducibility. The repository licenses original software under MIT and original experimental data and figures under CC BY 4.0. See [licensing and attribution](../LICENSES.md) for scope and third-party terms.
 
 ## External solver comparison (K=7,8)
 
@@ -404,7 +402,7 @@ compilation need not be byte-identical to the historical binary. Do not mix
 the old L12 and fresh L6 run directories. Re-run the same make command after
 an interruption to resume the L6 search. The completed L6 measurement is now
 archived in `data/k10_L6/`. To verify both complete computations, run
-`python3 scripts/verify_k10_parallel.py` from the repository root. The six-worker
+`python3 scripts/verify_k10_parallel.py` from the artifact root (`ai_optimized/` in the full repository). The six-worker
 run takes 50,194.155274 s; the twelve-worker run takes 55,875.553225 s of
 cumulative process wall time. Every per-job node and assignment count agrees.
 The timings are one observation per worker configuration; actual affinity and
@@ -426,7 +424,7 @@ verification. The three timed C configurations visit 1,860, 1,279 and
 1,147 nodes respectively. The final kernel reduces aggregate assignments
 from 5,897 to 3,129. The underlying production solver is unchanged.
 
-Verify the full record from the repository root:
+Verify the full record from the artifact root (`ai_optimized/` in the full repository):
 
     cd data/partial_extendibility_benchmark
     python3 verify_results.py results/V_check2 results/V_timing \

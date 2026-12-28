@@ -1,7 +1,7 @@
 /*
  * Copyright (c) Paul Stankovski
- * Free for all non-commercial use unless this directive conflicts with
- * other applicable copyright statement(s), patent holders, laws or such.
+ * SPDX-License-Identifier: MIT
+ * See the repository LICENSE for the full license text.
  */
 #include "log_utils.h"
 #include <stdio.h>
