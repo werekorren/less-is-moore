@@ -1,14 +1,16 @@
 cff-version: 1.2.0
-message: "If you use this software or its computational evidence, cite the specific release. Cite the associated paper separately when available."
+message: "Cite the specific archived release if you use the software or computational evidence. Cite the associated paper separately. Software is MIT; original data and figures are CC BY 4.0 (see LICENSES.md)."
 title: "Less Is Moore: Code and Computational Evidence"
 type: software
 authors:
   - family-names: "Stankovski Wagner"
     given-names: Paul
 version: "2.0"
+date-released: 2026-12-28
+doi: "10.5281/zenodo.25718526"
 license: MIT
 repository-code: "https://github.com/werekorren/less-is-moore"
-url: "https://github.com/werekorren/less-is-moore"
+url: "https://doi.org/10.5281/zenodo.25718526"
 abstract: "Reproducible C/OpenMP algorithms for constructive diameter-two Moore graph search, archived experiments, and independent verification tools."
 keywords:
   - Moore graphs

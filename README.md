@@ -1,5 +1,7 @@
 # Less is Moore
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25718526.svg)](https://doi.org/10.5281/zenodo.25718526)
+
 **Reproducible algorithms for diameter-two Moore graph search.**
 
 C/OpenMP solver implementations, exact-search experiments, archived raw evidence and independent verification tools by Paul Stankovski Wagner. The software constructs degree-7 Moore graphs and benchmarks exhaustive constructive searches at degrees 8–10 without using the known degree restriction as an exclusion shortcut. The unresolved degree-57 problem is the broader motivation; this repository does not claim to resolve it.
@@ -60,7 +62,11 @@ arXiv layout is also accessible at [the original commit](https://github.com/were
 
 ## Citation and release status
 
-For the current implementation and experimental evidence, cite the exact software release using [CITATION.cff](CITATION.cff). The [v2.0 release notes](RELEASE_NOTES.md) describe the release scope. Cite the associated manuscript separately; for the earlier implementation, see the [arXiv preprint](https://arxiv.org/abs/2610.04815). Repository versions are independent of any journal decision. Use the exact release tag or commit shown in the paper.
+For the current manuscript's reproducibility artifact, cite the permanent, version-specific Zenodo archive:
+
+> Stankovski Wagner, P. (2026). *Less Is Moore: Code and Computational Evidence* (version 2.0). Zenodo. [10.5281/zenodo.25718526](https://doi.org/10.5281/zenodo.25718526).
+
+Download the archived source from Zenodo or from the [GitHub v2.0 release](https://github.com/werekorren/less-is-moore/releases/tag/v2.0). Both identify the audited release commit [`6c4598a`](https://github.com/werekorren/less-is-moore/commit/6c4598a33e2601c16c47c4b996d39a52ad1f9644). For machine-readable citation metadata, see [CITATION.cff](CITATION.cff). The [v2.0 release notes](RELEASE_NOTES.md) describe its scope. Cite the associated manuscript separately; for the earlier implementation, see the [arXiv preprint](https://arxiv.org/abs/2610.04815). Repository releases are independent of any journal decision.
 
 ## License
 
